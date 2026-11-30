@@ -13,17 +13,17 @@ const SLIDES = [
   {
     title: "1st Chess GuruCool Jharkhand School Open Chess Tournament 2026",
     img: "./gotis/tournaments.svg",
-    brochure: "https://jharkhandchess.in/pdf/1st%20Chess%20GuruCool%20Jharkhand%20School%20Open%20Chess%20Tournament%202026.pdf",
+    brochure: "https://jharkhandchess.in/pdf/1st%20Chess%20Gurucool%20Jharkhand%20School%20Open2026.pdf",
   },
   {
     title: "1st Chess GuruCool Jharkhand School Open Chess Tournament 2026",
     img: "./gotis/tournaments.svg",
-    brochure: "https://jharkhandchess.in/pdf/1st%20Chess%20GuruCool%20Jharkhand%20School%20Open%20Chess%20Tournament%202026.pdf",
+    brochure: "https://jharkhandchess.in/pdf/1st%20Chess%20Gurucool%20Jharkhand%20School%20Open2026.pdf",
   },
   {
     title: "1st Chess GuruCool Jharkhand School Open Chess Tournament 2026",
     img: "./gotis/tournaments.svg",
-    brochure: "https://jharkhandchess.in/pdf/1st%20Chess%20GuruCool%20Jharkhand%20School%20Open%20Chess%20Tournament%202026.pdf",
+    brochure: "https://jharkhandchess.in/pdf/1st%20Chess%20Gurucool%20Jharkhand%20School%20Open2026.pdf",
   },
 ];
 const data = [
@@ -65,7 +65,7 @@ const Home = () => {
               <div className="flex flex-row flex-wrap justify-center md:justify-start items-center gap-3 py-2">
                 {/* Championship Button */}
                 <a
-                  href="https://jharkhandchess.in/pdf/1st%20Chess%20GuruCool%20Jharkhand%20School%20Open%20Chess%20Tournament%202026.pdf"
+                  href="https://jharkhandchess.in/pdf/1st%20Chess%20Gurucool%20Jharkhand%20School%20Open2026.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -79,7 +79,7 @@ const Home = () => {
 
                 {/* Brochure Button */}
                 <a
-                  href="https://jharkhandchess.in/pdf/1st%20Chess%20GuruCool%20Jharkhand%20School%20Open%20Chess%20Tournament%202026.pdf"
+                  href="https://jharkhandchess.in/pdf/1st%20Chess%20Gurucool%20Jharkhand%20School%20Open2026.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

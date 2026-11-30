@@ -373,7 +373,7 @@ const events = [
     endDate: "2026-12-20",
     place: "Ranchi",
     category: "Other",
-    brochure: "https://jharkhandchess.in/pdf/1st%20Chess%20GuruCool%20Jharkhand%20School%20Open%20Chess%20Tournament%202026.pdf",
+    brochure: "https://jharkhandchess.in/pdf/1st%20Chess%20Gurucool%20Jharkhand%20School%20Open2026.pdf",
     result: null,
     certificateEventId: null
   },
@@ -711,8 +711,8 @@ const CategorySection = ({ title, group, icon }) => {
         <button
           onClick={() => setView("upcoming")}
           className={`px-5 py-2.5 rounded-full text-xs md:text-sm font-bold uppercase tracking-wider transition-colors ${view === "upcoming"
-              ? "bg-[#2C1B16] text-[#FDF6EF]"
-              : "bg-[#2C1B16]/5 text-[#815b4f] hover:bg-[#2C1B16]/10"
+            ? "bg-[#2C1B16] text-[#FDF6EF]"
+            : "bg-[#2C1B16]/5 text-[#815b4f] hover:bg-[#2C1B16]/10"
             }`}
         >
           Upcoming &amp; Ongoing ({upcoming.length})
@@ -720,8 +720,8 @@ const CategorySection = ({ title, group, icon }) => {
         <button
           onClick={() => setView("past")}
           className={`px-5 py-2.5 rounded-full text-xs md:text-sm font-bold uppercase tracking-wider transition-colors ${view === "past"
-              ? "bg-[#2C1B16] text-[#FDF6EF]"
-              : "bg-[#2C1B16]/5 text-[#815b4f] hover:bg-[#2C1B16]/10"
+            ? "bg-[#2C1B16] text-[#FDF6EF]"
+            : "bg-[#2C1B16]/5 text-[#815b4f] hover:bg-[#2C1B16]/10"
             }`}
         >
           Past Events ({past.length})
