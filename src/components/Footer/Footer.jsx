@@ -59,15 +59,6 @@ const Footer = () => {
             </ul>
           </div>
           <hr className="my-6 border-[#2C1B16] sm:mx-auto lg:my-8" />
-          <div className="flex justify-center">
-            <div className="flex md:w-1/2 md:justify-around justify-around">
-              <img className="h-[45px] md:h-[75px]" src="./logo/footerLogo1.png" alt="" />
-              <img className="h-[45px] md:h-[75px]" src="./logo/footerLogo2.png" alt="" />
-              <img className="h-[45px] md:h-[75px]" src="./logo/footerLogo3.png" alt="" />
-              <img className="h-[45px] md:h-[75px]" src="./logo/footerLogo4.png" alt="" />
-              <img className="h-[45px] md:h-[75px]" src="./logo/footerLogo5.png" alt="" />
-            </div>
-          </div>
         </div>
       </footer>
       <div className="w-full bg-[#2C1B16] text-[#E1DBD8] flex justify-center font-semibold text-[14px] p-2 text-center">

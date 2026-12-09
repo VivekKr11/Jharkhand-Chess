@@ -1,5 +1,6 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
+import { Mail } from "lucide-react";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -92,27 +93,27 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="sticky top-0 z-50 w-full bg-[#F8F4E1] shadow-md">
-      <div className="border-b border-[#2C1B16]/15 bg-[#F8F4E1]">
-        <div className="container mx-auto flex items-center justify-between gap-4 px-5 py-3 md:py-4">
-          <Link to="/" onClick={closeMenu} className="flex shrink-0 items-center gap-3 text-[#2C1B16]">
-            <img className="h-[42px] md:h-[48px]" src="./logo/logo.png" alt="All Jharkhand Chess Association logo" />
+    <nav className="site-nav sticky top-0 z-50 w-full shadow-md">
+      <div className="site-nav-header">
+        <div className="site-nav-branding mx-auto flex items-center justify-between gap-4 px-5 py-3">
+          <Link to="/" onClick={closeMenu} className="site-nav-logo flex shrink-0 items-center gap-3">
+            <img className="h-[48px] md:h-[64px]" src="/logo/logo.png" alt="All Jharkhand Chess Association logo" />
             <span className="flex flex-col leading-tight">
-              <span className="text-base font-extrabold tracking-[.08em] sm:text-lg">AJCA</span>
+              <span className="text-xl font-semibold sm:text-2xl">AJCA</span>
             </span>
           </Link>
-          <div className="hidden flex-col text-center text-[#2C1B16] sm:flex">
-            <span className="font-playfair text-lg font-bold uppercase tracking-wide md:text-2xl">All Jharkhand Chess Association</span>
-            <span className="font-playfair text-xs italic md:text-sm">Jharkhand Society Regn. No. 282 / 2013-14</span>
-            <span className="text-[10px] font-medium md:text-xs">Affiliated to AICF · Recognised by Jharkhand Olympic Association</span>
+          <div className="site-nav-title hidden flex-col text-center sm:flex">
+            <span className="font-cinzel text-lg font-bold uppercase md:text-2xl lg:text-3xl">All Jharkhand Chess Association</span>
+            <span className="font-playfair text-xs italic md:text-base">Jharkhand Society Regn. No. 282 / 2013-14</span>
+            <span className="font-playfair text-[10px] italic md:text-sm">Affiliated to AICF &amp; Recognised by Jharkhand Olympic Association</span>
           </div>
-          <Link to="/contact" className="shrink-0 rounded-lg bg-[#2C1B16] px-3 py-2 text-xs font-bold text-[#F8F4E1] transition hover:bg-[#493127] sm:px-4 sm:text-sm">
-            Contact Us <span className="ml-1" aria-hidden="true">→</span>
+          <Link to="/contact" className="site-nav-contact flex shrink-0 items-center gap-2 text-sm font-semibold">
+            <Mail className="h-5 w-5" aria-hidden="true" /> Contact Us
           </Link>
         </div>
       </div>
 
-      <div className="bg-[#2C1B16]">
+      <div className="site-nav-bar">
        <div className="container mx-auto flex items-center px-5">
         <div className="flex min-h-12 flex-1 items-center justify-start gap-5 md:justify-center">
 
@@ -149,7 +150,7 @@ const Navbar = () => {
                             key={item.text}
                             href="#"
                             onClick={(e) => e.preventDefault()}
-                            className="block px-4 py-2 text-[#2C1B16] hover:bg-[#E9DCC2] hover:text-[#2C1B16] transition-colors duration-150 cursor-pointer"
+                            className="block px-4 py-2 text-center text-[#2C1B16] hover:text-[#8b5a2b] focus-visible:text-[#8b5a2b] transition-colors duration-150 cursor-pointer"
                           >
                             {item.text}
                           </a>
@@ -159,7 +160,7 @@ const Navbar = () => {
                             href={item.link}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="block px-4 py-2 text-[#2C1B16] hover:bg-[#E9DCC2] hover:text-[#2C1B16] transition-colors duration-150"
+                            className="block px-4 py-2 text-center text-[#2C1B16] hover:text-[#8b5a2b] focus-visible:text-[#8b5a2b] transition-colors duration-150"
                           >
                             {item.text}
                           </a>
@@ -167,7 +168,7 @@ const Navbar = () => {
                           <Link
                             key={item.text}
                             to={item.link}
-                            className="block px-4 py-2 text-[#2C1B16] hover:bg-[#E9DCC2] hover:text-[#2C1B16] transition-colors duration-150"
+                            className="block px-4 py-2 text-center text-[#2C1B16] hover:text-[#8b5a2b] focus-visible:text-[#8b5a2b] transition-colors duration-150"
                           >
                             {item.text}
                           </Link>
@@ -176,7 +177,7 @@ const Navbar = () => {
                     ) : (
                       dropdown.tournaments.map((tournament) => (
                         <div key={tournament.title} className="relative group/sub">
-                          <button className="w-full flex justify-between items-center px-4 py-2 text-[#2C1B16] hover:bg-[#E9DCC2] hover:text-[#2C1B16] transition-colors duration-150 font-semibold text-left leading-tight">
+                          <button className="w-full flex justify-center items-center px-4 py-2 text-[#2C1B16] hover:text-[#8b5a2b] focus-visible:text-[#8b5a2b] transition-colors duration-150 font-semibold text-center leading-tight">
                             <span className="pr-2">{tournament.title}</span>
                             <svg
                               className="w-4 h-4 transform group-hover/sub:translate-x-1 transition-transform ml-2 flex-shrink-0"
@@ -201,7 +202,7 @@ const Navbar = () => {
                                   href={subItem.link}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="block px-4 py-2 text-[#2C1B16] hover:bg-[#E9DCC2] hover:text-[#2C1B16] transition-colors duration-150 text-sm font-medium whitespace-normal leading-snug"
+                                  className="block px-4 py-2 text-center text-[#2C1B16] hover:text-[#8b5a2b] focus-visible:text-[#8b5a2b] transition-colors duration-150 text-sm font-medium whitespace-normal leading-snug"
                                 >
                                   {subItem.text}
                                 </a>
