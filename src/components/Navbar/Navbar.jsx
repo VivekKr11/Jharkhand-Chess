@@ -253,7 +253,7 @@ const Navbar = () => {
 
       {/* Mobile Dropdown Menu */}
       {isOpen && (
-        <div className="md:hidden mt-4 p-6 rounded-lg glass bg-white bg-opacity-90 transition-all duration-300 ease-in-out">
+        <div className="border-t border-[#d8cdbb] bg-[#F8F4E1] p-6 shadow-lg md:hidden">
           {desktopDropdownItems.map((dropdown) => (
             <div key={dropdown.title} className="mb-4">
               <button
