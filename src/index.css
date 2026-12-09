@@ -11,5 +11,64 @@
   border: 1px solid rgba(255, 255, 255, 0.61);
 }
 .custom-gradient {
-  background: linear-gradient(to right, #ffc394, #fff5cd 50%, #ffc394 100%);
+  background: #F8F4E1;
+}
+.home-showcase {
+  background: #F8F4E1;
+  width: 100%;
+}
+.home-showcase-image {
+  object-position: center 42%;
+  image-rendering: auto;
+}
+.home-showcase-overlay {
+  background: transparent;
+}
+.home-tournament-band {
+  background: transparent;
+}
+.home-tournament-carousel .tournament-embla .embla__slide__number {
+  min-height: 5rem;
+  padding: .45rem .65rem;
+  background: #F8F4E1;
+  border-color: rgba(44, 27, 22, .2);
+  box-shadow: 0 5px 15px rgba(44, 27, 22, .1);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.home-tournament-carousel .embla__slide__number .font-bold.leading-snug {
+  font-size: .82rem;
+  line-height: 1.35;
+}
+.home-tournament-carousel .embla__slide__number img {
+  max-height: 3rem;
+}
+.home-tournament-carousel .embla__slide__number a {
+  margin-top: .15rem;
+  padding: .2rem .5rem;
+}
+.home-tournament-carousel {
+  padding: 0 3rem;
+}
+.home-tournament-carousel .tournament-embla .embla__controls {
+  width: calc(100% + 4rem);
+  left: -2rem;
+  right: -2rem;
+}
+@media (min-width: 750px) {
+  .home-tournament-carousel .tournament-embla .embla__slide {
+    flex-basis: 50%;
+  }
+}
+@media (min-width: 1200px) {
+  .home-tournament-carousel .tournament-embla .embla__slide {
+    flex-basis: 33.333%;
+  }
+}
+.updates-marquee {
+  animation: updates-marquee-scroll 34s linear infinite;
+}
+@keyframes updates-marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
 }

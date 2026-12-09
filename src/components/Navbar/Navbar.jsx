@@ -92,18 +92,36 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="bg-transparent absolute top-0 w-full z-10 container left-0 right-0 m-auto p-5">
-      <div className="flex justify-between items-center">
-        <div className="flex items-center justify-start gap-5">
-          <Link to="/" onClick={closeMenu} className="text-white font-bold text-xl">
-            <img className="h-[50px]" src="./logo/logo.png" alt="Logo" />
+    <nav className="sticky top-0 z-50 w-full bg-[#F8F4E1] shadow-md">
+      <div className="border-b border-[#2C1B16]/15 bg-[#F8F4E1]">
+        <div className="container mx-auto flex items-center justify-between gap-4 px-5 py-3 md:py-4">
+          <Link to="/" onClick={closeMenu} className="flex shrink-0 items-center gap-3 text-[#2C1B16]">
+            <img className="h-[42px] md:h-[48px]" src="./logo/logo.png" alt="All Jharkhand Chess Association logo" />
+            <span className="flex flex-col leading-tight">
+              <span className="text-base font-extrabold tracking-[.08em] sm:text-lg">AJCA</span>
+            </span>
           </Link>
+          <div className="hidden flex-col text-center text-[#2C1B16] sm:flex">
+            <span className="font-playfair text-lg font-bold uppercase tracking-wide md:text-2xl">All Jharkhand Chess Association</span>
+            <span className="font-playfair text-xs italic md:text-sm">Jharkhand Society Regn. No. 282 / 2013-14</span>
+            <span className="text-[10px] font-medium md:text-xs">Affiliated to AICF · Recognised by Jharkhand Olympic Association</span>
+          </div>
+          <Link to="/contact" className="shrink-0 rounded-lg bg-[#2C1B16] px-3 py-2 text-xs font-bold text-[#F8F4E1] transition hover:bg-[#493127] sm:px-4 sm:text-sm">
+            Contact Us <span className="ml-1" aria-hidden="true">→</span>
+          </Link>
+        </div>
+      </div>
+
+      <div className="bg-[#2C1B16]">
+       <div className="container mx-auto flex items-center px-5">
+        <div className="flex min-h-12 flex-1 items-center justify-start gap-5 md:justify-center">
 
           {/* Desktop Menu */}
-          <div className="hidden md:flex justify-start gap-10 items-center">
+          <div className="hidden items-center justify-start gap-6 md:mx-auto md:flex lg:gap-9">
+            <Link to="/" onClick={closeMenu} className="text-sm font-bold text-[#F8F4E1] transition-colors hover:text-[#d4a853] lg:text-base">Home</Link>
             {desktopDropdownItems.map((dropdown) => (
               <div key={dropdown.title} className="relative group">
-                <button className="text-[#2C1B16] font-bold text-lg hover:text-[#E1DBD8] transition-colors flex items-center gap-1">
+                <button className="flex items-center gap-1 text-sm font-bold text-[#F8F4E1] transition-colors hover:text-[#d4a853] lg:text-base">
                   {dropdown.title}
                   <svg
                     className={`w-4 h-4 transition-transform duration-200 group-hover:rotate-180 ${activeDropdown === dropdown.title ? "rotate-180" : ""
@@ -123,7 +141,7 @@ const Navbar = () => {
 
                 {/* Main Dropdown Panel */}
                 {(!dropdown.isMultiTournament || dropdown.tournaments.length > 0) && (
-                  <div className="absolute hidden group-hover:block top-full left-0 bg-[#E1DBD8] min-w-[330px] rounded-xl shadow-lg py-3 space-y-2 transition-all duration-300 origin-top transform opacity-0 group-hover:opacity-100 group-hover:translate-y-0 -translate-y-2">
+                  <div className="absolute hidden group-hover:block top-full left-1/2 -translate-x-1/2 bg-[#F8F4E1] min-w-[330px] overflow-hidden rounded-xl border border-[#2C1B16]/15 py-2 shadow-xl shadow-[#2C1B16]/15 transition-all duration-300 origin-top transform opacity-0 group-hover:opacity-100 group-hover:translate-y-0 -translate-y-2">
                     {!dropdown.isMultiTournament ? (
                       dropdown.items.map((item) =>
                         item.inactive ? (
@@ -131,7 +149,7 @@ const Navbar = () => {
                             key={item.text}
                             href="#"
                             onClick={(e) => e.preventDefault()}
-                            className="block px-4 py-2 text-[#2C1B16] hover:bg-[#2C1B16] hover:text-[#E1DBD8] transition-colors duration-150 cursor-pointer"
+                            className="block px-4 py-2 text-[#2C1B16] hover:bg-[#E9DCC2] hover:text-[#2C1B16] transition-colors duration-150 cursor-pointer"
                           >
                             {item.text}
                           </a>
@@ -141,7 +159,7 @@ const Navbar = () => {
                             href={item.link}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="block px-4 py-2 text-[#2C1B16] hover:bg-[#2C1B16] hover:text-[#E1DBD8] transition-colors duration-150"
+                            className="block px-4 py-2 text-[#2C1B16] hover:bg-[#E9DCC2] hover:text-[#2C1B16] transition-colors duration-150"
                           >
                             {item.text}
                           </a>
@@ -149,7 +167,7 @@ const Navbar = () => {
                           <Link
                             key={item.text}
                             to={item.link}
-                            className="block px-4 py-2 text-[#2C1B16] hover:bg-[#2C1B16] hover:text-[#E1DBD8] transition-colors duration-150"
+                            className="block px-4 py-2 text-[#2C1B16] hover:bg-[#E9DCC2] hover:text-[#2C1B16] transition-colors duration-150"
                           >
                             {item.text}
                           </Link>
@@ -158,7 +176,7 @@ const Navbar = () => {
                     ) : (
                       dropdown.tournaments.map((tournament) => (
                         <div key={tournament.title} className="relative group/sub">
-                          <button className="w-full flex justify-between items-center px-4 py-2 text-[#2C1B16] hover:bg-[#2C1B16] hover:text-[#E1DBD8] transition-colors duration-150 font-semibold text-left leading-tight">
+                          <button className="w-full flex justify-between items-center px-4 py-2 text-[#2C1B16] hover:bg-[#E9DCC2] hover:text-[#2C1B16] transition-colors duration-150 font-semibold text-left leading-tight">
                             <span className="pr-2">{tournament.title}</span>
                             <svg
                               className="w-4 h-4 transform group-hover/sub:translate-x-1 transition-transform ml-2 flex-shrink-0"
@@ -176,14 +194,14 @@ const Navbar = () => {
                           </button>
 
                           <div className="absolute hidden group-hover/sub:block left-full top-0 pl-1 origin-left">
-                            <div className="bg-[#E1DBD8] w-[260px] rounded-xl shadow-lg py-2 space-y-1">
+                            <div className="bg-[#F8F4E1] w-[260px] overflow-hidden rounded-xl border border-[#2C1B16]/15 shadow-xl shadow-[#2C1B16]/15 py-2 space-y-1">
                               {tournament.items.map((subItem) => (
                                 <a
                                   key={subItem.text}
                                   href={subItem.link}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="block px-4 py-2 text-[#2C1B16] hover:bg-[#2C1B16] hover:text-[#E1DBD8] transition-colors duration-150 text-sm font-medium whitespace-normal leading-snug"
+                                  className="block px-4 py-2 text-[#2C1B16] hover:bg-[#E9DCC2] hover:text-[#2C1B16] transition-colors duration-150 text-sm font-medium whitespace-normal leading-snug"
                                 >
                                   {subItem.text}
                                 </a>
@@ -201,28 +219,18 @@ const Navbar = () => {
             <a
               href="#"
               onClick={(e) => e.preventDefault()}
-              className="text-[#2C1B16] font-bold text-lg hover:text-[#E1DBD8] transition-colors cursor-pointer"
+              className="cursor-pointer text-sm font-bold text-[#F8F4E1] transition-colors hover:text-[#d4a853] lg:text-base"
             >
               Gallery
             </a>
           </div>
         </div>
 
-        {/* Desktop Contact Button */}
-        <div className="hidden md:flex items-center">
-          <Link
-            to="/contact"
-            className="bg-[#E1DBD8] p-3 rounded-xl shadow-lg font-bold cursor-pointer text-[#2C1B16] hover:text-[#E1DBD8] hover:bg-[#2C1B16] transition-colors duration-300 text-lg inline-block"
-          >
-            Contact Us
-          </Link>
-        </div>
-
         {/* Mobile Hamburger Menu */}
         <div className="md:hidden flex items-center">
           <button
             onClick={toggleMenu}
-            className="text-[#2C1B16] focus:outline-none transition-transform duration-300"
+            className="text-[#F8F4E1] focus:outline-none transition-transform duration-300"
           >
             <svg
               className="w-6 h-6"
@@ -238,6 +246,7 @@ const Navbar = () => {
               />
             </svg>
           </button>
+        </div>
         </div>
       </div>
 

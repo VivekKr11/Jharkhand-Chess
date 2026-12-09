@@ -19,7 +19,7 @@ import "swiper/css";
 import "swiper/css/pagination";
 import "./styles.css";
 
-const FEATURED_EVENTS = [
+export const FEATURED_EVENTS = [
   {
     id: 1,
     image: "/events/2.jpg",
@@ -391,7 +391,7 @@ export default function News() {
   };
 
   return (
-    <section className="py-12 md:py-16 bg-gradient-to-b from-white via-[#FDF6EF]/45 to-white">
+    <section id="featured-events" className="py-12 md:py-16 bg-gradient-to-b from-white via-[#FDF6EF]/45 to-white">
       {/* Section Title */}
       <div className="container mx-auto px-4">
         <div className="flex items-center gap-2 md:gap-4 justify-center">
