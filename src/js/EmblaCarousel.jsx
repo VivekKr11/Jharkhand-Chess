@@ -25,7 +25,7 @@ const EmblaCarousel = (props) => {
   } = usePrevNextButtons(emblaApi);
 
   return (
-    <section className="embla">
+    <section className="embla tournament-embla">
       <div className="embla__controls">
         <NextButton
           onClick={onNextButtonClick}
@@ -43,7 +43,7 @@ const EmblaCarousel = (props) => {
         <div className="embla__container">
           {slides.map((slide, index) => (
             <div className="embla__slide cursor-pointer" key={index}>
-              <div className="embla__slide__number text-[#2C1B16] font-playfair flex items-center justify-between gap-3 md:gap-4 w-[300px] md:w-[500px] h-[7rem] md:h-[10rem] p-3 md:p-4 text-left">
+              <div className="embla__slide__number text-[#2C1B16] font-playfair flex items-center justify-between gap-3 md:gap-4 w-full min-h-[7rem] p-3 md:p-4 text-left">
                 {slide.title ? (
                   <div className="flex items-center gap-3 md:gap-4 w-full">
                     <div>
@@ -57,6 +57,11 @@ const EmblaCarousel = (props) => {
                       <div className="text-xs sm:text-sm md:text-base font-bold leading-snug">
                         {slide.title}
                       </div>
+                      {slide.info && (
+                        <div className="mt-1 text-[10px] font-sans font-semibold text-[#815b4f] md:text-xs">
+                          {slide.info}
+                        </div>
+                      )}
                       {slide.brochure && (
                         <div className="mt-1.5 md:mt-2">
                           <a
