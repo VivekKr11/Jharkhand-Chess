@@ -72,7 +72,6 @@
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
 }
-
 .site-nav {
   color: #2C1B16;
 }
@@ -530,10 +529,6 @@
   .home-about {
     display: flex;
     flex-direction: column;
-  }
-  .home-news li button {
-    padding-top: 6px;
-    padding-bottom: 6px;
   }
   .home-featured {
     margin-top: auto;

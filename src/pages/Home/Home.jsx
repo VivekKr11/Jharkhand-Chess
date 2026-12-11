@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Megaphone, ChevronRight } from "lucide-react";
+import { Megaphone, Newspaper, ChevronRight } from "lucide-react";
 import ImageGallery from "./ImageGallery.jsx";
 import Info from "./Info/Info.jsx";
 import News, { FEATURED_EVENTS } from "./News/News.jsx";
@@ -26,11 +26,9 @@ const Home = () => {
         <div className="updates-marquee flex w-max py-2 hover:[animation-play-state:paused]">
           {[0, 1].map((copy) => (
             <div key={copy} aria-hidden={copy === 1} className="flex shrink-0 items-center">
-              {FEATURED_EVENTS.slice(0, 2).map((event) => (
-                <span key={event.id} className="mx-6 inline-block whitespace-nowrap text-sm">
-                  {event.title} · {event.date}
-                </span>
-              ))}
+              <span className="mx-6 inline-block whitespace-nowrap text-sm">
+                Upcoming: 1st Chess GuruCool Jharkhand School Open Chess Tournament 2026 scheduled on 20 December 2026 at Palash Auditorium, Doranda, Ranchi (Event Code: 2026/AJCA/E-23) — Total Cash Prize: ₹50,000 &amp; 42 Trophies | Entry Fee: ₹600.
+              </span>
             </div>
           ))}
         </div>
@@ -47,22 +45,14 @@ const Home = () => {
 
         <aside className="home-panel home-news flex flex-col overflow-hidden lg:order-1">
           <h2 className="home-panel-heading"><Link to="/news">Latest News</Link></h2>
-          <ul className="flex flex-1 flex-col divide-y divide-[#2C1B16]/10 px-5">
-            {FEATURED_EVENTS.slice(0, 4).map((event) => (
-              <li key={event.id} className="flex flex-1">
-                <button type="button" onClick={() => setSelectedEvent(event)} className="group flex w-full items-center gap-3 py-2 text-left text-[#2C1B16]">
-                  <ChevronRight className="h-4 w-4 shrink-0 text-[#2C1B16] transition-transform group-hover:translate-x-1" />
-                  <span>
-                    <span className="block text-sm leading-snug">{event.title}</span>
-                    <span className="mt-1 block text-xs text-[#745f54]">{event.date}</span>
-                  </span>
-                </button>
-              </li>
-            ))}
-          </ul>
-          <Link to="/news" className="home-pill mx-auto mb-4">
-            View More <ChevronRight className="h-4 w-4" />
-          </Link>
+          <div className="flex flex-1 flex-col items-center justify-center px-5 py-5 text-center">
+            <Newspaper className="my-3 h-20 w-20 text-[#2C1B16]" strokeWidth={1.7} aria-hidden="true" />
+            <h3 className="mt-2 text-lg font-bold text-[#2C1B16]">News Updates</h3>
+            <p className="mt-2 text-sm leading-snug text-[#2C1B16]">No news at the moment.</p>
+            <Link to="/news" className="home-pill mt-4">
+              View More <ChevronRight className="h-4 w-4" />
+            </Link>
+          </div>
         </aside>
 
         <aside className="home-panel home-announcement flex flex-col overflow-hidden lg:order-3">
