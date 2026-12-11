@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Mail } from "lucide-react";
+import SiteSearch from "./SiteSearch.jsx";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -118,7 +119,7 @@ const Navbar = () => {
         <div className="flex min-h-12 flex-1 items-center justify-start gap-5 md:justify-center">
 
           {/* Desktop Menu */}
-          <div className="hidden items-center justify-start gap-6 md:mx-auto md:flex lg:gap-9">
+          <div className="hidden items-center justify-start gap-4 md:mx-auto md:flex lg:gap-9">
             <Link to="/" onClick={closeMenu} className="text-sm font-bold text-[#F8F4E1] transition-colors hover:text-[#d4a853] lg:text-base">Home</Link>
             {desktopDropdownItems.map((dropdown) => (
               <div key={dropdown.title} className="relative group">
@@ -217,18 +218,20 @@ const Navbar = () => {
               </div>
             ))}
 
-            <a
-              href="#"
-              onClick={(e) => e.preventDefault()}
+            <Link
+              to="/gallery"
+              onClick={closeMenu}
               className="cursor-pointer text-sm font-bold text-[#F8F4E1] transition-colors hover:text-[#d4a853] lg:text-base"
             >
               Gallery
-            </a>
+            </Link>
+            <SiteSearch />
           </div>
         </div>
 
         {/* Mobile Hamburger Menu */}
-        <div className="md:hidden flex items-center">
+        <div className="md:hidden flex items-center gap-2">
+          <SiteSearch />
           <button
             onClick={toggleMenu}
             className="text-[#F8F4E1] focus:outline-none transition-transform duration-300"
@@ -364,16 +367,13 @@ const Navbar = () => {
           ))}
 
           <div className="mb-4">
-            <a
-              href="#"
-              onClick={(e) => {
-                e.preventDefault();
-                closeMenu();
-              }}
+            <Link
+              to="/gallery"
+              onClick={closeMenu}
               className="w-full text-left text-[#2C1B16] font-bold text-lg py-2 block cursor-pointer"
             >
               Gallery
-            </a>
+            </Link>
           </div>
 
           <Link

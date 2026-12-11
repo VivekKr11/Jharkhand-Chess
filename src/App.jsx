@@ -15,6 +15,9 @@ import Coaches from "./pages/Coaches";
 import AffiliatedUnits from "./pages/AffiliatedUnits";
 import Downloads from "./pages/Downloads";
 import ContactUs from "./pages/ContactUs";
+import ReportsPage from "./pages/ReportsPage";
+import GalleryPage from "./pages/GalleryPage";
+import AnnouncementsPage from "./pages/AnnouncementsPage";
 
 function App() {
   return (
@@ -22,6 +25,10 @@ function App() {
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/news" element={<ReportsPage />} />
+        <Route path="/featured-events" element={<ReportsPage />} />
+        <Route path="/gallery" element={<GalleryPage />} />
+        <Route path="/announcements" element={<AnnouncementsPage />} />
         <Route path="/about" element={<AboutUs />} />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/aboutus" element={<AboutUs />} />

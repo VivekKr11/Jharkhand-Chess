@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
-    <div className="bg-[#F8F4E1]">
+    <div className="border-t border-[#2C1B16] bg-[#F8F4E1]">
       <footer className="container m-auto">
         <div className="w-full max-w-screen-xl mx-auto p-4 md:py-8">
           <div className="sm:flex sm:items-center sm:justify-between">
@@ -58,7 +58,19 @@ const Footer = () => {
               </li>
             </ul>
           </div>
-          <hr className="my-6 border-[#2C1B16] sm:mx-auto lg:my-8" />
+          <hr className="my-6 border-[#b9aa96] sm:mx-auto" />
+          <section aria-label="Affiliated organizations" className="flex flex-wrap items-center justify-center gap-6 sm:gap-10">
+            {[
+              { src: "/logo/footerLogo1.png", alt: "All India Chess Federation" },
+              { src: "/logo/footeLogo2.png", alt: "International Chess Federation" },
+              { src: "/logo/footerLogo3.png", alt: "Chess federation partner" },
+              { src: "/logo/footerLogo4.png", alt: "Ministry of Youth Affairs and Sports, Government of India" },
+              { src: "/logo/footerLogo5.png", alt: "Sports India" },
+            ].map((partner) => (
+              <img key={partner.src} src={partner.src} alt={partner.alt} className="h-14 w-24 object-contain" />
+            ))}
+          </section>
+          <hr className="my-6 border-[#b9aa96] sm:mx-auto" />
         </div>
       </footer>
       <div className="w-full bg-[#2C1B16] text-[#E1DBD8] flex justify-center font-semibold text-[14px] p-2 text-center">

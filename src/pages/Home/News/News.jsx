@@ -1,6 +1,7 @@
-import React, { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Pagination, Autoplay } from "swiper/modules";
+import { Autoplay } from "swiper/modules";
 import {
   Calendar,
   MapPin,
@@ -8,7 +9,6 @@ import {
   Clock,
   Trophy,
   Award,
-  ArrowRight,
   X,
   ChevronLeft,
   ChevronRight,
@@ -16,8 +16,6 @@ import {
 } from "lucide-react";
 
 import "swiper/css";
-import "swiper/css/pagination";
-import "./styles.css";
 
 export const FEATURED_EVENTS = [
   {
@@ -355,9 +353,10 @@ export const FEATURED_EVENTS = [
   },
 ];
 
-export default function News() {
-  const [selectedEvent, setSelectedEvent] = useState(null);
+export default function News({ selectedEvent, setSelectedEvent }) {
   const swiperRef = useRef(null);
+  const { pathname } = useLocation();
+  const pageTitle = pathname === "/news" ? "Latest News" : pathname === "/featured-events" ? "Featured Events" : null;
 
   useEffect(() => {
     const handleKeyDown = (e) => {
@@ -377,7 +376,7 @@ export default function News() {
       document.body.style.overflow = "";
       window.removeEventListener("keydown", handleKeyDown);
     };
-  }, [selectedEvent]);
+  }, [selectedEvent, setSelectedEvent]);
 
   const currentIndex = selectedEvent
     ? FEATURED_EVENTS.findIndex((ev) => ev.id === selectedEvent.id)
@@ -391,41 +390,59 @@ export default function News() {
   };
 
   return (
-    <section id="featured-events" className="py-12 md:py-16 bg-gradient-to-b from-white via-[#FDF6EF]/45 to-white">
-      {/* Section Title */}
-      <div className="container mx-auto px-4">
-        <div className="flex items-center gap-2 md:gap-4 justify-center">
-          <img
-            src="/logo/horse.png"
-            className="h-[52px] md:h-[88px] object-contain"
-            alt="Knight Left"
-          />
-          <div className="text-center">
-            <h1 className="font-cinzel font-bold text-[26px] sm:text-[34px] md:text-[54px] text-[#2C1B16] leading-tight">
-              FEATURED EVENTS
-            </h1>
-            <div className="mx-auto mt-1 h-1 w-24 rounded-full bg-gradient-to-r from-transparent via-[#d4a853] to-transparent" />
+    <section id={pageTitle ? undefined : "featured-events"} className={pageTitle ? "reports-page" : "home-featured"} aria-labelledby="featured-events-heading">
+      {pageTitle ? (
+        <>
+          <div className="reports-heading">
+            <img src="/logo/horse.png" alt="" />
+            <div>
+              <h1 id="featured-events-heading">{pageTitle}</h1>
+              <p>Official Highlights &amp; Championship Reports 2026</p>
+            </div>
+            <img src="/logo/horse.png" alt="" className="scale-x-[-1]" />
           </div>
-          <img
-            src="/logo/horse.png"
-            className="scale-x-[-1] h-[52px] md:h-[88px] object-contain"
-            alt="Knight Right"
-          />
-        </div>
-        <p className="text-center text-xs sm:text-sm text-[#815b4f] mt-2 font-medium tracking-wide">
-          Official Highlights & Championship Reports 2026
-        </p>
-      </div>
-
-      {/* Carousel */}
-      <div className="container mx-auto px-4 mt-8">
-        <div className="relative sm:px-14">
-          {/* Desktop / Tablet Side Arrows (outside cards, zero overlap) */}
+          <div className="reports-grid">
+            {FEATURED_EVENTS.map((event) => (
+              <article key={event.id} className="report-card">
+                <div className="report-card-image">
+                  {event.image ? (
+                    <img src={event.image} alt="" loading="lazy" />
+                  ) : (
+                    <div className="report-card-placeholder">
+                      <span className="home-event-icon"><Trophy className="h-5 w-5" aria-hidden="true" /></span>
+                      <span>AJCA Championship</span>
+                    </div>
+                  )}
+                  <span className="report-card-badge">{event.badge}</span>
+                  <span className="report-card-date"><Calendar className="h-3 w-3" aria-hidden="true" /> {event.date}</span>
+                </div>
+                <div className="report-card-body">
+                  <h2>{event.title}</h2>
+                  <div className="report-card-meta">
+                    <span><MapPin className="h-4 w-4" aria-hidden="true" /> {event.shortVenue}</span>
+                    <span><Users className="h-4 w-4" aria-hidden="true" /> {event.participants}</span>
+                  </div>
+                  <p>{event.shortDesc}</p>
+                  <div className="report-card-footer">
+                    <span>{event.eventCode}</span>
+                    <button type="button" onClick={() => setSelectedEvent(event)} className="home-pill">
+                      Read More <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                    </button>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </>
+      ) : (
+      <>
+      <h2 id="featured-events-heading" className="home-featured-heading"><Link to="/featured-events">Featured Events</Link></h2>
+      <div className="home-events-carousel">
           <button
             type="button"
             onClick={() => swiperRef.current?.slidePrev()}
             aria-label="Previous event"
-            className="hidden sm:flex items-center justify-center w-10 h-10 rounded-full bg-white/95 hover:bg-[#2C1B16] text-[#2C1B16] hover:text-white border border-[#815b4f]/25 shadow-md transition-all duration-200 absolute left-0 top-1/2 -translate-y-1/2 z-10 cursor-pointer"
+            className="home-carousel-arrow"
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
@@ -434,7 +451,7 @@ export default function News() {
             type="button"
             onClick={() => swiperRef.current?.slideNext()}
             aria-label="Next event"
-            className="hidden sm:flex items-center justify-center w-10 h-10 rounded-full bg-white/95 hover:bg-[#2C1B16] text-[#2C1B16] hover:text-white border border-[#815b4f]/25 shadow-md transition-all duration-200 absolute right-0 top-1/2 -translate-y-1/2 z-10 cursor-pointer"
+            className="home-carousel-arrow home-carousel-next"
           >
             <ChevronRight className="w-5 h-5" />
           </button>
@@ -443,8 +460,8 @@ export default function News() {
             onSwiper={(swiper) => {
               swiperRef.current = swiper;
             }}
-            slidesPerView={3}
-            spaceBetween={24}
+            slidesPerView={2}
+            spaceBetween={12}
             loop={true}
             speed={700}
             autoplay={{
@@ -452,125 +469,32 @@ export default function News() {
               disableOnInteraction: false,
               pauseOnMouseEnter: true,
             }}
-            pagination={{ clickable: true }}
-            modules={[Pagination, Autoplay]}
+            modules={[Autoplay]}
             breakpoints={{
-              320: { slidesPerView: 1, spaceBetween: 16 },
-              640: { slidesPerView: 2, spaceBetween: 20 },
-              1024: { slidesPerView: 3, spaceBetween: 24 },
+              0: { slidesPerView: 1 },
+              480: { slidesPerView: 2 },
             }}
             className="featured-events-swiper"
           >
           {FEATURED_EVENTS.map((ev) => (
             <SwiperSlide key={ev.id}>
-              <article
-                onClick={() => setSelectedEvent(ev)}
-                className="group w-full max-w-md bg-[#F8F4E1] border border-[#2C1B16]/10 hover:border-[#d4a853]/70 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col cursor-pointer"
-              >
-                {/* Card Image */}
-                <div className="relative h-52 sm:h-56 w-full overflow-hidden bg-[#2C1B16]/10">
-                  {ev.image ? (
-                    <img
-                      src={ev.image}
-                      alt={ev.title}
-                      onError={(e) => {
-                        if (e.target.src.endsWith(".jpg")) {
-                          e.target.src = e.target.src.replace(".jpg", ".jpeg");
-                        } else if (e.target.src.endsWith(".jpeg")) {
-                          e.target.src = e.target.src.replace(".jpeg", ".jpg");
-                        }
-                      }}
-                      className="w-full h-full object-cover object-[center_35%] group-hover:scale-105 transition-transform duration-500"
-                    />
-                  ) : (
-                    <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-[#2C1B16] via-[#3d241d] to-[#1f120a] text-[#d4a853] p-4 text-center">
-                      <div className="w-16 h-16 rounded-2xl bg-white/10 border border-[#d4a853]/40 flex items-center justify-center shadow-inner mb-2 group-hover:scale-110 transition-transform duration-300">
-                        <Trophy className="w-8 h-8 text-[#d4a853]" />
-                      </div>
-                      <span className="font-cinzel text-xs font-bold uppercase tracking-wider text-[#d4a853]">
-                        AJCA Championship
-                      </span>
-                    </div>
-                  )}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#2C1B16]/75 via-transparent to-black/20 pointer-events-none" />
-
-                  <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#2C1B16]/90 text-[#d4a853] backdrop-blur-sm border border-[#d4a853]/30">
-                    {ev.badge}
-                  </span>
-
-                  <span className="absolute top-3 right-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-[#FDF6EF]/95 text-[#2C1B16] shadow-sm">
-                    <Calendar className="w-3 h-3 text-[#815b4f]" />
-                    {ev.date}
-                  </span>
-                </div>
-
-                {/* Card Content */}
-                <div className="p-5 flex flex-col flex-1 justify-between text-left">
-                  <div>
-                    <h3 className="font-playfair font-bold text-lg text-[#2C1B16] leading-snug line-clamp-2 group-hover:text-[#58362b] transition-colors">
-                      {ev.title}
-                    </h3>
-
-                    <div className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-[#815b4f] font-medium">
-                      <span className="inline-flex items-center gap-1">
-                        <MapPin className="w-3.5 h-3.5 shrink-0" />
-                        {ev.shortVenue}
-                      </span>
-                      <span className="inline-flex items-center gap-1">
-                        <Users className="w-3.5 h-3.5 shrink-0" />
-                        {ev.participants.split("(")[0].trim()}
-                      </span>
-                    </div>
-
-                    <p className="mt-3 text-xs sm:text-sm text-[#58362b]/90 leading-relaxed line-clamp-2">
-                      {ev.shortDesc}
-                    </p>
-                  </div>
-
-                  <div className="mt-5 pt-3 border-t border-[#2C1B16]/10 flex items-center justify-between">
-                    <span className="text-[11px] font-mono text-[#815b4f]/80 truncate max-w-[175px]">
-                      {ev.eventCode}
-                    </span>
-
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        setSelectedEvent(ev);
-                      }}
-                      className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-[#2C1B16] text-[#d4a853] hover:bg-[#3d2412] transition-colors shadow-sm shrink-0"
-                    >
-                      <span>Read More</span>
-                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
-                    </button>
-                  </div>
-                </div>
-              </article>
+              <button type="button" onClick={() => setSelectedEvent(ev)} className="home-event">
+                <span className="home-event-icon" aria-hidden="true">
+                  <Trophy className="h-5 w-5" />
+                </span>
+                <span className="min-w-0">
+                  <span className="block text-sm font-bold leading-snug">{ev.title}</span>
+                  <span className="mt-1 block text-xs text-[#745f54]">{ev.date}</span>
+                </span>
+                <ChevronRight className="home-event-arrow h-4 w-4" aria-hidden="true" />
+              </button>
             </SwiperSlide>
           ))}
           </Swiper>
-        </div>
-
-        {/* Mobile Bottom Arrows (below cards, zero overlap) */}
-        <div className="flex sm:hidden items-center justify-center gap-4 mt-1">
-          <button
-            type="button"
-            onClick={() => swiperRef.current?.slidePrev()}
-            aria-label="Previous event"
-            className="flex items-center justify-center w-10 h-10 rounded-full bg-white hover:bg-[#2C1B16] text-[#2C1B16] hover:text-white border border-[#815b4f]/25 shadow-sm transition-all duration-200"
-          >
-            <ChevronLeft className="w-5 h-5" />
-          </button>
-          <button
-            type="button"
-            onClick={() => swiperRef.current?.slideNext()}
-            aria-label="Next event"
-            className="flex items-center justify-center w-10 h-10 rounded-full bg-white hover:bg-[#2C1B16] text-[#2C1B16] hover:text-white border border-[#815b4f]/25 shadow-sm transition-all duration-200"
-          >
-            <ChevronRight className="w-5 h-5" />
-          </button>
-        </div>
       </div>
+      <Link to="/featured-events" className="home-featured-more">View More <ChevronRight className="h-4 w-4" aria-hidden="true" /></Link>
+      </>
+      )}
 
       {/* Event Details Modal */}
       {selectedEvent && (
