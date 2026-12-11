@@ -7,7 +7,7 @@ const pages = [
   { title: "Home", to: "/", keywords: "ajca news announcement upcoming tournament" },
   { title: "Latest News", to: "/news", keywords: "news championship reports" },
   { title: "Featured Events", to: "/featured-events", keywords: "featured championship reports" },
-  { title: "Image Gallery", to: "/gallery", keywords: "images photos photographs chess" },
+  { title: "Image Gallery", to: "/image-gallery", keywords: "images photos photographs chess" },
   { title: "Announcement", to: "/announcements", keywords: "upcoming tournament updates" },
   { title: "About Us", to: "/about", keywords: "association mission vision chess jharkhand" },
   { title: "Contact Us", to: "/contact", keywords: "contact address phone email inquiry" },

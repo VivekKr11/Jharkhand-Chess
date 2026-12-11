@@ -16,7 +16,7 @@ const ImageGallery = () => {
   return (
     <section id="home-gallery" className="home-gallery" aria-labelledby="home-gallery-heading">
       <h2 id="home-gallery-heading" className="home-gallery-heading">
-        <Images className="h-5 w-5" aria-hidden="true" /> <Link to="/gallery">Image Gallery</Link>
+        <Images className="h-5 w-5" aria-hidden="true" /> <Link to="/image-gallery">Image Gallery</Link>
       </h2>
       <div className="home-gallery-row">
         <button type="button" className="home-carousel-arrow" onClick={() => scrollGallery(-1)} aria-label="Previous gallery images">
@@ -34,7 +34,7 @@ const ImageGallery = () => {
         </button>
       </div>
       <div className="mt-4 text-center">
-        <Link to="/gallery" className="home-pill">View More <ChevronRight className="h-4 w-4" aria-hidden="true" /></Link>
+        <Link to="/image-gallery" className="home-pill">View More <ChevronRight className="h-4 w-4" aria-hidden="true" /></Link>
       </div>
     </section>
   );

@@ -218,13 +218,14 @@ const Navbar = () => {
               </div>
             ))}
 
-            <Link
-              to="/gallery"
-              onClick={closeMenu}
+            <a
+              href="#"
+              aria-disabled="true"
+              onClick={(e) => e.preventDefault()}
               className="cursor-pointer text-sm font-bold text-[#F8F4E1] transition-colors hover:text-[#d4a853] lg:text-base"
             >
               Gallery
-            </Link>
+            </a>
             <SiteSearch />
           </div>
         </div>
@@ -367,13 +368,17 @@ const Navbar = () => {
           ))}
 
           <div className="mb-4">
-            <Link
-              to="/gallery"
-              onClick={closeMenu}
+            <a
+              href="#"
+              aria-disabled="true"
+              onClick={(e) => {
+                e.preventDefault();
+                closeMenu();
+              }}
               className="w-full text-left text-[#2C1B16] font-bold text-lg py-2 block cursor-pointer"
             >
               Gallery
-            </Link>
+            </a>
           </div>
 
           <Link

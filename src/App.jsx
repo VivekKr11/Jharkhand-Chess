@@ -17,6 +17,7 @@ import Downloads from "./pages/Downloads";
 import ContactUs from "./pages/ContactUs";
 import ReportsPage from "./pages/ReportsPage";
 import GalleryPage from "./pages/GalleryPage";
+import EventGalleryPage from "./pages/EventGalleryPage";
 import AnnouncementsPage from "./pages/AnnouncementsPage";
 
 function App() {
@@ -27,7 +28,9 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/news" element={<ReportsPage />} />
         <Route path="/featured-events" element={<ReportsPage />} />
-        <Route path="/gallery" element={<GalleryPage />} />
+        <Route path="/gallery" element={<EventGalleryPage />} />
+        <Route path="/gallery/:eventId" element={<EventGalleryPage />} />
+        <Route path="/image-gallery" element={<GalleryPage />} />
         <Route path="/announcements" element={<AnnouncementsPage />} />
         <Route path="/about" element={<AboutUs />} />
         <Route path="/about-us" element={<AboutUs />} />
