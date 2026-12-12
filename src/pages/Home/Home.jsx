@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Megaphone, Newspaper, ChevronRight } from "lucide-react";
+import { Megaphone, Newspaper, ChevronRight, Calendar, MapPin, FileText } from "lucide-react";
 import ImageGallery from "./ImageGallery.jsx";
 import Info from "./Info/Info.jsx";
 import News, { FEATURED_EVENTS } from "./News/News.jsx";
@@ -57,13 +57,65 @@ const Home = () => {
 
         <aside className="home-panel home-announcement flex flex-col overflow-hidden lg:order-3">
           <h2 className="home-panel-heading"><Link to="/announcements">Announcement</Link></h2>
-          <div className="flex flex-1 flex-col items-center justify-center px-5 py-5 text-center">
-            <Megaphone className="my-3 h-20 w-20 text-[#2C1B16]" strokeWidth={1.7} aria-hidden="true" />
-            <h3 className="mt-2 text-lg font-bold text-[#2C1B16]">Upcoming Tournament</h3>
-            <p className="mt-2 text-sm leading-snug text-[#2C1B16]">No upcoming announcements at the moment.</p>
-            <Link to="/announcements" className="home-pill mt-4">
-              Read More <ChevronRight className="h-4 w-4" />
-            </Link>
+          <div className="flex flex-1 flex-col justify-between px-4 py-4 text-left">
+            <div className="space-y-3">
+              <div className="flex items-center justify-center gap-2 text-center">
+                <Megaphone className="h-5 w-5 shrink-0 text-[#2C1B16]" aria-hidden="true" />
+                <h3 className="text-base font-bold text-[#2C1B16]">Upcoming Tournaments</h3>
+              </div>
+
+              <div className="space-y-2.5">
+                <div className="rounded-xl border border-[#2C1B16]/15 bg-white/80 p-3 shadow-sm">
+                  <p className="text-xs font-bold leading-snug text-[#2C1B16]">
+                    1st Chess GuruCool Jharkhand School Open Chess Tournament 2026
+                  </p>
+                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[#58362b]">
+                    <span className="inline-flex items-center gap-1">
+                      <Calendar className="h-3 w-3" /> 20 Dec 2026
+                    </span>
+                    <span className="inline-flex items-center gap-1">
+                      <MapPin className="h-3 w-3" /> Ranchi
+                    </span>
+                  </div>
+                  <a
+                    href="https://jharkhandchess.in/pdf/1st%20Chess%20Gurucool%20Jharkhand%20School%20Open2026.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-[#6A0E1B] hover:underline"
+                  >
+                    <FileText className="h-3 w-3" /> View Brochure
+                  </a>
+                </div>
+
+                <div className="rounded-xl border border-[#2C1B16]/15 bg-white/80 p-3 shadow-sm">
+                  <p className="text-xs font-bold leading-snug text-[#2C1B16]">
+                    1st Chessmasters Club Bokaro Open Rapid Chess Tournament 2027
+                  </p>
+                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[#58362b]">
+                    <span className="inline-flex items-center gap-1">
+                      <Calendar className="h-3 w-3" /> 10 Jan 2027
+                    </span>
+                    <span className="inline-flex items-center gap-1">
+                      <MapPin className="h-3 w-3" /> Bokaro
+                    </span>
+                  </div>
+                  <a
+                    href="https://jharkhandchess.in/pdf/1st%20CHESSMASTERS%20CLUB%20OPEN%20RAPID%20%20Chess%20Tournament%202027.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-[#6A0E1B] hover:underline"
+                  >
+                    <FileText className="h-3 w-3" /> View Brochure
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div className="mt-4 flex justify-center">
+              <Link to="/announcements" className="home-pill">
+                Read More <ChevronRight className="h-4 w-4" />
+              </Link>
+            </div>
           </div>
         </aside>
       </section>

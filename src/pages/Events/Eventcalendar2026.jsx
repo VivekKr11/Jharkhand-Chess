@@ -377,6 +377,18 @@ const events = [
     result: null,
     certificateEventId: null
   },
+  {
+    id: 30,
+    name: "1st Chessmasters Club Bokaro Open Rapid Chess Tournament 2027",
+    code: "2026/AJCA/E-25",
+    startDate: "2027-01-10",
+    endDate: "2027-01-10",
+    place: "Bokaro",
+    category: "Other",
+    brochure: "https://jharkhandchess.in/pdf/1st%20CHESSMASTERS%20CLUB%20OPEN%20RAPID%20%20Chess%20Tournament%202027.pdf",
+    result: null,
+    certificateEventId: null
+  },
 ];
 
 const formatDate = (dateStr) => {
