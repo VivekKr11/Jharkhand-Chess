@@ -351,6 +351,83 @@ export const FEATURED_EVENTS = [
       "The All Jharkhand Chess Association extends its heartfelt congratulations to Open Champion Rayaan Mikael Rozario and Girls Champion Nandi Pritika, along with all participating players, and expresses sincere gratitude to AICF, tournament officials, arbiters, participating state associations, parents, Sarala Birla Public School, and all supporters.",
     ],
   },
+  {
+    id: 9,
+    image: null,
+    badge: "State Championship",
+    title: "2nd Jharkhand State Schools Rapid Open & Girls Chess Championship – 2026",
+    eventCode: "2026/AJCA/E-18",
+    date: "30th August 2026",
+    venue: "Sarala Birla Public School, Mahilong, Ranchi, Jharkhand",
+    shortVenue: "Sarala Birla Public School, Ranchi",
+    participants: "307 Players (12 Categories)",
+    format: "Swiss System | 10 min + 5 sec increment",
+    shortDesc:
+      "307 young school chess players competed across 12 age categories in rapid format at Sarala Birla Public School, Ranchi.",
+    winners: [
+      {
+        category: "Under-7 Open Category",
+        list: ["Vihaan Pradip More – Champion", "Avyan Saraf – Runner-up"],
+      },
+      {
+        category: "Under-7 Girls Category",
+        list: ["Ishanvi Sinha – Champion", "Saanvi Agrawal – Runner-up"],
+      },
+      {
+        category: "Under-9 Open Category",
+        list: ["Krishank Ridit – Champion", "Bhargav Daksh Shandilya – Runner-up"],
+      },
+      {
+        category: "Under-9 Girls Category",
+        list: ["T Niharika – Champion", "Ojasvi Dharnidharka – Runner-up"],
+      },
+      {
+        category: "Under-11 Open Category",
+        list: ["Vivaan Basak – Champion", "Rudra Nil Roy – Runner-up"],
+      },
+      {
+        category: "Under-11 Girls Category",
+        list: ["Naira Aditya – Champion", "Rhesa Myra Lakra – Runner-up"],
+      },
+      {
+        category: "Under-13 Open Category",
+        list: ["Shashish Kumar Singh – Champion", "Sachith Arun – Runner-up"],
+      },
+      {
+        category: "Under-13 Girls Category",
+        list: ["Eshani Choudhury – Champion", "Soujanya Subhasini Pal – Runner-up"],
+      },
+      {
+        category: "Under-15 Open Category",
+        list: ["Aarav Raj Mehta – Champion", "Arijit Ghosh – Runner-up"],
+      },
+      {
+        category: "Under-15 Girls Category",
+        list: ["Tanisha Saren – Champion", "Samriddhi Priya – Runner-up"],
+      },
+      {
+        category: "Under-17 Open Category",
+        list: ["Abeer Dhingra – Champion", "Sankalp Kumar – Runner-up"],
+      },
+      {
+        category: "Under-17 Girls Category",
+        list: ["Soumya Prabha Soy – Champion", "Kyna Malhotra – Runner-up"],
+      },
+    ],
+    officials: [
+      "Chief Arbiter: IA Deepak Kumar",
+      "Deputy Chief Arbiter: SNA Arun Kumar",
+      "Arbiters: SNA Satish Kumar, SNA Ashok Kumar Singh, SNA Palak Sinha, SNA Apurba Chakrabortty, SNA Sunil Kumar, SNA Deepak Kumar Jha, SNA Sangeeta, SNA Sangam Kumar, MM Jha, Mansi Singh",
+    ],
+    paragraphs: [
+      "The 2nd Jharkhand State Schools Rapid Open & Girls Chess Championship – 2026 was organized by the All Jharkhand Chess Association at Sarala Birla Public School, Mahilong, Ranchi, Jharkhand.",
+      "The championship witnessed an impressive participation of 307 young chess players from various schools across the state. The event provided an excellent platform for school-going children to showcase their chess skills, strategic thinking, quick decision-making, and competitive spirit.",
+      "The tournament was conducted under the Swiss System with a time control of 10 minutes plus a 5-second increment per move.",
+      "The 2nd Jharkhand State Schools Rapid Open & Girls Chess Championship – 2026 concluded successfully with enthusiastic participation and outstanding performances across all age categories. With 307 participants competing in 12 different categories, the championship highlighted the growing popularity of chess among school students in Jharkhand.",
+      "The event provided young players with a valuable opportunity to develop their competitive skills, gain tournament experience, and demonstrate discipline, concentration, and sportsmanship.",
+      "The All Jharkhand Chess Association congratulates all the winners, runners-up, and participants for their achievements and extends its sincere gratitude to the arbiters, participating schools, parents, and Sarala Birla Public School for their valuable support and cooperation in making the championship a grand success.",
+    ],
+  },
 ];
 
 export default function News({ selectedEvent, setSelectedEvent }) {

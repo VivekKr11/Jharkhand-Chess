@@ -389,6 +389,18 @@ const events = [
     result: null,
     certificateEventId: null
   },
+  {
+    id: 31,
+    name: "2nd Kolhan Open Rapid Chess Tournament 2026",
+    code: "2026/AJCA/E-26",
+    startDate: "2026-12-13",
+    endDate: "2026-12-13",
+    place: "Jamshedpur",
+    category: "Other",
+    brochure: "https://jharkhandchess.in/pdf/2nd%20Kolhan%20Open%20Rapid%20Chess%20Tournament%202026.pdf",
+    result: "https://chess-results.com/tnr1565167.aspx?lan=1&art=4",
+    certificateEventId: null
+  },
 ];
 
 const formatDate = (dateStr) => {
