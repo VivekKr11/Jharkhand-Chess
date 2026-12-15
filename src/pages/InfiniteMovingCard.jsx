@@ -112,7 +112,7 @@ export const InfiniteMovingCards = ({
 
   return (
     <>
-      <h1 className=" md:mt-2 font-cinzel font-bold flex justify-center text-[32px] md:text-[60px] text-[#2C1B16]  text-center leading-[60px] ">
+      <h1 className=" md:mt-2 font-cinzel font-bold flex justify-center text-[32px] md:text-[60px] text-[#6A0E1B]  text-center leading-[60px] ">
         Announcement
       </h1>
       <div
@@ -127,7 +127,7 @@ export const InfiniteMovingCards = ({
         >
           {items.map((item, idx) => (
             <li
-              className="w-[350px] max-w-full relative rounded-2xl border border-b-0 flex-shrink-0 bg-[#2C1B16] px-8 py-6 md:w-[450px]/"
+              className="w-[350px] max-w-full relative rounded-2xl border border-b-0 flex-shrink-0 bg-[#6A0E1B] px-8 py-6 md:w-[450px]/"
               key={`${item.name}-${idx}`}
             >
               <blockquote>
@@ -135,16 +135,16 @@ export const InfiniteMovingCards = ({
                   aria-hidden="true"
                   className="user-select-none -z-1 pointer-events-none absolute -left-0.5 -top-0.5 h-[calc(100%_+_4px)] w-[calc(100%_+_4px)]"
                 ></div>
-                <span className=" relative z-20 text-sm leading-[1.6] text-[#E1DBD8] font-normal">
+                <span className=" relative z-20 text-sm leading-[1.6] text-[#F8E8E8] font-normal">
                   {item.quote}
                 </span>
                 <div className="relative z-20 mt-6 flex flex-row items-center">
                   <span className="flex gap-1">
                     <span className="flex items-center"><img className="h-5" src={item.clock} alt="" /></span>
-                    <span className=" text-sm leading-[1.6] text-[#b9b3b0] font-semibold">
+                    <span className=" text-sm leading-[1.6] text-[#8B5059] font-semibold">
                       {item.name}
                     </span>
-                    {/* <span className=" text-sm leading-[1.6] text-[#b9b3b0] font-semibold">
+                    {/* <span className=" text-sm leading-[1.6] text-[#8B5059] font-semibold">
                       {item.title}
                     </span> */}
                   </span>

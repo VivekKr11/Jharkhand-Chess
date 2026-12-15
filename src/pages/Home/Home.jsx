@@ -46,9 +46,9 @@ const Home = () => {
         <aside className="home-panel home-news flex flex-col overflow-hidden lg:order-1">
           <h2 className="home-panel-heading"><Link to="/news">Latest News</Link></h2>
           <div className="flex flex-1 flex-col items-center justify-center px-5 py-5 text-center">
-            <Newspaper className="my-3 h-20 w-20 text-[#2C1B16]" strokeWidth={1.7} aria-hidden="true" />
-            <h3 className="mt-2 text-lg font-bold text-[#2C1B16]">News Updates</h3>
-            <p className="mt-2 text-sm leading-snug text-[#2C1B16]">No news at the moment.</p>
+            <Newspaper className="my-3 h-20 w-20 text-[#6A0E1B]" strokeWidth={1.7} aria-hidden="true" />
+            <h3 className="mt-2 text-lg font-bold text-[#6A0E1B]">News Updates</h3>
+            <p className="mt-2 text-sm leading-snug text-[#6A0E1B]">No news at the moment.</p>
             <Link to="/news" className="home-pill mt-4">
               View More <ChevronRight className="h-4 w-4" />
             </Link>
@@ -60,16 +60,16 @@ const Home = () => {
           <div className="flex flex-1 flex-col justify-between px-4 py-4 text-left">
             <div className="space-y-3">
               <div className="flex items-center justify-center gap-2 text-center">
-                <Megaphone className="h-5 w-5 shrink-0 text-[#2C1B16]" aria-hidden="true" />
-                <h3 className="text-base font-bold text-[#2C1B16]">Upcoming Tournaments</h3>
+                <Megaphone className="h-5 w-5 shrink-0 text-[#6A0E1B]" aria-hidden="true" />
+                <h3 className="text-base font-bold text-[#6A0E1B]">Upcoming Tournaments</h3>
               </div>
 
               <div className="space-y-2.5">
-                <div className="rounded-xl border border-[#2C1B16]/15 bg-white/80 p-3 shadow-sm">
-                  <p className="text-xs font-bold leading-snug text-[#2C1B16]">
+                <div className="rounded-xl border border-[#6A0E1B]/15 bg-white/80 p-3 shadow-sm">
+                  <p className="text-xs font-bold leading-snug text-[#6A0E1B]">
                     1st Chess GuruCool Jharkhand School Open Chess Tournament 2026
                   </p>
-                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[#58362b]">
+                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[#77404A]">
                     <span className="inline-flex items-center gap-1">
                       <Calendar className="h-3 w-3" /> 20 Dec 2026
                     </span>
@@ -87,11 +87,11 @@ const Home = () => {
                   </a>
                 </div>
 
-                <div className="rounded-xl border border-[#2C1B16]/15 bg-white/80 p-3 shadow-sm">
-                  <p className="text-xs font-bold leading-snug text-[#2C1B16]">
+                <div className="rounded-xl border border-[#6A0E1B]/15 bg-white/80 p-3 shadow-sm">
+                  <p className="text-xs font-bold leading-snug text-[#6A0E1B]">
                     1st Chessmasters Club Bokaro Open Rapid Chess Tournament 2027
                   </p>
-                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[#58362b]">
+                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[#77404A]">
                     <span className="inline-flex items-center gap-1">
                       <Calendar className="h-3 w-3" /> 10 Jan 2027
                     </span>

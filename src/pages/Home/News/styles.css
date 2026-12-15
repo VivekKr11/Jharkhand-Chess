@@ -11,13 +11,13 @@
 }
 
 .featured-events-swiper .swiper-pagination-bullet {
-  background: #815b4f;
+  background: #77404A;
   opacity: 0.35;
   transition: all 0.25s ease;
 }
 
 .featured-events-swiper .swiper-pagination-bullet-active {
-  background: #2c1b16;
+  background: #6A0E1B;
   opacity: 1;
   width: 22px;
   border-radius: 9999px;

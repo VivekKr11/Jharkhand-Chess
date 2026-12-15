@@ -67,8 +67,8 @@ const PlayerList = () => {
 
   return (
     <div className="mx-auto py-8">
-      <div className="container mx-auto mt-20 md:mt-28 mb-2 md:mb-10 font-playfair justify-center text-center">
-        <p className="text-3xl md:text-6xl font-bold text-[#2C1B16]">
+      <div className="site-compact-page-heading container mx-auto mt-5 mb-2 md:mb-10 font-playfair justify-center text-center">
+        <p className="site-ornament-title text-3xl md:text-6xl font-bold text-[#6A0E1B]">
           Player List
         </p>
       </div>
@@ -78,7 +78,7 @@ const PlayerList = () => {
             <div role="status">
               <svg
                 aria-hidden="true"
-                className="inline w-10 h-10 text-gray-200 animate-spin dark:text-gray-600 fill-[#2C1B16]"
+                className="inline w-10 h-10 text-gray-200 animate-spin dark:text-gray-600 fill-[#6A0E1B]"
                 viewBox="0 0 100 101"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
@@ -96,8 +96,8 @@ const PlayerList = () => {
             </div>
           </div>
         ) : (
-          <table className="min-w-full bg-[#2C1B16] border-x-2 border-[#2C1B16] rounded-lg shadow-md">
-            <thead className="bg-[#2C1B16]">
+          <table className="min-w-full bg-[#6A0E1B] border-x-2 border-[#6A0E1B] rounded-lg shadow-md">
+            <thead className="bg-[#6A0E1B]">
               <tr className="">
                 <th
                   className="px-6 py-3 flex flex-row  justify-between text-left text-lg font-medium text-white uppercase tracking-wider cursor-pointer"
@@ -125,19 +125,19 @@ const PlayerList = () => {
                 </th>
               </tr>
             </thead>
-            <tbody className="bg-[#F8F4E1] divide-y divide-gray-400">
+            <tbody className="bg-[#FFF7F5] divide-y divide-gray-400">
               {sortedData.map((item, index) => (
                 <tr key={index}>
-                  <td className="px-6 py-4 border-x-2 border-y-2 border-[#2C1B16] whitespace-nowrap text-sm font-semibold text-neutral-700">
+                  <td className="px-6 py-4 border-x-2 border-y-2 border-[#6A0E1B] whitespace-nowrap text-sm font-semibold text-neutral-700">
                     {item.Name}
                   </td>
-                  <td className="px-6 py-4 border-x-2 border-y-2 border-[#2C1B16] whitespace-nowrap text-sm font-semibold text-neutral-700">
+                  <td className="px-6 py-4 border-x-2 border-y-2 border-[#6A0E1B] whitespace-nowrap text-sm font-semibold text-neutral-700">
                     {item.FideId}
                   </td>
-                  <td className="px-6 py-4 border-x-2 border-y-2  border-[#2C1B16] whitespace-nowrap text-sm font-semibold text-neutral-700">
+                  <td className="px-6 py-4 border-x-2 border-y-2  border-[#6A0E1B] whitespace-nowrap text-sm font-semibold text-neutral-700">
                     {item.Dist}
                   </td>
-                  <td className="px-6 py-4 border-x-2 border-y-2 border-[#2C1B16] whitespace-nowrap text-sm font-semibold text-neutral-700">
+                  <td className="px-6 py-4 border-x-2 border-y-2 border-[#6A0E1B] whitespace-nowrap text-sm font-semibold text-neutral-700">
                     {item.AicfID}
                   </td>
                 </tr>
