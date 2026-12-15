@@ -129,9 +129,9 @@ export default function Certificate() {
           ♛
         </span>
 
-        <div className="relative">
+        <div className="relative container mx-auto px-4">
           <p className="text-[#E6C6C9] text-xs tracking-[0.3em] uppercase mb-3">
-            Jharkhand Chess Association
+            All Jharkhand Chess Association (AJCA)
           </p>
           <h1 className="text-white text-3xl md:text-4xl font-bold uppercase tracking-wider leading-tight mb-1">
             Championship Certificates
