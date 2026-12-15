@@ -43,7 +43,7 @@ const EmblaCarousel = (props) => {
         <div className="embla__container">
           {slides.map((slide, index) => (
             <div className="embla__slide cursor-pointer" key={index}>
-              <div className="embla__slide__number text-[#2C1B16] font-playfair flex items-center justify-between gap-3 md:gap-4 w-full min-h-[7rem] p-3 md:p-4 text-left">
+              <div className="embla__slide__number text-[#6A0E1B] font-playfair flex items-center justify-between gap-3 md:gap-4 w-full min-h-[7rem] p-3 md:p-4 text-left">
                 {slide.title ? (
                   <div className="flex items-center gap-3 md:gap-4 w-full">
                     <div>
@@ -58,7 +58,7 @@ const EmblaCarousel = (props) => {
                         {slide.title}
                       </div>
                       {slide.info && (
-                        <div className="mt-1 text-[10px] font-sans font-semibold text-[#815b4f] md:text-xs">
+                        <div className="mt-1 text-[10px] font-sans font-semibold text-[#77404A] md:text-xs">
                           {slide.info}
                         </div>
                       )}
@@ -68,7 +68,7 @@ const EmblaCarousel = (props) => {
                             href={slide.brochure}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1.5 text-[11px] md:text-xs font-sans font-bold uppercase tracking-wider text-white bg-[#2C1B16] hover:bg-[#3d2412] px-2.5 py-1 md:px-3 md:py-1.5 rounded-lg transition-colors shadow-sm"
+                            className="inline-flex items-center gap-1.5 text-[11px] md:text-xs font-sans font-bold uppercase tracking-wider text-white bg-[#6A0E1B] hover:bg-[#500B17] px-2.5 py-1 md:px-3 md:py-1.5 rounded-lg transition-colors shadow-sm"
                           >
                             <span>Brochure</span>
                             <img className="h-3 w-3 shrink-0" src="./props/chesspion.svg" alt="" />

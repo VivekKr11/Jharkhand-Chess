@@ -34,7 +34,7 @@ function RankBadge({ rank }) {
       ? "bg-gray-300 text-gray-800"
       : isBronze
         ? "bg-amber-600 text-amber-100"
-        : "bg-[#3d2412] text-[#d4a853]";
+        : "bg-[#500B17] text-[#E6C6C9]";
 
   return (
     <div
@@ -158,23 +158,23 @@ export default function CertificateViewer({ eventId }) {
   if (!eventData) {
     return (
       <div className="max-w-4xl mx-auto px-4 py-20 text-center">
-        <div className="text-6xl mb-4 text-[#c4a882]">♟</div>
-        <p className="text-[#a89070] text-lg">Event data not found</p>
+        <div className="text-6xl mb-4 text-[#8B5059]">♟</div>
+        <p className="text-[#8B5059] text-lg">Event data not found</p>
       </div>
     );
   }
 
   return (
-    <div className="bg-[#faf6f0] font-serif">
+    <div className="bg-[#FFF7F5] font-serif">
       <div className="max-w-4xl mx-auto px-4 py-10 space-y-8">
         {/* Step 2 – Category */}
         {visibleCategoryKeys.length > 0 && (
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-7 h-7 rounded-full bg-[#3d2412] text-[#d4a853] flex items-center justify-center text-sm font-bold shrink-0">
+              <div className="w-7 h-7 rounded-full bg-[#500B17] text-[#E6C6C9] flex items-center justify-center text-sm font-bold shrink-0">
                 2
               </div>
-              <h3 className="text-[#2c1a0e] text-sm font-bold uppercase tracking-widest">
+              <h3 className="text-[#6A0E1B] text-sm font-bold uppercase tracking-widest">
                 Select Category
               </h3>
             </div>
@@ -190,8 +190,8 @@ export default function CertificateViewer({ eventId }) {
                     className={[
                       "flex items-center gap-1.5 px-4 py-2 rounded text-sm font-serif border-2 transition-all duration-150",
                       active
-                        ? "bg-[#3d2412] border-[#d4a853] text-[#d4a853] font-bold shadow-md"
-                        : "bg-white border-[#c4a882] text-[#5a3a1a] hover:border-[#3d2412] hover:bg-[#fdf0e0]",
+                        ? "bg-[#500B17] border-[#E6C6C9] text-[#E6C6C9] font-bold shadow-md"
+                        : "bg-white border-[#8B5059] text-[#79333E] hover:border-[#500B17] hover:bg-[#FFF7F5]",
                     ].join(" ")}
                   >
                     <span className="text-base leading-none">
@@ -210,8 +210,8 @@ export default function CertificateViewer({ eventId }) {
           <div className="flex items-center gap-3 mb-4">
             <div
               className={[
-                "w-7 h-7 rounded-full flex items-center justify-center text-sm font-bold shrink-0 text-[#d4a853] transition-colors duration-200",
-                selectedCategory ? "bg-[#3d2412]" : "bg-[#a89070]",
+                "w-7 h-7 rounded-full flex items-center justify-center text-sm font-bold shrink-0 text-[#E6C6C9] transition-colors duration-200",
+                selectedCategory ? "bg-[#500B17]" : "bg-[#8B5059]",
               ].join(" ")}
             >
               3
@@ -219,7 +219,7 @@ export default function CertificateViewer({ eventId }) {
             <h3
               className={[
                 "text-sm font-bold uppercase tracking-widest transition-colors duration-200",
-                selectedCategory ? "text-[#2c1a0e]" : "text-[#a89070]",
+                selectedCategory ? "text-[#6A0E1B]" : "text-[#8B5059]",
               ].join(" ")}
             >
               Search by Name
@@ -228,7 +228,7 @@ export default function CertificateViewer({ eventId }) {
 
           <div className="flex gap-3 flex-wrap">
             <div className="relative flex-1 min-w-[220px]">
-              <span className="absolute left-3 top-1/2 -translate-y-1/2 text-[#a89070] text-lg pointer-events-none select-none">
+              <span className="absolute left-3 top-1/2 -translate-y-1/2 text-[#8B5059] text-lg pointer-events-none select-none">
                 ♜
               </span>
               <input
@@ -245,11 +245,11 @@ export default function CertificateViewer({ eventId }) {
                 }
                 disabled={!selectedCategory}
                 className={[
-                  "w-full pl-9 pr-4 py-2.5 border-2 rounded font-serif text-[#2c1a0e] text-sm outline-none transition-colors duration-150",
-                  "focus:border-[#d4a853]",
+                  "w-full pl-9 pr-4 py-2.5 border-2 rounded font-serif text-[#6A0E1B] text-sm outline-none transition-colors duration-150",
+                  "focus:border-[#E6C6C9]",
                   selectedCategory
-                    ? "bg-white border-[#c4a882] placeholder-[#a89070]"
-                    : "bg-[#f0e8dc] border-[#ddd0bf] text-[#a89070] cursor-not-allowed",
+                    ? "bg-white border-[#8B5059] placeholder-[#8B5059]"
+                    : "bg-[#F7E8E8] border-[#D8B8BC] text-[#8B5059] cursor-not-allowed",
                 ].join(" ")}
               />
             </div>
@@ -259,15 +259,15 @@ export default function CertificateViewer({ eventId }) {
               className={[
                 "px-6 py-2.5 rounded font-bold text-sm uppercase tracking-wider font-serif transition-all duration-150",
                 selectedCategory
-                  ? "bg-[#3d2412] text-[#d4a853] hover:bg-[#5a3a1a] cursor-pointer"
-                  : "bg-[#a89070] text-[#d4c4a8] cursor-not-allowed",
+                  ? "bg-[#500B17] text-[#E6C6C9] hover:bg-[#79333E] cursor-pointer"
+                  : "bg-[#8B5059] text-[#8B5059] cursor-not-allowed",
               ].join(" ")}
             >
               Search
             </button>
           </div>
           {selectedCategory && !searchQuery && !searched && (
-            <p className="mt-2 text-[#a89070] text-xs italic">
+            <p className="mt-2 text-[#8B5059] text-xs italic">
               Leave blank and click Search to view all{" "}
               {categories[selectedCategory]?.length} certificates in{" "}
               {hasImplicitOpenCategory ? "this event" : "this category"}
@@ -279,12 +279,12 @@ export default function CertificateViewer({ eventId }) {
         {searched && (
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-7 h-7 rounded-full bg-[#3d2412] text-[#d4a853] flex items-center justify-center text-sm font-bold shrink-0">
+              <div className="w-7 h-7 rounded-full bg-[#500B17] text-[#E6C6C9] flex items-center justify-center text-sm font-bold shrink-0">
                 4
               </div>
-              <h3 className="text-[#2c1a0e] text-sm font-bold uppercase tracking-widest">
+              <h3 className="text-[#6A0E1B] text-sm font-bold uppercase tracking-widest">
                 Results
-                <span className="ml-2 font-normal normal-case tracking-normal text-[#a89070]">
+                <span className="ml-2 font-normal normal-case tracking-normal text-[#8B5059]">
                   {results.length} certificate{results.length !== 1 ? "s" : ""}{" "}
                   found
                   {searchQuery && <> for &ldquo;{searchQuery}&rdquo;</>}
@@ -299,13 +299,13 @@ export default function CertificateViewer({ eventId }) {
             </div>
 
             {results.length === 0 ? (
-              <div className="py-12 text-center bg-white border-2 border-dashed border-[#c4a882] rounded-lg">
-                <div className="text-5xl mb-3 text-[#c4a882]">♞</div>
-                <p className="text-[#a89070] text-base italic">
+              <div className="py-12 text-center bg-white border-2 border-dashed border-[#8B5059] rounded-lg">
+                <div className="text-5xl mb-3 text-[#8B5059]">♞</div>
+                <p className="text-[#8B5059] text-base italic">
                   No certificates found for &ldquo;{searchQuery}&rdquo; in{" "}
                   {categoryLabel}
                 </p>
-                <p className="text-[#c4a882] text-sm mt-1">
+                <p className="text-[#8B5059] text-sm mt-1">
                   Try a partial name or check spelling
                 </p>
               </div>
@@ -314,15 +314,15 @@ export default function CertificateViewer({ eventId }) {
                 {results.map(({ name, rank, filename }) => (
                   <div
                     key={filename}
-                    className="flex items-center justify-between gap-4 flex-wrap px-5 py-4 bg-white border border-[#ddd0bf] border-l-4 border-l-[#d4a853] rounded shadow-sm hover:shadow-md transition-shadow duration-150"
+                    className="flex items-center justify-between gap-4 flex-wrap px-5 py-4 bg-white border border-[#D8B8BC] border-l-4 border-l-[#E6C6C9] rounded shadow-sm hover:shadow-md transition-shadow duration-150"
                   >
                     <div className="flex items-center gap-4 flex-1 min-w-[180px]">
                       <RankBadge rank={rank} />
                       <div>
-                        <p className="font-bold text-[#2c1a0e] text-base font-serif">
+                        <p className="font-bold text-[#6A0E1B] text-base font-serif">
                           {name}
                         </p>
-                        <p className="text-[#a89070] text-xs mt-0.5">
+                        <p className="text-[#8B5059] text-xs mt-0.5">
                           {categoryLabel} &middot; {eventData.name}
                         </p>
                       </div>
@@ -335,7 +335,7 @@ export default function CertificateViewer({ eventId }) {
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-2 px-4 py-2 bg-[#3d2412] text-[#d4a853] rounded text-sm font-bold uppercase tracking-wide font-serif border-2 border-transparent hover:bg-[#5a3a1a] hover:border-[#d4a853] transition-all duration-150 no-underline shrink-0"
+                      className="flex items-center gap-2 px-4 py-2 bg-[#500B17] text-[#E6C6C9] rounded text-sm font-bold uppercase tracking-wide font-serif border-2 border-transparent hover:bg-[#79333E] hover:border-[#E6C6C9] transition-all duration-150 no-underline shrink-0"
                     >
                       <svg
                         viewBox="0 0 20 20"
