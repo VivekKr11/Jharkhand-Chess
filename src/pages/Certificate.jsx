@@ -85,6 +85,7 @@ export default function Certificate() {
   const { eventId: urlEventId } = useParams();
   const navigate = useNavigate();
   const [activeEventId, setActiveEventId] = useState("");
+  const [isEventDropdownOpen, setIsEventDropdownOpen] = useState(false);
 
   useEffect(() => {
     if (urlEventId && EVENTS.some((e) => e.id === urlEventId)) {
@@ -154,22 +155,65 @@ export default function Certificate() {
             </h3>
           </div>
 
-          <div className="relative w-full">
-            <select
-              value={activeEventId}
-              onChange={(e) => handleEventChange(e.target.value)}
-              className="w-full px-4 py-3 bg-white border-2 border-[#8B5059] rounded font-serif text-[#6A0E1B] text-base appearance-none cursor-pointer focus:outline-none focus:border-[#E6C6C9] transition-colors duration-150"
+          <div
+            className="relative w-full"
+            onBlur={(e) => {
+              if (!e.currentTarget.contains(e.relatedTarget)) {
+                setIsEventDropdownOpen(false);
+              }
+            }}
+            onKeyDown={(e) => {
+              if (e.key === "Escape") {
+                setIsEventDropdownOpen(false);
+              }
+            }}
+          >
+            <button
+              type="button"
+              aria-expanded={isEventDropdownOpen}
+              aria-controls="certificate-event-options"
+              onClick={() => setIsEventDropdownOpen((open) => !open)}
+              className="flex w-full items-center justify-between rounded border-2 border-[#8B5059] bg-white px-4 py-3 text-left font-serif text-base text-[#6A0E1B] transition-colors duration-150 focus:border-[#E6C6C9] focus:outline-none"
             >
-              <option value="">-- Select an Event --</option>
-              {EVENTS.map((event) => (
-                <option key={event.id} value={event.id}>
-                  {event.name}
-                </option>
-              ))}
-            </select>
-            <span className="absolute right-4 top-1/2 -translate-y-1/2 text-[#8B5059] pointer-events-none text-lg">
-              ▼
-            </span>
+              <span>{activeEvent?.name || "-- Select an Event --"}</span>
+              <span aria-hidden="true" className="ml-3 text-lg text-[#8B5059]">
+                ▼
+              </span>
+            </button>
+            {isEventDropdownOpen && (
+              <div
+                id="certificate-event-options"
+                role="group"
+                aria-label="Select an event"
+                className="absolute left-0 top-full z-30 mt-1 max-h-72 w-full overflow-y-auto rounded border border-[#D8B8BC] bg-white shadow-lg"
+              >
+                <button
+                  type="button"
+                  aria-pressed={!activeEventId}
+                  onClick={() => {
+                    setIsEventDropdownOpen(false);
+                    handleEventChange("");
+                  }}
+                  className="block w-full px-4 py-2 text-left font-serif text-[#6A0E1B] hover:bg-[#F7E8E8] focus:bg-[#F7E8E8] focus:outline-none"
+                >
+                  -- Select an Event --
+                </button>
+                {EVENTS.map((event) => (
+                  <button
+                    key={event.id}
+                    type="button"
+                    aria-pressed={activeEventId === event.id}
+                    onClick={() => {
+                      setIsEventDropdownOpen(false);
+                      handleEventChange(event.id);
+                    }}
+                    className="block w-full px-4 py-2 text-left font-serif text-[#6A0E1B] hover:bg-[#F7E8E8] focus:bg-[#F7E8E8] focus:outline-none"
+                  >
+                    {event.name}
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
 
           {activeEvent && (
