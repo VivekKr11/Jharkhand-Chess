@@ -96,19 +96,17 @@ const Navbar = () => {
   return (
     <nav className="site-nav sticky top-0 z-50 w-full shadow-md">
       <div className="site-nav-header">
-        <div className="site-nav-branding mx-auto flex items-center justify-between gap-4 px-5 py-3">
+        <div className="site-nav-branding mx-auto flex items-center justify-center gap-3 px-5 py-3 lg:justify-between lg:gap-4">
           <Link to="/" onClick={closeMenu} className="site-nav-logo flex shrink-0 items-center gap-3">
-            <img className="h-[48px] md:h-[64px]" src="/logo/logo.png" alt="All Jharkhand Chess Association logo" />
-            <span className="flex flex-col leading-tight">
-              <span className="text-xl font-semibold sm:text-2xl">AJCA</span>
-            </span>
+            <img className="h-[54px] lg:h-[64px]" src="/logo/logo.png" alt="All Jharkhand Chess Association logo" />
+            <span className="hidden text-2xl font-semibold lg:inline">AJCA</span>
           </Link>
-          <div className="site-nav-title hidden flex-col text-center sm:flex">
-            <span className="font-cinzel text-lg font-bold uppercase md:text-2xl lg:text-3xl">All Jharkhand Chess Association</span>
-            <span className="font-playfair text-xs italic md:text-base">Jharkhand Society Regn. No. 282 / 2013-14</span>
-            <span className="font-playfair text-[10px] italic md:text-sm">Affiliated to AICF &amp; Recognised by Jharkhand Olympic Association</span>
+          <div className="site-nav-title flex min-w-0 flex-col text-center">
+            <span className="font-cinzel text-sm font-bold uppercase sm:text-lg md:text-2xl lg:text-3xl">All Jharkhand Chess Association</span>
+            <span className="font-playfair text-[10px] italic sm:text-xs md:text-base">Jharkhand Society Regn. No. 282 / 2013-14</span>
+            <span className="font-playfair text-[9px] italic sm:text-[10px] md:text-sm">Affiliated to AICF &amp; Recognised by Jharkhand Olympic Association</span>
           </div>
-          <Link to="/contact" className="site-nav-contact flex shrink-0 items-center gap-2 text-sm font-semibold">
+          <Link to="/contact" onClick={closeMenu} className="site-nav-contact hidden shrink-0 items-center gap-2 text-sm font-semibold lg:flex">
             <Mail className="h-5 w-5" aria-hidden="true" /> Contact Us
           </Link>
         </div>
@@ -119,7 +117,7 @@ const Navbar = () => {
         <div className="flex min-h-12 flex-1 items-center justify-start gap-5 md:justify-center">
 
           {/* Desktop Menu */}
-          <div className="hidden items-center justify-start gap-4 md:mx-auto md:flex lg:gap-9">
+          <div className="hidden items-center justify-start gap-4 lg:mx-auto lg:flex xl:gap-9">
             <Link to="/" onClick={closeMenu} className="text-sm font-bold text-[#FFF7F5] transition-colors hover:text-[#E6C6C9] lg:text-base">Home</Link>
             {desktopDropdownItems.map((dropdown) => (
               <div key={dropdown.title} className="relative group">
@@ -231,7 +229,10 @@ const Navbar = () => {
         </div>
 
         {/* Mobile Hamburger Menu */}
-        <div className="md:hidden flex items-center gap-2">
+        <div className="lg:hidden flex items-center gap-2">
+          <Link to="/contact" onClick={closeMenu} aria-label="Contact" className="flex h-10 items-center gap-1 text-sm text-[#FFF7F5] hover:text-[#E6C6C9]">
+            <Mail className="h-5 w-5" aria-hidden="true" /> <span className="hidden sm:inline">Contact</span>
+          </Link>
           <SiteSearch />
           <button
             onClick={toggleMenu}
@@ -257,7 +258,7 @@ const Navbar = () => {
 
       {/* Mobile Dropdown Menu */}
       {isOpen && (
-        <div className="border-t border-[#D8B8BC] bg-[#FFF7F5] p-6 shadow-lg md:hidden">
+        <div className="border-t border-[#D8B8BC] bg-[#FFF7F5] p-6 shadow-lg lg:hidden">
           {desktopDropdownItems.map((dropdown) => (
             <div key={dropdown.title} className="mb-4">
               <button
@@ -386,7 +387,7 @@ const Navbar = () => {
             onClick={closeMenu}
             className="w-full mt-4 bg-[#6A0E1B] p-3 rounded-2xl shadow-lg font-bold cursor-pointer text-[#F8E8E8] hover:bg-[#7C2937] transition-colors duration-300 text-center block text-lg"
           >
-            Contact Us
+            Contact
           </Link>
         </div>
       )}

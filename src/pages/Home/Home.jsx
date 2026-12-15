@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Megaphone, Newspaper, ChevronRight, Calendar, MapPin, FileText } from "lucide-react";
+import { Megaphone, Newspaper, ChevronRight, Calendar, MapPin, FileText, Images } from "lucide-react";
 import ImageGallery from "./ImageGallery.jsx";
 import Info from "./Info/Info.jsx";
 import News, { FEATURED_EVENTS } from "./News/News.jsx";
@@ -26,7 +26,7 @@ const Home = () => {
         <div className="updates-marquee flex w-max py-2 hover:[animation-play-state:paused]">
           {[0, 1].map((copy) => (
             <div key={copy} aria-hidden={copy === 1} className="flex shrink-0 items-center">
-              <span className="mx-6 inline-block whitespace-nowrap text-sm">
+              <span className="updates-marquee-text mx-6 inline-block whitespace-nowrap">
                 Upcoming: 1st Chess GuruCool Jharkhand School Open Chess Tournament 2026 scheduled on 20 December 2026 at Palash Auditorium, Doranda, Ranchi (Event Code: 2026/AJCA/E-23) — Total Cash Prize: ₹50,000 &amp; 42 Trophies | Entry Fee: ₹600.
               </span>
             </div>
@@ -37,20 +37,25 @@ const Home = () => {
 
     <main className="home-main">
       <section aria-label="Association news and announcements" className="home-panels mx-auto grid grid-cols-1 items-stretch gap-3 lg:grid-cols-[0.92fr_2fr_0.84fr]">
-        <section className="home-panel home-about overflow-hidden lg:order-2" aria-labelledby="home-about-title">
-          <h1 id="home-about-title" className="home-panel-heading">About Us</h1>
-          <Info />
+        <section id="home-gallery" className="home-panel home-gallery overflow-hidden lg:order-2" aria-labelledby="home-gallery-heading">
+          <h1 id="home-gallery-heading" className="home-panel-heading">
+            <Images className="h-5 w-5" aria-hidden="true" /> <Link to="/image-gallery">Image Gallery</Link>
+          </h1>
+          <ImageGallery />
           <News selectedEvent={selectedEvent} setSelectedEvent={setSelectedEvent} />
         </section>
 
         <aside className="home-panel home-news flex flex-col overflow-hidden lg:order-1">
           <h2 className="home-panel-heading"><Link to="/news">Latest News</Link></h2>
-          <div className="flex flex-1 flex-col items-center justify-center px-5 py-5 text-center">
+          <div className="flex flex-1 flex-col items-center justify-center px-5 py-5 text-center lg:pb-20">
             <Newspaper className="my-3 h-20 w-20 text-[#6A0E1B]" strokeWidth={1.7} aria-hidden="true" />
             <h3 className="mt-2 text-lg font-bold text-[#6A0E1B]">News Updates</h3>
-            <p className="mt-2 text-sm leading-snug text-[#6A0E1B]">No news at the moment.</p>
-            <Link to="/news" className="home-pill mt-4">
-              View More <ChevronRight className="h-4 w-4" />
+            <p className="mt-2 font-sans text-sm leading-snug text-[#333333]">No news at the moment.</p>
+            <p className="mt-3 font-sans text-sm leading-snug text-[#333333]">Check back soon for latest tournament announcements and updates.</p>
+          </div>
+          <div className="flex justify-center px-4 pb-4">
+            <Link to="/news" className="home-pill">
+              View More <ChevronRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
         </aside>
@@ -69,7 +74,7 @@ const Home = () => {
                   <p className="text-xs font-bold leading-snug text-[#6A0E1B]">
                     1st Chess GuruCool Jharkhand School Open Chess Tournament 2026
                   </p>
-                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[#77404A]">
+                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-sans text-[13px] font-medium text-[#1F1F1F]">
                     <span className="inline-flex items-center gap-1">
                       <Calendar className="h-3 w-3" /> 20 Dec 2026
                     </span>
@@ -91,7 +96,7 @@ const Home = () => {
                   <p className="text-xs font-bold leading-snug text-[#6A0E1B]">
                     1st Chessmasters Club Bokaro Open Rapid Chess Tournament 2027
                   </p>
-                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[#77404A]">
+                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-sans text-[13px] font-medium text-[#1F1F1F]">
                     <span className="inline-flex items-center gap-1">
                       <Calendar className="h-3 w-3" /> 10 Jan 2027
                     </span>
@@ -113,13 +118,16 @@ const Home = () => {
 
             <div className="mt-4 flex justify-center">
               <Link to="/announcements" className="home-pill">
-                Read More <ChevronRight className="h-4 w-4" />
+                Read More <ChevronRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
           </div>
         </aside>
       </section>
-      <ImageGallery />
+      <section className="home-about" aria-labelledby="home-about-heading">
+        <h2 id="home-about-heading" className="home-about-heading">About Us</h2>
+        <Info />
+      </section>
     </main>
   </>
   );

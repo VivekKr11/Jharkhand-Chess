@@ -351,6 +351,46 @@ export const FEATURED_EVENTS = [
       "The All Jharkhand Chess Association extends its heartfelt congratulations to Open Champion Rayaan Mikael Rozario and Girls Champion Nandi Pritika, along with all participating players, and expresses sincere gratitude to AICF, tournament officials, arbiters, participating state associations, parents, Sarala Birla Public School, and all supporters.",
     ],
   },
+  {
+    id: 9,
+    image: null,
+    badge: "State Championship",
+    title: "2nd Jharkhand State Schools Rapid Open & Girls Chess Championship – 2026",
+    eventCode: "2026/AJCA/E-18",
+    date: "30th August 2026",
+    venue: "Sarala Birla Public School, Mahilong, Ranchi, Jharkhand",
+    shortVenue: "Sarala Birla Public School, Ranchi",
+    participants: "307 Players",
+    format: "Swiss System | 10 min + 5 sec increment",
+    shortDesc:
+      "307 school players competed across 12 age categories in the state rapid championship.",
+    reportUrl: "https://jharkhandchess.in/pdf/2nd%20Jharkhand%20State%20Schools%20Rapid%20Open.pdf",
+    winners: [
+      { category: "Under-7 Open", list: ["Vihaan Pradip More", "Avyan Saraf"] },
+      { category: "Under-7 Girls", list: ["Ishanvi Sinha", "Saanvi Agrawal"] },
+      { category: "Under-9 Open", list: ["Krishank Ridit", "Bhargav Daksh Shandilya"] },
+      { category: "Under-9 Girls", list: ["T Niharika", "Ojasvi Dharnidharka"] },
+      { category: "Under-11 Open", list: ["Vivaan Basak", "Rudra Nil Roy"] },
+      { category: "Under-11 Girls", list: ["Naira Aditya", "Rhesa Myra Lakra"] },
+      { category: "Under-13 Open", list: ["Shashish Kumar Singh", "Sachith Arun"] },
+      { category: "Under-13 Girls", list: ["Eshani Choudhury", "Soujanya Subhasini Pal"] },
+      { category: "Under-15 Open", list: ["Aarav Raj Mehta", "Arijit Ghosh"] },
+      { category: "Under-15 Girls", list: ["Tanisha Saren", "Samriddhi Priya"] },
+      { category: "Under-17 Open", list: ["Abeer Dhingra", "Sankalp Kumar"] },
+      { category: "Under-17 Girls", list: ["Soumya Prabha Soy", "Kyna Malhotra"] },
+    ],
+    officials: [
+      "Chief Arbiter: IA Deepak Kumar",
+      "Deputy Chief Arbiter: SNA Arun Kumar",
+      "Arbiters: SNA Satish Kumar, SNA Ashok Kumar Singh, SNA Palak Sinha, SNA Apurba Chakrabortty, SNA Sunil Kumar, SNA Deepak Kumar Jha, SNA Sangeeta, SNA Sangam Kumar, MM Jha, Mansi Singh",
+    ],
+    paragraphs: [
+      "The 2nd Jharkhand State Schools Rapid Open & Girls Chess Championship – 2026 was organized by the All Jharkhand Chess Association at Sarala Birla Public School, Mahilong, Ranchi, Jharkhand.",
+      "The championship brought together 307 young chess players from schools across the state, competing in 12 categories.",
+      "The tournament was conducted under the Swiss System with a time control of 10 minutes plus a 5-second increment per move.",
+      "The All Jharkhand Chess Association congratulates all winners, runners-up and participants, and thanks the arbiters, schools, parents and Sarala Birla Public School for their support.",
+    ],
+  },
 ];
 
 export default function News({ selectedEvent, setSelectedEvent }) {
@@ -479,14 +519,11 @@ export default function News({ selectedEvent, setSelectedEvent }) {
           {FEATURED_EVENTS.map((ev) => (
             <SwiperSlide key={ev.id}>
               <button type="button" onClick={() => setSelectedEvent(ev)} className="home-event">
-                <span className="home-event-icon" aria-hidden="true">
-                  <Trophy className="h-5 w-5" />
-                </span>
+                <Calendar className="h-5 w-5" aria-hidden="true" />
                 <span className="min-w-0">
                   <span className="block text-sm font-bold leading-snug">{ev.title}</span>
-                  <span className="mt-1 block text-xs text-[#77404A]">{ev.date}</span>
+                  <span className="mt-1 block font-sans text-sm font-medium text-[#1F1F1F]">{ev.date}</span>
                 </span>
-                <ChevronRight className="home-event-arrow h-4 w-4" aria-hidden="true" />
               </button>
             </SwiperSlide>
           ))}
@@ -672,6 +709,16 @@ export default function News({ selectedEvent, setSelectedEvent }) {
                     {para}
                   </p>
                 ))}
+                {selectedEvent.reportUrl && (
+                  <a
+                    href={selectedEvent.reportUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-sm font-bold text-[#6A0E1B] hover:underline"
+                  >
+                    <FileText className="h-4 w-4" aria-hidden="true" /> View Full Report
+                  </a>
+                )}
               </div>
 
               {/* Tournament Officials & Arbiters */}

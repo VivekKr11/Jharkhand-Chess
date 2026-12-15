@@ -55,7 +55,7 @@ const AnnouncementsPage = () => {
                 <h3 className="font-cinzel text-base font-bold text-[#6A0E1B]">
                   {ev.title}
                 </h3>
-                <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-[#77404A]">
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-1 font-sans text-sm font-medium text-[#1F1F1F]">
                   <span className="inline-flex items-center gap-1">
                     <Calendar className="h-3.5 w-3.5" /> {ev.date}
                   </span>

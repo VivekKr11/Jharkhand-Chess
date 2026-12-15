@@ -71,7 +71,7 @@ const EventGalleryContent = () => {
             <div className="report-card-image"><img src={item.photos[0]} alt="" loading="lazy" /></div>
             <div className="report-card-body">
               <h2>{item.title}</h2>
-              <p>{item.date}</p>
+              <p className="report-card-gallery-date">{item.date}</p>
               <div className="report-card-footer"><span>View photos</span></div>
             </div>
           </button>

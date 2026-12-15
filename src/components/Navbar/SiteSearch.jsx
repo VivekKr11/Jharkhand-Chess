@@ -43,7 +43,7 @@ const SiteSearch = () => {
 
   useEffect(() => {
     if (!open) return undefined;
-    const input = window.matchMedia("(min-width: 768px)").matches
+    const input = window.matchMedia("(min-width: 1024px)").matches
       ? desktopInputRef.current
       : mobileInputRef.current;
     input?.focus();
@@ -89,7 +89,7 @@ const SiteSearch = () => {
         }}
         placeholder={desktop ? "Search..." : "Search pages and events"}
         className={desktop
-          ? "w-40 rounded-full border border-[#D8B8BC] bg-[#FFFAF9] py-2 pl-4 pr-9 text-sm text-[#6A0E1B] focus:outline focus:outline-2 focus:outline-[#E6C6C9] lg:w-52"
+          ? "w-40 rounded-full border border-[#A94B5C] bg-[#822134] py-2 pl-4 pr-9 text-sm text-[#FFF7F5] placeholder:text-[#F7E8E8] focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-[#E6C6C9] lg:w-52"
           : "w-full rounded-lg border border-[#C89CA2] bg-white px-3 py-2 text-sm text-[#6A0E1B] focus:outline focus:outline-2 focus:outline-[#E6C6C9]"}
       />
     </>
@@ -97,22 +97,22 @@ const SiteSearch = () => {
 
   return (
     <div ref={containerRef} role="search" className="relative">
-      <div className="relative hidden md:block">
+      <div className="relative hidden lg:block">
         {searchInput(true)}
-        <Search className="pointer-events-none absolute right-3 top-1/2 h-5 w-5 -translate-y-1/2 text-[#6A0E1B]" aria-hidden="true" />
+        <Search className="pointer-events-none absolute right-3 top-1/2 h-5 w-5 -translate-y-1/2 text-[#FFF7F5]" aria-hidden="true" />
       </div>
       <button
         type="button"
         aria-label={open ? "Close site search" : "Open site search"}
         aria-expanded={open}
         onClick={() => open ? close() : setOpen(true)}
-        className="flex h-10 w-10 items-center justify-center rounded-full text-[#FFF7F5] hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#E6C6C9] md:hidden"
+        className="flex h-10 w-10 items-center justify-center rounded-full text-[#FFF7F5] hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#E6C6C9] lg:hidden"
       >
         {open ? <X className="h-5 w-5" /> : <Search className="h-5 w-5" />}
       </button>
       {open && (
-        <div className="absolute right-0 top-full z-50 mt-2 w-[min(90vw,24rem)] max-w-[calc(100vw-5.5rem)] rounded-xl border border-[#D8B8BC] bg-[#FFF7F5] p-3 text-[#6A0E1B] shadow-xl md:max-w-none">
-          <div className="md:hidden">{searchInput(false)}</div>
+        <div className="absolute right-0 top-full z-50 mt-2 w-[min(90vw,24rem)] max-w-[calc(100vw-5.5rem)] rounded-xl border border-[#D8B8BC] bg-[#FFF7F5] p-3 text-[#6A0E1B] shadow-xl lg:max-w-none">
+          <div className="lg:hidden">{searchInput(false)}</div>
           <div className="max-h-80 overflow-y-auto" aria-live="polite">
             {!terms.length ? (
               <p className="px-2 pt-3 text-sm text-[#77404A]">Search pages and featured championship reports.</p>

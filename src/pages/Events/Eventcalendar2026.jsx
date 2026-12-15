@@ -524,8 +524,8 @@ const EventList = ({ events, emptyMessage }) => {
                   <td className="px-5 py-4 text-[#77404A] font-mono text-xs whitespace-nowrap">
                     {ev.code || "-"}
                   </td>
-                  <td className="px-5 py-4 text-[#6A0E1B] whitespace-nowrap">{formatDate(ev.startDate)}</td>
-                  <td className="px-5 py-4 text-[#6A0E1B] whitespace-nowrap">{formatDate(ev.endDate)}</td>
+                  <td className="px-5 py-4 font-sans font-medium text-[#1F1F1F] whitespace-nowrap">{formatDate(ev.startDate)}</td>
+                  <td className="px-5 py-4 font-sans font-medium text-[#1F1F1F] whitespace-nowrap">{formatDate(ev.endDate)}</td>
                   <td className="px-5 py-4 text-[#6A0E1B]">{ev.place || "-"}</td>
                   <td className="px-5 py-4 text-center whitespace-nowrap">
                     {ev.brochure ? (
@@ -616,7 +616,7 @@ const EventList = ({ events, emptyMessage }) => {
               </div>
 
               <div className="ml-6 flex flex-wrap gap-x-5 gap-y-1.5 text-xs mb-3">
-                <span className="flex items-center gap-1.5 text-[#6A0E1B]">
+                <span className="flex items-center gap-1.5 font-sans text-[13px] font-medium text-[#1F1F1F]">
                   <Calendar className="w-3.5 h-3.5 text-[#77404A]" strokeWidth={2} />
                   {ev.startDate && ev.endDate
                     ? `${formatDate(ev.startDate)} → ${formatDate(ev.endDate)}`

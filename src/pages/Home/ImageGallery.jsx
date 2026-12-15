@@ -1,42 +1,68 @@
-import { useRef } from "react";
-import { Link } from "react-router-dom";
-import { ChevronLeft, ChevronRight, Images } from "lucide-react";
+import { useRef, useState } from "react";
+import { Pause, Play } from "lucide-react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Autoplay } from "swiper/modules";
+import "swiper/css";
 import { GALLERY_IMAGES } from "./galleryImages.js";
 
 const ImageGallery = () => {
   const galleryRef = useRef(null);
-
-  const scrollGallery = (direction) => {
-    const gallery = galleryRef.current;
-    if (gallery) {
-      gallery.scrollBy({ left: direction * gallery.clientWidth, behavior: "smooth" });
-    }
-  };
+  const [paused, setPaused] = useState(() => window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const images = [
+    ...GALLERY_IMAGES,
+  ];
 
   return (
-    <section id="home-gallery" className="home-gallery" aria-labelledby="home-gallery-heading">
-      <h2 id="home-gallery-heading" className="home-gallery-heading">
-        <Images className="h-5 w-5" aria-hidden="true" /> <Link to="/image-gallery">Image Gallery</Link>
-      </h2>
-      <div className="home-gallery-row">
-        <button type="button" className="home-carousel-arrow" onClick={() => scrollGallery(-1)} aria-label="Previous gallery images">
-          <ChevronLeft className="h-5 w-5" />
-        </button>
-        <div id="gallery" ref={galleryRef} className="home-gallery-images" tabIndex="0" aria-label="Chess image gallery">
-          {GALLERY_IMAGES.map((image) => (
-            <a key={image.src} href={image.src} target="_blank" rel="noreferrer">
-              <img src={image.src} alt={image.alt} loading="lazy" />
-            </a>
+    <div
+      className="home-gallery-row focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#6A0E1B]"
+      role="region"
+      aria-roledescription="carousel"
+      aria-label="Chess image gallery. Use the left and right arrow keys to change images."
+      tabIndex={0}
+      onKeyDown={(event) => {
+        if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+          event.preventDefault();
+          if (event.key === "ArrowLeft") galleryRef.current?.slidePrev();
+          else galleryRef.current?.slideNext();
+        }
+      }}
+    >
+      <Swiper
+        id="gallery"
+        className="home-gallery-images"
+        onSwiper={(swiper) => {
+          galleryRef.current = swiper;
+          if (paused) swiper.autoplay.stop();
+        }}
+        slidesPerView={1}
+        loop
+        speed={700}
+        autoplay={{ delay: 4000, disableOnInteraction: false, pauseOnMouseEnter: true }}
+        modules={[Autoplay]}
+      >
+          {images.map((image) => (
+            <SwiperSlide key={image.src}>
+              {({ isActive }) => (
+                <a href={image.src} target="_blank" rel="noreferrer" tabIndex={isActive ? 0 : -1} aria-hidden={!isActive}>
+                  <img src={image.src} alt={image.alt} loading="lazy" />
+                </a>
+              )}
+            </SwiperSlide>
           ))}
-        </div>
-        <button type="button" className="home-carousel-arrow" onClick={() => scrollGallery(1)} aria-label="Next gallery images">
-          <ChevronRight className="h-5 w-5" />
-        </button>
-      </div>
-      <div className="mt-4 text-center">
-        <Link to="/image-gallery" className="home-pill">View More <ChevronRight className="h-4 w-4" aria-hidden="true" /></Link>
-      </div>
-    </section>
+      </Swiper>
+      <button
+        type="button"
+        className="home-gallery-pause"
+        aria-label={paused ? "Play image carousel" : "Pause image carousel"}
+        onClick={() => {
+          if (paused) galleryRef.current?.autoplay.start();
+          else galleryRef.current?.autoplay.stop();
+          setPaused(!paused);
+        }}
+      >
+        {paused ? <Play className="h-4 w-4" /> : <Pause className="h-4 w-4" />}
+      </button>
+    </div>
   );
 };
 
