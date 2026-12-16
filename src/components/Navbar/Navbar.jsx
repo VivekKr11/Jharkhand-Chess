@@ -141,7 +141,7 @@ const Navbar = () => {
 
                 {/* Main Dropdown Panel */}
                 {(!dropdown.isMultiTournament || dropdown.tournaments.length > 0) && (
-                  <div className="absolute hidden group-hover:block top-full left-1/2 -translate-x-1/2 bg-[#FFF7F5] min-w-[330px] overflow-hidden rounded-xl border border-[#6A0E1B]/15 py-2 shadow-xl shadow-[#6A0E1B]/15 transition-all duration-300 origin-top transform opacity-0 group-hover:opacity-100 group-hover:translate-y-0 -translate-y-2">
+                  <div className={`absolute hidden group-hover:block top-full left-1/2 -translate-x-1/2 bg-[#FFF7F5] ${dropdown.title === "Players" ? "min-w-[310px]" : "min-w-[280px]"} overflow-hidden rounded-xl border border-[#6A0E1B]/15 py-2 shadow-xl shadow-[#6A0E1B]/15 transition-all duration-300 origin-top transform opacity-0 group-hover:opacity-100 group-hover:translate-y-0 -translate-y-2`}>
                     {!dropdown.isMultiTournament ? (
                       dropdown.items.map((item) =>
                         item.inactive ? (
