@@ -112,23 +112,25 @@ textarea {
   }
 }
 .updates-marquee {
-  animation: updates-marquee-scroll 34s linear infinite;
+  animation: updates-marquee-scroll 60s linear infinite;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   will-change: transform;
+  transform: translate3d(0, 0, 0);
 }
 .updates-marquee-text {
   color: #1F1F1F;
   font-family: "Montserrat", Arial, sans-serif;
   font-size: 13px;
-  font-weight: 600;
-  line-height: 1.5;
+  font-weight: 700;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
-  letter-spacing: 0.3px;
+  letter-spacing: 0.5px;
   font-feature-settings: "kern" 1;
-  text-shadow: 0 0.5px 1px rgba(0, 0, 0, 0.05);
+  text-shadow: none;
+  color: #000000;
 }
 @keyframes updates-marquee-scroll {
   from { transform: translateX(0); }
