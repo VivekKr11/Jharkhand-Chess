@@ -97,18 +97,15 @@ const Navbar = () => {
     <nav className="site-nav sticky top-0 z-50 w-full shadow-md">
       <div className="site-nav-header">
         <div className="site-nav-branding mx-auto flex items-center justify-center gap-3 px-5 py-3 lg:justify-between lg:gap-4">
-          <Link to="/" onClick={closeMenu} className="site-nav-logo flex shrink-0 items-center gap-3">
+          <Link to="/" onClick={closeMenu} className="site-nav-logo flex shrink-0 items-center">
             <img className="h-[54px] lg:h-[64px]" src="/logo/logo.png" alt="All Jharkhand Chess Association logo" />
-            <span className="hidden text-2xl font-semibold lg:inline">AJCA</span>
           </Link>
           <div className="site-nav-title flex min-w-0 flex-col text-center">
             <span className="font-cinzel text-sm font-bold uppercase sm:text-lg md:text-2xl lg:text-3xl">All Jharkhand Chess Association</span>
             <span className="font-playfair text-[10px] italic sm:text-xs md:text-base">Jharkhand Society Regn. No. 282 / 2013-14</span>
             <span className="font-playfair text-[9px] italic sm:text-[10px] md:text-sm">Affiliated to AICF &amp; Recognised by Jharkhand Olympic Association</span>
           </div>
-          <Link to="/contact" onClick={closeMenu} className="site-nav-contact hidden shrink-0 items-center gap-2 text-sm font-semibold lg:flex">
-            <Mail className="h-5 w-5" aria-hidden="true" /> Contact Us
-          </Link>
+          <div className="hidden w-[64px] shrink-0 lg:block" aria-hidden="true" />
         </div>
       </div>
 
@@ -224,6 +221,13 @@ const Navbar = () => {
             >
               Gallery
             </a>
+            <Link
+              to="/contact"
+              onClick={closeMenu}
+              className="whitespace-nowrap text-sm font-bold text-[#FFF7F5] transition-colors hover:text-[#E6C6C9] lg:text-base"
+            >
+              Contact Us
+            </Link>
             <SiteSearch />
           </div>
         </div>
