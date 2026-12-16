@@ -89,8 +89,8 @@ const SiteSearch = () => {
         }}
         placeholder={desktop ? "Search..." : "Search pages and events"}
         className={desktop
-          ? "w-40 rounded-full border border-[#A94B5C] bg-[#822134] py-2 pl-4 pr-9 text-sm text-[#FFF7F5] placeholder:text-[#F7E8E8] focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-[#E6C6C9] lg:w-52"
-          : "w-full rounded-lg border border-[#C89CA2] bg-white px-3 py-2 text-sm text-[#6A0E1B] focus:outline focus:outline-2 focus:outline-[#E6C6C9]"}
+          ? "w-40 rounded-full border border-[#A94B5C] bg-[#822134] py-2 pl-4 pr-9 text-sm text-[#FFF7F5] placeholder:text-[#F7E8E8] focus:outline-none lg:w-52"
+          : "w-full rounded-lg border border-[#C89CA2] bg-white px-3 py-2 text-sm text-[#6A0E1B] focus:outline-none"}
       />
     </>
   );
@@ -111,35 +111,35 @@ const SiteSearch = () => {
         {open ? <X className="h-5 w-5" /> : <Search className="h-5 w-5" />}
       </button>
       {open && (
-        <div className="absolute right-0 top-full z-50 mt-2 w-[min(90vw,24rem)] max-w-[calc(100vw-5.5rem)] rounded-xl border border-[#D8B8BC] bg-[#FFF7F5] p-3 text-[#6A0E1B] shadow-xl lg:max-w-none">
+        <div className={`absolute right-0 top-full z-50 mt-2 w-[min(90vw,24rem)] max-w-[calc(100vw-5.5rem)] rounded-xl border border-[#D8B8BC] bg-[#FFF7F5] p-3 text-[#6A0E1B] shadow-xl lg:max-w-none ${!terms.length ? "lg:hidden" : ""}`}>
           <div className="lg:hidden">{searchInput(false)}</div>
-          <div className="max-h-80 overflow-y-auto" aria-live="polite">
-            {!terms.length ? (
-              <p className="px-2 pt-3 text-sm text-[#77404A]">Search pages and featured championship reports.</p>
-            ) : matches.length === 0 ? (
-              <p className="px-2 pt-3 text-sm text-[#77404A]">No results found.</p>
-            ) : (
-              <>
-                <ul className="mt-2">
-                  {matches.slice(0, 10).map((item) => (
-                    <li key={`${item.title}-${item.to || item.href}`}>
-                      {item.href ? (
-                        <a href={item.href} target="_blank" rel="noopener noreferrer" onClick={close} className="block rounded-lg px-2 py-2 text-sm hover:bg-[#F7E8E8] focus-visible:bg-[#F7E8E8]">
-                          {item.title}
-                        </a>
-                      ) : (
-                        <Link to={item.to} state={item.state} onClick={close} className="block rounded-lg px-2 py-2 text-sm hover:bg-[#F7E8E8] focus-visible:bg-[#F7E8E8]">
-                          {item.title}
-                          {item.description && <span className="mt-1 block text-xs text-[#77404A]">{item.description}</span>}
-                        </Link>
-                      )}
-                    </li>
-                  ))}
-                </ul>
-                {matches.length > 10 && <p className="px-2 pt-2 text-xs text-[#77404A]">Showing 10 results. Refine your search for more.</p>}
-              </>
-            )}
-          </div>
+          {terms.length > 0 && (
+            <div className="max-h-80 overflow-y-auto" aria-live="polite">
+              {matches.length === 0 ? (
+                <p className="px-2 pt-3 text-sm text-[#77404A]">No results found.</p>
+              ) : (
+                <>
+                  <ul className="mt-2">
+                    {matches.slice(0, 10).map((item) => (
+                      <li key={`${item.title}-${item.to || item.href}`}>
+                        {item.href ? (
+                          <a href={item.href} target="_blank" rel="noopener noreferrer" onClick={close} className="block rounded-lg px-2 py-2 text-sm hover:bg-[#F7E8E8] focus-visible:bg-[#F7E8E8]">
+                            {item.title}
+                          </a>
+                        ) : (
+                          <Link to={item.to} state={item.state} onClick={close} className="block rounded-lg px-2 py-2 text-sm hover:bg-[#F7E8E8] focus-visible:bg-[#F7E8E8]">
+                            {item.title}
+                            {item.description && <span className="mt-1 block text-xs text-[#77404A]">{item.description}</span>}
+                          </Link>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                  {matches.length > 10 && <p className="px-2 pt-2 text-xs text-[#77404A]">Showing 10 results. Refine your search for more.</p>}
+                </>
+              )}
+            </div>
+          )}
         </div>
       )}
     </div>
