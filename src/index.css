@@ -112,25 +112,26 @@ textarea {
   }
 }
 .updates-marquee {
-  animation: updates-marquee-scroll 60s linear infinite;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  will-change: transform;
-  transform: translate3d(0, 0, 0);
+  animation: updates-marquee-scroll 90s linear infinite;
+  -webkit-font-smoothing: subpixel-antialiased;
+  -moz-osx-font-smoothing: auto;
+  will-change: auto;
+  backdrop-filter: none;
 }
 .updates-marquee-text {
-  color: #1F1F1F;
+  color: #000000;
+  background-color: transparent;
   font-family: "Montserrat", Arial, sans-serif;
   font-size: 13px;
-  font-weight: 700;
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
-  letter-spacing: 0.5px;
+  font-weight: 800;
+  line-height: 1.8;
+  -webkit-font-smoothing: subpixel-antialiased;
+  -moz-osx-font-smoothing: auto;
+  text-rendering: auto;
+  letter-spacing: 0.8px;
   font-feature-settings: "kern" 1;
   text-shadow: none;
-  color: #000000;
+  paint-order: stroke fill;
 }
 @keyframes updates-marquee-scroll {
   from { transform: translateX(0); }
@@ -190,7 +191,7 @@ textarea {
 }
 .home-updates {
   border-bottom: 1px solid #D8B8BC;
-  background: #FFFAF9;
+  background: #FFF7F5;
   font-weight: 600;
 }
 .home-updates-label {
