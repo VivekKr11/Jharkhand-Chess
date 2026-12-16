@@ -147,7 +147,7 @@ textarea {
   border-bottom: 1px solid #D8B8BC;
 }
 .site-nav-branding {
-  max-width: 1440px;
+  max-width: 1280px;
   min-height: 114px;
 }
 .site-nav-logo,
@@ -166,8 +166,6 @@ textarea {
   .site-nav-title {
     flex: 1;
     padding: 0 1rem;
-    border-left: 1px solid #C89CA2;
-    border-right: 1px solid #C89CA2;
   }
 }
 .site-nav-bar {
@@ -195,6 +193,10 @@ textarea {
   background: #FFF7F5;
   font-weight: 600;
 }
+.home-updates-inner {
+  max-width: 1280px;
+  padding: 0 20px;
+}
 .home-updates-label {
   border-right: 2px solid #C89CA2;
   font-weight: 700;
@@ -205,8 +207,8 @@ textarea {
   padding-top: 15px;
 }
 .home-panels {
-  max-width: 1440px;
-  padding: 0 30px 20px;
+  max-width: 1280px;
+  padding: 0 20px 20px;
 }
 .home-panel {
   min-width: 0;
@@ -377,9 +379,9 @@ textarea {
 }
 .home-about {
   width: 100%;
-  max-width: 1440px;
+  max-width: 1280px;
   margin: 0 auto;
-  padding: 0 30px 20px;
+  padding: 0 20px 20px;
   text-align: center;
 }
 .home-about-heading,
@@ -771,6 +773,7 @@ textarea {
   .site-nav-branding {
     min-height: 78px;
   }
+  .home-updates-inner,
   .home-panels,
   .home-about {
     padding-right: 16px;

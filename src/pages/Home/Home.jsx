@@ -18,19 +18,21 @@ const Home = () => {
 
   return (
   <>
-    <div className="home-updates flex">
-      <div className="home-updates-label flex shrink-0 items-center gap-3 px-3 py-2 text-sm font-bold sm:px-8 sm:text-base">
-        <Megaphone className="h-6 w-6" aria-hidden="true" /> <span>Latest Updates</span>
-      </div>
-      <div className="flex-1 overflow-x-hidden">
-        <div className="updates-marquee flex w-max py-2 hover:[animation-play-state:paused]">
-          {[0, 1].map((copy) => (
-            <div key={copy} aria-hidden={copy === 1} className="flex shrink-0 items-center">
-              <span className="updates-marquee-text mx-6 inline-block whitespace-nowrap">
-                Upcoming: 1st Chess GuruCool Jharkhand School Open Chess Tournament 2026 scheduled on 20 December 2026 at Palash Auditorium, Doranda, Ranchi (Event Code: 2026/AJCA/E-23) — Total Cash Prize: ₹50,000 &amp; 42 Trophies | Entry Fee: ₹600.
-              </span>
-            </div>
-          ))}
+    <div className="home-updates">
+      <div className="home-updates-inner mx-auto flex w-full">
+        <div className="home-updates-label flex shrink-0 items-center gap-3 py-2 pr-3 pl-0 text-sm font-bold sm:pr-6 sm:text-base">
+          <Megaphone className="h-6 w-6" aria-hidden="true" /> <span>Latest Updates</span>
+        </div>
+        <div className="flex-1 overflow-x-hidden">
+          <div className="updates-marquee flex w-max py-2 hover:[animation-play-state:paused]">
+            {[0, 1].map((copy) => (
+              <div key={copy} aria-hidden={copy === 1} className="flex shrink-0 items-center">
+                <span className="updates-marquee-text mx-6 inline-block whitespace-nowrap">
+                  Upcoming: 1st Chess GuruCool Jharkhand School Open Chess Tournament 2026 scheduled on 20 December 2026 at Palash Auditorium, Doranda, Ranchi (Event Code: 2026/AJCA/E-23) — Total Cash Prize: ₹50,000 &amp; 42 Trophies | Entry Fee: ₹600.
+                </span>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </div>
