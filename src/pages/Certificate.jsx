@@ -113,8 +113,8 @@ export default function Certificate() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FFF7F5] font-serif mt-0">
-      <div className="site-page-heading relative bg-[#6A0E1B] overflow-hidden py-12 px-4 text-center">
+    <div className="min-h-screen bg-[#F8F4E1] font-serif mt-0">
+      <div className="site-page-heading relative bg-[#2c1a0e] overflow-hidden py-12 px-4 text-center">
         <div
           className="absolute inset-0 opacity-[0.04]"
           style={{
@@ -123,34 +123,34 @@ export default function Certificate() {
             backgroundSize: "40px 40px",
           }}
         />
-        <span className="absolute left-[6%] top-1/2 -translate-y-1/2 text-[80px] text-[#E6C6C9] opacity-10 select-none">
+        <span className="absolute left-[6%] top-1/2 -translate-y-1/2 text-[80px] text-[#d4a853] opacity-10 select-none">
           ♟
         </span>
-        <span className="absolute right-[6%] top-1/2 -translate-y-1/2 text-[80px] text-[#E6C6C9] opacity-10 select-none">
+        <span className="absolute right-[6%] top-1/2 -translate-y-1/2 text-[80px] text-[#d4a853] opacity-10 select-none">
           ♛
         </span>
 
         <div className="relative container mx-auto px-4">
-          <p className="text-[#E6C6C9] text-xs tracking-[0.3em] uppercase mb-3">
+          <p className="text-[#d4a853] text-xs tracking-[0.3em] uppercase mb-3">
             All Jharkhand Chess Association (AJCA)
           </p>
           <h1 className="text-white text-3xl md:text-4xl font-bold uppercase tracking-wider leading-tight mb-1">
             Championship Certificates
           </h1>
-          <div className="w-16 h-0.5 bg-[#E6C6C9] mx-auto mb-4" />
-          <p className="text-[#8B5059] text-sm">
+          <div className="w-16 h-0.5 bg-[#d4a853] mx-auto mb-4" />
+          <p className="text-[#a89070] text-sm">
             Select your event · Search by name · Download your certificate
           </p>
         </div>
       </div>
 
-      <div className="bg-[#FFF7F5] border-b border-[#D8B8BC]">
+      <div className="bg-[#F8F4E1] border-b border-[#d8cdbb]">
         <div className="max-w-4xl mx-auto px-4 py-8">
           <div className="flex items-center gap-3 mb-4">
-            <div className="w-7 h-7 rounded-full bg-[#500B17] text-[#E6C6C9] flex items-center justify-center text-sm font-bold shrink-0">
+            <div className="w-7 h-7 rounded-full bg-[#3d2412] text-[#d4a853] flex items-center justify-center text-sm font-bold shrink-0">
               1
             </div>
-            <h3 className="text-[#6A0E1B] text-sm font-bold uppercase tracking-widest">
+            <h3 className="text-[#2c1a0e] text-sm font-bold uppercase tracking-widest">
               Select Event
             </h3>
           </div>
@@ -173,10 +173,10 @@ export default function Certificate() {
               aria-expanded={isEventDropdownOpen}
               aria-controls="certificate-event-options"
               onClick={() => setIsEventDropdownOpen((open) => !open)}
-              className="flex w-full items-center justify-between rounded border-2 border-[#8B5059] bg-white px-4 py-3 text-left font-serif text-base text-[#6A0E1B] transition-colors duration-150 focus:border-[#E6C6C9] focus:outline-none"
+              className="flex w-full items-center justify-between rounded border-2 border-[#a89070] bg-white px-4 py-3 text-left font-serif text-base text-[#2c1a0e] transition-colors duration-150 focus:border-[#d4a853] focus:outline-none"
             >
               <span>{activeEvent?.name || "-- Select an Event --"}</span>
-              <span aria-hidden="true" className="ml-3 text-lg text-[#8B5059]">
+              <span aria-hidden="true" className="ml-3 text-lg text-[#a89070]">
                 ▼
               </span>
             </button>
@@ -185,7 +185,7 @@ export default function Certificate() {
                 id="certificate-event-options"
                 role="group"
                 aria-label="Select an event"
-                className="absolute left-0 top-full z-30 mt-1 max-h-72 w-full overflow-y-auto rounded border border-[#D8B8BC] bg-white shadow-lg"
+                className="absolute left-0 top-full z-30 mt-1 max-h-72 w-full overflow-y-auto rounded border border-[#d8cdbb] bg-white shadow-lg"
               >
                 <button
                   type="button"
@@ -194,7 +194,7 @@ export default function Certificate() {
                     setIsEventDropdownOpen(false);
                     handleEventChange("");
                   }}
-                  className="block w-full px-4 py-2 text-left font-serif text-[#6A0E1B] hover:bg-[#F7E8E8] focus:bg-[#F7E8E8] focus:outline-none"
+                  className="block w-full px-4 py-2 text-left font-serif text-[#2c1a0e] hover:bg-[#f2ead8] focus:bg-[#f2ead8] focus:outline-none"
                 >
                   -- Select an Event --
                 </button>
@@ -207,7 +207,7 @@ export default function Certificate() {
                       setIsEventDropdownOpen(false);
                       handleEventChange(event.id);
                     }}
-                    className="block w-full px-4 py-2 text-left font-serif text-[#6A0E1B] hover:bg-[#F7E8E8] focus:bg-[#F7E8E8] focus:outline-none"
+                    className="block w-full px-4 py-2 text-left font-serif text-[#2c1a0e] hover:bg-[#f2ead8] focus:bg-[#f2ead8] focus:outline-none"
                   >
                     {event.name}
                   </button>
@@ -217,11 +217,11 @@ export default function Certificate() {
           </div>
 
           {activeEvent && (
-            <div className="mt-6 p-4 bg-[#FFFAF9] border border-[#D8B8BC] rounded">
-              <p className="text-[#8B5059] text-xs uppercase tracking-wider font-bold mb-1">
+            <div className="mt-6 p-4 bg-[#F8F4E1] border border-[#d8cdbb] rounded">
+              <p className="text-[#a89070] text-xs uppercase tracking-wider font-bold mb-1">
                 Selected Event
               </p>
-              <p className="text-[#6A0E1B] text-base font-serif font-bold">
+              <p className="text-[#2c1a0e] text-base font-serif font-bold">
                 {activeEvent.name}
               </p>
             </div>
@@ -229,7 +229,7 @@ export default function Certificate() {
         </div>
       </div>
 
-      <div className="bg-[#FFF7F5]">
+      <div className="bg-[#F8F4E1]">
         {activeEvent && <CertificateViewer eventId={activeEvent.id} />}
       </div>
     </div>

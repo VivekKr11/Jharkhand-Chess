@@ -14,7 +14,7 @@ const ImageGallery = () => {
 
   return (
     <div
-      className="home-gallery-row focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#6A0E1B]"
+      className="home-gallery-row focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#2C1B16]"
       role="region"
       aria-roledescription="carousel"
       aria-label="Chess image gallery. Use the left and right arrow keys to change images."

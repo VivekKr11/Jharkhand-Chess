@@ -577,11 +577,11 @@ export default function News({ selectedEvent, setSelectedEvent }) {
           onClick={() => setSelectedEvent(null)}
         >
           <div
-            className="relative w-full max-w-4xl max-h-[90vh] bg-[#FFF7F5] border border-[#E6C6C9]/40 rounded-2xl shadow-2xl overflow-hidden flex flex-col"
+            className="relative w-full max-w-4xl max-h-[90vh] bg-[#F8F4E1] border border-[#d4a853]/40 rounded-2xl shadow-2xl overflow-hidden flex flex-col"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Hero Banner */}
-            <div className="relative h-56 sm:h-72 shrink-0 bg-[#6A0E1B] overflow-hidden">
+            <div className="relative h-56 sm:h-72 shrink-0 bg-[#2c1a0e] overflow-hidden">
               {selectedEvent.image ? (
                 <img
                   src={selectedEvent.image}
@@ -596,23 +596,23 @@ export default function News({ selectedEvent, setSelectedEvent }) {
                   className="w-full h-full object-cover object-[center_35%] opacity-90"
                 />
               ) : (
-                <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-[#6A0E1B] via-[#570E1C] to-[#4B0913] text-[#E6C6C9] pb-14 sm:pb-16">
-                  <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-white/10 border border-[#E6C6C9]/40 flex items-center justify-center shadow-lg mb-2">
-                    <Trophy className="w-8 h-8 sm:w-10 sm:h-10 text-[#E6C6C9]" />
+                <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-[#2c1a0e] via-[#3a2415] to-[#1f120a] text-[#d4a853] pb-14 sm:pb-16">
+                  <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-white/10 border border-[#d4a853]/40 flex items-center justify-center shadow-lg mb-2">
+                    <Trophy className="w-8 h-8 sm:w-10 sm:h-10 text-[#d4a853]" />
                   </div>
-                  <span className="font-cinzel text-xs font-bold uppercase tracking-[0.25em] text-[#E6C6C9]">
+                  <span className="font-cinzel text-xs font-bold uppercase tracking-[0.25em] text-[#d4a853]">
                     Official Championship Report
                   </span>
                 </div>
               )}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#6A0E1B] via-[#6A0E1B]/50 to-black/30 pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#2c1a0e] via-[#2c1a0e]/50 to-black/30 pointer-events-none" />
 
               {/* Close Button */}
               <button
                 type="button"
                 onClick={() => setSelectedEvent(null)}
                 aria-label="Close modal"
-                className="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/50 hover:bg-[#6A0E1B] text-white border border-white/20 flex items-center justify-center transition-colors backdrop-blur-sm"
+                className="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/50 hover:bg-[#2c1a0e] text-white border border-white/20 flex items-center justify-center transition-colors backdrop-blur-sm"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -620,10 +620,10 @@ export default function News({ selectedEvent, setSelectedEvent }) {
               {/* Banner Text */}
               <div className="absolute bottom-0 inset-x-0 p-5 sm:p-7">
                 <div className="flex flex-wrap items-center gap-2 mb-2">
-                  <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#E6C6C9] text-[#6A0E1B]">
+                  <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#d4a853] text-[#2c1a0e]">
                     {selectedEvent.badge}
                   </span>
-                  <span className="px-2.5 py-0.5 rounded-full text-[11px] font-mono bg-white/15 text-[#FFF7F5] backdrop-blur-sm border border-white/20">
+                  <span className="px-2.5 py-0.5 rounded-full text-[11px] font-mono bg-white/15 text-[#F8F4E1] backdrop-blur-sm border border-white/20">
                     {selectedEvent.eventCode}
                   </span>
                 </div>
@@ -634,60 +634,60 @@ export default function News({ selectedEvent, setSelectedEvent }) {
             </div>
 
             {/* Modal Scrollable Body */}
-            <div className="flex-1 overflow-y-auto p-5 sm:p-7 space-y-6 text-[#6A0E1B]">
+            <div className="flex-1 overflow-y-auto p-5 sm:p-7 space-y-6 text-[#2c1a0e]">
               {/* Quick Highlights Grid */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-[#6A0E1B]/10 shadow-sm">
-                  <div className="p-2 rounded-lg bg-[#6A0E1B]/5 text-[#77404A]">
+                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-[#2c1a0e]/10 shadow-sm">
+                  <div className="p-2 rounded-lg bg-[#2c1a0e]/5 text-[#815b4f]">
                     <Calendar className="w-4 h-4" />
                   </div>
                   <div>
-                    <p className="text-[11px] font-bold uppercase tracking-wider text-[#77404A]">
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-[#815b4f]">
                       Event Dates
                     </p>
-                    <p className="text-sm font-semibold text-[#6A0E1B] mt-0.5">
+                    <p className="text-sm font-semibold text-[#2c1a0e] mt-0.5">
                       {selectedEvent.date}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-[#6A0E1B]/10 shadow-sm">
-                  <div className="p-2 rounded-lg bg-[#6A0E1B]/5 text-[#77404A]">
+                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-[#2c1a0e]/10 shadow-sm">
+                  <div className="p-2 rounded-lg bg-[#2c1a0e]/5 text-[#815b4f]">
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div>
-                    <p className="text-[11px] font-bold uppercase tracking-wider text-[#77404A]">
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-[#815b4f]">
                       Venue
                     </p>
-                    <p className="text-sm font-semibold text-[#6A0E1B] mt-0.5">
+                    <p className="text-sm font-semibold text-[#2c1a0e] mt-0.5">
                       {selectedEvent.venue}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-[#6A0E1B]/10 shadow-sm">
-                  <div className="p-2 rounded-lg bg-[#6A0E1B]/5 text-[#77404A]">
+                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-[#2c1a0e]/10 shadow-sm">
+                  <div className="p-2 rounded-lg bg-[#2c1a0e]/5 text-[#815b4f]">
                     <Users className="w-4 h-4" />
                   </div>
                   <div>
-                    <p className="text-[11px] font-bold uppercase tracking-wider text-[#77404A]">
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-[#815b4f]">
                       Participation
                     </p>
-                    <p className="text-sm font-semibold text-[#6A0E1B] mt-0.5">
+                    <p className="text-sm font-semibold text-[#2c1a0e] mt-0.5">
                       {selectedEvent.participants}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-[#6A0E1B]/10 shadow-sm">
-                  <div className="p-2 rounded-lg bg-[#6A0E1B]/5 text-[#77404A]">
+                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-[#2c1a0e]/10 shadow-sm">
+                  <div className="p-2 rounded-lg bg-[#2c1a0e]/5 text-[#815b4f]">
                     <Clock className="w-4 h-4" />
                   </div>
                   <div>
-                    <p className="text-[11px] font-bold uppercase tracking-wider text-[#77404A]">
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-[#815b4f]">
                       System & Time Control
                     </p>
-                    <p className="text-sm font-semibold text-[#6A0E1B] mt-0.5">
+                    <p className="text-sm font-semibold text-[#2c1a0e] mt-0.5">
                       {selectedEvent.format}
                     </p>
                   </div>
@@ -695,10 +695,10 @@ export default function News({ selectedEvent, setSelectedEvent }) {
               </div>
 
               {/* Winners / Final Results */}
-              <div className="rounded-xl bg-white border border-[#E6C6C9]/40 p-5 shadow-sm">
-                <div className="flex items-center gap-2 mb-4 pb-2 border-b border-[#6A0E1B]/10">
-                  <Trophy className="w-5 h-5 text-[#E6C6C9]" />
-                  <h3 className="font-cinzel font-bold text-base sm:text-lg text-[#6A0E1B]">
+              <div className="rounded-xl bg-white border border-[#d4a853]/40 p-5 shadow-sm">
+                <div className="flex items-center gap-2 mb-4 pb-2 border-b border-[#2c1a0e]/10">
+                  <Trophy className="w-5 h-5 text-[#d4a853]" />
+                  <h3 className="font-cinzel font-bold text-base sm:text-lg text-[#2c1a0e]">
                     Championship Winners & Final Results
                   </h3>
                 </div>
@@ -707,18 +707,18 @@ export default function News({ selectedEvent, setSelectedEvent }) {
                   {selectedEvent.winners.map((group, idx) => (
                     <div
                       key={idx}
-                      className="rounded-lg bg-[#FFF7F5] border border-[#6A0E1B]/10 p-3.5"
+                      className="rounded-lg bg-[#F8F4E1] border border-[#2c1a0e]/10 p-3.5"
                     >
-                      <h4 className="text-xs font-bold uppercase tracking-wider text-[#77404A] mb-2">
+                      <h4 className="text-xs font-bold uppercase tracking-wider text-[#815b4f] mb-2">
                         {group.category}
                       </h4>
                       <ul className="space-y-1.5">
                         {group.list.map((player, pIdx) => (
                           <li
                             key={pIdx}
-                            className="flex items-center gap-2 text-sm font-semibold text-[#6A0E1B]"
+                            className="flex items-center gap-2 text-sm font-semibold text-[#2c1a0e]"
                           >
-                            <span className="w-5 h-5 rounded-full bg-[#6A0E1B] text-[#E6C6C9] text-[11px] font-bold flex items-center justify-center shrink-0">
+                            <span className="w-5 h-5 rounded-full bg-[#2c1a0e] text-[#d4a853] text-[11px] font-bold flex items-center justify-center shrink-0">
                               {pIdx + 1}
                             </span>
                             <span>{player}</span>
@@ -731,17 +731,17 @@ export default function News({ selectedEvent, setSelectedEvent }) {
               </div>
 
               {/* Event Summary Paragraphs */}
-              <div className="rounded-xl bg-white border border-[#6A0E1B]/10 p-5 shadow-sm space-y-3">
-                <div className="flex items-center gap-2 mb-2 pb-2 border-b border-[#6A0E1B]/10">
-                  <FileText className="w-5 h-5 text-[#77404A]" />
-                  <h3 className="font-cinzel font-bold text-base sm:text-lg text-[#6A0E1B]">
+              <div className="rounded-xl bg-white border border-[#2c1a0e]/10 p-5 shadow-sm space-y-3">
+                <div className="flex items-center gap-2 mb-2 pb-2 border-b border-[#2c1a0e]/10">
+                  <FileText className="w-5 h-5 text-[#815b4f]" />
+                  <h3 className="font-cinzel font-bold text-base sm:text-lg text-[#2c1a0e]">
                     Event Brief & Official Report
                   </h3>
                 </div>
                 {selectedEvent.paragraphs.map((para, idx) => (
                   <p
                     key={idx}
-                    className="text-sm sm:text-[15px] text-[#77404A] leading-relaxed text-justify"
+                    className="text-sm sm:text-[15px] text-[#815b4f] leading-relaxed text-justify"
                   >
                     {para}
                   </p>
@@ -751,7 +751,7 @@ export default function News({ selectedEvent, setSelectedEvent }) {
                     href={selectedEvent.reportUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-sm font-bold text-[#6A0E1B] hover:underline"
+                    className="inline-flex items-center gap-1 text-sm font-bold text-[#2c1a0e] hover:underline"
                   >
                     <FileText className="h-4 w-4" aria-hidden="true" /> View Full Report
                   </a>
@@ -759,14 +759,14 @@ export default function News({ selectedEvent, setSelectedEvent }) {
               </div>
 
               {/* Tournament Officials & Arbiters */}
-              <div className="rounded-xl bg-[#6A0E1B]/5 border border-[#6A0E1B]/10 p-5">
+              <div className="rounded-xl bg-[#2c1a0e]/5 border border-[#2c1a0e]/10 p-5">
                 <div className="flex items-center gap-2 mb-3">
-                  <Award className="w-5 h-5 text-[#77404A]" />
-                  <h3 className="font-cinzel font-bold text-base text-[#6A0E1B]">
+                  <Award className="w-5 h-5 text-[#815b4f]" />
+                  <h3 className="font-cinzel font-bold text-base text-[#2c1a0e]">
                     Tournament Officials & Arbiters
                   </h3>
                 </div>
-                <ul className="space-y-1.5 text-xs sm:text-sm text-[#77404A]">
+                <ul className="space-y-1.5 text-xs sm:text-sm text-[#815b4f]">
                   {selectedEvent.officials.map((official, idx) => (
                     <li key={idx} className="leading-relaxed">
                       • {official}
@@ -777,12 +777,12 @@ export default function News({ selectedEvent, setSelectedEvent }) {
             </div>
 
             {/* Modal Footer */}
-            <div className="px-5 py-3.5 bg-white border-t border-[#6A0E1B]/10 flex items-center justify-between gap-3 shrink-0">
+            <div className="px-5 py-3.5 bg-white border-t border-[#2c1a0e]/10 flex items-center justify-between gap-3 shrink-0">
               <div className="flex items-center gap-2">
                 <button
                   type="button"
                   onClick={() => handleNavigateModal(-1)}
-                  className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-bold text-[#6A0E1B] bg-[#6A0E1B]/5 hover:bg-[#6A0E1B]/10 transition-colors"
+                  className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-bold text-[#2c1a0e] bg-[#2c1a0e]/5 hover:bg-[#2c1a0e]/10 transition-colors"
                 >
                   <ChevronLeft className="w-4 h-4" />
                   Prev Event
@@ -790,7 +790,7 @@ export default function News({ selectedEvent, setSelectedEvent }) {
                 <button
                   type="button"
                   onClick={() => handleNavigateModal(1)}
-                  className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-bold text-[#6A0E1B] bg-[#6A0E1B]/5 hover:bg-[#6A0E1B]/10 transition-colors"
+                  className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-bold text-[#2c1a0e] bg-[#2c1a0e]/5 hover:bg-[#2c1a0e]/10 transition-colors"
                 >
                   Next Event
                   <ChevronRight className="w-4 h-4" />
@@ -800,7 +800,7 @@ export default function News({ selectedEvent, setSelectedEvent }) {
               <button
                 type="button"
                 onClick={() => setSelectedEvent(null)}
-                className="px-5 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-[#6A0E1B] text-[#E6C6C9] hover:bg-[#500B17] transition-colors shadow-sm"
+                className="px-5 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-[#2c1a0e] text-[#d4a853] hover:bg-[#3d2412] transition-colors shadow-sm"
               >
                 Close
               </button>

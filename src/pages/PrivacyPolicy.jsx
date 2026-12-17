@@ -50,11 +50,11 @@ const sections = [
           ].map((item, idx) => (
             <div
               key={idx}
-              className={`flex items-start gap-3.5 p-4 rounded-xl bg-[#FFF7F5] border border-[#F0DCDD] hover:border-[#E6C6C9] transition-colors ${
+              className={`flex items-start gap-3.5 p-4 rounded-xl bg-[#F8F4E1] border border-[#d8cdbb] hover:border-[#d4a853] transition-colors ${
                 idx === 4 ? "md:col-span-2" : ""
               }`}
             >
-              <span className="w-7 h-7 rounded-lg bg-[#6A0E1B] text-[#E6C6C9] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5 shadow-xs">
+              <span className="w-7 h-7 rounded-lg bg-[#2c1a0e] text-[#d4a853] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5 shadow-xs">
                 ♟
               </span>
               <span className="text-gray-800 text-base md:text-lg leading-relaxed">
@@ -84,9 +84,9 @@ const sections = [
           ].map((item, idx) => (
             <div
               key={idx}
-              className="flex items-start gap-3.5 p-4 rounded-xl bg-[#FFF7F5] border border-[#F0DCDD] hover:border-[#E6C6C9] transition-colors"
+              className="flex items-start gap-3.5 p-4 rounded-xl bg-[#F8F4E1] border border-[#d8cdbb] hover:border-[#d4a853] transition-colors"
             >
-              <span className="w-7 h-7 rounded-lg bg-[#6A0E1B] text-[#E6C6C9] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5 shadow-xs">
+              <span className="w-7 h-7 rounded-lg bg-[#2c1a0e] text-[#d4a853] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5 shadow-xs">
                 ♟
               </span>
               <span className="text-gray-800 text-base md:text-lg leading-relaxed">
@@ -194,9 +194,9 @@ const sections = [
 
 const PrivacyPolicy = () => {
   return (
-    <div className="min-h-screen bg-[#FFF7F5] mt-0 pb-20">
+    <div className="min-h-screen bg-[#F8F4E1] mt-0 pb-20">
       {/* Hero Header with Royal Ambience */}
-      <div className="site-page-heading relative bg-[#6A0E1B] overflow-hidden py-14 md:py-16 px-4 text-center shadow-lg border-b border-[#500B17]">
+      <div className="site-page-heading relative bg-[#2c1a0e] overflow-hidden py-14 md:py-16 px-4 text-center shadow-lg border-b border-[#3d2412]">
         {/* Repeating Chessboard Texture */}
         <div
           className="absolute inset-0 opacity-[0.04]"
@@ -208,15 +208,15 @@ const PrivacyPolicy = () => {
         />
 
         {/* Ambient Chess Pieces */}
-        <span className="absolute left-[5%] top-1/2 -translate-y-1/2 text-[90px] md:text-[110px] text-[#E6C6C9] opacity-10 select-none hidden lg:block">
+        <span className="absolute left-[5%] top-1/2 -translate-y-1/2 text-[90px] md:text-[110px] text-[#d4a853] opacity-10 select-none hidden lg:block">
           ♟
         </span>
-        <span className="absolute right-[5%] top-1/2 -translate-y-1/2 text-[90px] md:text-[110px] text-[#E6C6C9] opacity-10 select-none hidden lg:block">
+        <span className="absolute right-[5%] top-1/2 -translate-y-1/2 text-[90px] md:text-[110px] text-[#d4a853] opacity-10 select-none hidden lg:block">
           ♛
         </span>
 
         <div className="relative container mx-auto px-4">
-          <p className="text-[#E6C6C9] text-xs md:text-sm font-semibold tracking-[0.3em] uppercase mb-2.5">
+          <p className="text-[#d4a853] text-xs md:text-sm font-semibold tracking-[0.3em] uppercase mb-2.5">
             All Jharkhand Chess Association (AJCA)
           </p>
 
@@ -224,10 +224,10 @@ const PrivacyPolicy = () => {
             PRIVACY POLICY
           </h1>
 
-          <div className="w-24 h-0.5 bg-[#E6C6C9] mx-auto mb-4" />
+          <div className="w-24 h-0.5 bg-[#d4a853] mx-auto mb-4" />
 
-          <div className="inline-flex items-center gap-2 bg-[#500B17]/90 border border-[#E6C6C9]/40 px-4 py-1.5 rounded-full text-xs md:text-sm text-[#E7CDD0] shadow-sm">
-            <Calendar className="w-4 h-4 text-[#E6C6C9]" />
+          <div className="inline-flex items-center gap-2 bg-[#3d2412]/90 border border-[#d4a853]/40 px-4 py-1.5 rounded-full text-xs md:text-sm text-[#d8cdbb] shadow-sm">
+            <Calendar className="w-4 h-4 text-[#d4a853]" />
             <span>Last Updated: 5 November 2026</span>
           </div>
         </div>
@@ -241,13 +241,13 @@ const PrivacyPolicy = () => {
           return (
             <div
               key={section.id}
-              className="bg-white rounded-2xl p-6 md:p-8 lg:p-9 shadow-[0_2px_15px_-3px_rgba(44,26,14,0.05)] border border-[#E7CDD0] hover:border-[#E6C6C9]/60 transition-all duration-200"
+              className="bg-white rounded-2xl p-6 md:p-8 lg:p-9 shadow-[0_2px_15px_-3px_rgba(44,26,14,0.05)] border border-[#d8cdbb] hover:border-[#d4a853]/60 transition-all duration-200"
             >
-              <div className="flex items-center gap-3.5 mb-5 pb-4 border-b border-[#F3E2E3]">
-                <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#6A0E1B] to-[#570E1C] text-[#E6C6C9] flex items-center justify-center font-bold text-sm shadow-sm shrink-0 border border-[#E6C6C9]/20">
-                  <Icon className="w-5 h-5 text-[#E6C6C9]" />
+              <div className="flex items-center gap-3.5 mb-5 pb-4 border-b border-[#d8cdbb]">
+                <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#2c1a0e] to-[#452b1b] text-[#d4a853] flex items-center justify-center font-bold text-sm shadow-sm shrink-0 border border-[#d4a853]/20">
+                  <Icon className="w-5 h-5 text-[#d4a853]" />
                 </div>
-                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold text-[#6A0E1B] font-cinzel tracking-tight">
+                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold text-[#2c1a0e] font-cinzel tracking-tight">
                   {section.title}
                 </h2>
               </div>
@@ -257,12 +257,12 @@ const PrivacyPolicy = () => {
         })}
 
         {/* Section 11: Contact Us */}
-        <div className="bg-white rounded-2xl p-6 md:p-8 lg:p-9 shadow-[0_4px_20px_-3px_rgba(44,26,14,0.08)] border-2 border-[#E6C6C9]/40">
-          <div className="flex items-center gap-3.5 mb-5 pb-4 border-b border-[#F0DCDD]">
-            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#6A0E1B] to-[#570E1C] text-[#E6C6C9] flex items-center justify-center font-bold text-sm shadow-sm shrink-0 border border-[#E6C6C9]/20">
-              <Mail className="w-5 h-5 text-[#E6C6C9]" />
+        <div className="bg-white rounded-2xl p-6 md:p-8 lg:p-9 shadow-[0_4px_20px_-3px_rgba(44,26,14,0.08)] border-2 border-[#d4a853]/40">
+          <div className="flex items-center gap-3.5 mb-5 pb-4 border-b border-[#ebdccb]">
+            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#2c1a0e] to-[#452b1b] text-[#d4a853] flex items-center justify-center font-bold text-sm shadow-sm shrink-0 border border-[#d4a853]/20">
+              <Mail className="w-5 h-5 text-[#d4a853]" />
             </div>
-            <h2 className="text-xl md:text-2xl lg:text-3xl font-bold text-[#6A0E1B] font-cinzel tracking-tight">
+            <h2 className="text-xl md:text-2xl lg:text-3xl font-bold text-[#2c1a0e] font-cinzel tracking-tight">
               11. Contact Us
             </h2>
           </div>
@@ -271,7 +271,7 @@ const PrivacyPolicy = () => {
             For any questions, concerns or requests regarding this Privacy Policy, please contact:
           </p>
 
-          <p className="text-lg md:text-xl font-bold text-[#6A0E1B] font-cinzel mb-5">
+          <p className="text-lg md:text-xl font-bold text-[#2c1a0e] font-cinzel mb-5">
             All Jharkhand Chess Association (AJCA)
           </p>
 
@@ -279,17 +279,17 @@ const PrivacyPolicy = () => {
             {/* Email Card */}
             <a
               href="mailto:jharkhandchess@gmail.com"
-              className="bg-[#FFF7F5] hover:bg-[#F7E8E8] border border-[#E7CDD0] hover:border-[#E6C6C9] hover:-translate-y-0.5 transition-all duration-200 rounded-xl p-5 flex flex-col gap-2 shadow-xs group"
+              className="bg-[#F8F4E1] hover:bg-[#f3ede3] border border-[#d8cdbb] hover:border-[#d4a853] hover:-translate-y-0.5 transition-all duration-200 rounded-xl p-5 flex flex-col gap-2 shadow-xs group"
             >
-              <div className="flex items-center gap-2 text-[#77404A]">
-                <div className="w-8 h-8 rounded-lg bg-[#6A0E1B] text-[#E6C6C9] flex items-center justify-center">
+              <div className="flex items-center gap-2 text-[#815b4f]">
+                <div className="w-8 h-8 rounded-lg bg-[#2c1a0e] text-[#d4a853] flex items-center justify-center">
                   <Mail className="w-4 h-4" />
                 </div>
-                <span className="text-xs font-bold uppercase tracking-wider text-[#77404A]">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#815b4f]">
                   Email
                 </span>
               </div>
-              <span className="text-base md:text-lg font-semibold text-[#6A0E1B] group-hover:text-[#77404A] transition-colors break-all">
+              <span className="text-base md:text-lg font-semibold text-[#2c1a0e] group-hover:text-[#815b4f] transition-colors break-all">
                 jharkhandchess@gmail.com
               </span>
             </a>
@@ -297,17 +297,17 @@ const PrivacyPolicy = () => {
             {/* Phone Card */}
             <a
               href="tel:9263675283"
-              className="bg-[#FFF7F5] hover:bg-[#F7E8E8] border border-[#E7CDD0] hover:border-[#E6C6C9] hover:-translate-y-0.5 transition-all duration-200 rounded-xl p-5 flex flex-col gap-2 shadow-xs group"
+              className="bg-[#F8F4E1] hover:bg-[#f3ede3] border border-[#d8cdbb] hover:border-[#d4a853] hover:-translate-y-0.5 transition-all duration-200 rounded-xl p-5 flex flex-col gap-2 shadow-xs group"
             >
-              <div className="flex items-center gap-2 text-[#77404A]">
-                <div className="w-8 h-8 rounded-lg bg-[#6A0E1B] text-[#E6C6C9] flex items-center justify-center">
+              <div className="flex items-center gap-2 text-[#815b4f]">
+                <div className="w-8 h-8 rounded-lg bg-[#2c1a0e] text-[#d4a853] flex items-center justify-center">
                   <Phone className="w-4 h-4" />
                 </div>
-                <span className="text-xs font-bold uppercase tracking-wider text-[#77404A]">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#815b4f]">
                   Contact
                 </span>
               </div>
-              <span className="text-base md:text-lg font-semibold text-[#6A0E1B] group-hover:text-[#77404A] transition-colors">
+              <span className="text-base md:text-lg font-semibold text-[#2c1a0e] group-hover:text-[#815b4f] transition-colors">
                 9263675283
               </span>
             </a>
@@ -317,17 +317,17 @@ const PrivacyPolicy = () => {
               href="https://jharkhandchess.in"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-[#FFF7F5] hover:bg-[#F7E8E8] border border-[#E7CDD0] hover:border-[#E6C6C9] hover:-translate-y-0.5 transition-all duration-200 rounded-xl p-5 flex flex-col gap-2 shadow-xs group"
+              className="bg-[#F8F4E1] hover:bg-[#f3ede3] border border-[#d8cdbb] hover:border-[#d4a853] hover:-translate-y-0.5 transition-all duration-200 rounded-xl p-5 flex flex-col gap-2 shadow-xs group"
             >
-              <div className="flex items-center gap-2 text-[#77404A]">
-                <div className="w-8 h-8 rounded-lg bg-[#6A0E1B] text-[#E6C6C9] flex items-center justify-center">
+              <div className="flex items-center gap-2 text-[#815b4f]">
+                <div className="w-8 h-8 rounded-lg bg-[#2c1a0e] text-[#d4a853] flex items-center justify-center">
                   <Globe className="w-4 h-4" />
                 </div>
-                <span className="text-xs font-bold uppercase tracking-wider text-[#77404A]">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#815b4f]">
                   Website
                 </span>
               </div>
-              <span className="text-base md:text-lg font-semibold text-[#6A0E1B] group-hover:text-[#77404A] transition-colors flex items-center gap-1.5">
+              <span className="text-base md:text-lg font-semibold text-[#2c1a0e] group-hover:text-[#815b4f] transition-colors flex items-center gap-1.5">
                 jharkhandchess.in
                 <ExternalLink className="w-4 h-4 opacity-60 group-hover:opacity-100" />
               </span>
@@ -336,16 +336,16 @@ const PrivacyPolicy = () => {
         </div>
 
         {/* Association Closing Motto (From User Prompt) */}
-        <div className="bg-white rounded-2xl p-7 text-center border border-[#E7CDD0] shadow-xs">
-          <div className="flex justify-center items-center gap-2 text-2xl text-[#E6C6C9] mb-2 select-none">
+        <div className="bg-white rounded-2xl p-7 text-center border border-[#d8cdbb] shadow-xs">
+          <div className="flex justify-center items-center gap-2 text-2xl text-[#d4a853] mb-2 select-none">
             <span>♟</span>
             <span>♛</span>
             <span>♞</span>
           </div>
-          <p className="text-lg md:text-xl font-bold text-[#6A0E1B] font-cinzel">
+          <p className="text-lg md:text-xl font-bold text-[#2c1a0e] font-cinzel">
             All Jharkhand Chess Association
           </p>
-          <p className="text-[#77404A] font-medium text-base mt-1">
+          <p className="text-[#815b4f] font-medium text-base mt-1">
             Promoting and Developing Chess Across Jharkhand.
           </p>
         </div>

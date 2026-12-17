@@ -486,7 +486,7 @@ const EventList = ({ events, emptyMessage }) => {
 
   if (events.length === 0) {
     return (
-      <div className="text-center py-10 px-5 text-[#77404A]/60 text-sm italic border border-[#6A0E1B]/10 rounded-xl bg-white">
+      <div className="text-center py-10 px-5 text-[#58362b] text-sm italic border border-[#d8cdbb] rounded-xl bg-[#f2ead8]">
         {emptyMessage}
       </div>
     );
@@ -495,19 +495,19 @@ const EventList = ({ events, emptyMessage }) => {
   return (
     <>
       {/* Desktop View */}
-      <div className="hidden md:block overflow-hidden rounded-xl border border-[#6A0E1B]/10">
+      <div className="hidden md:block overflow-hidden rounded-xl border border-[#d8cdbb] bg-[#f2ead8] shadow-sm">
         <table className="w-full border-collapse text-sm">
           <thead>
-            <tr className="border-b border-[#6A0E1B]/10 bg-[#6A0E1B]/5">
-              <th className="text-left px-5 py-3 text-[#77404A] text-xs font-bold uppercase tracking-wider w-8">#</th>
-              <th className="text-left px-5 py-3 text-[#77404A] text-xs font-bold uppercase tracking-wider max-w-[380px]">Tournament</th>
-              <th className="text-left px-5 py-3 text-[#77404A] text-xs font-bold uppercase tracking-wider">Event Code</th>
-              <th className="text-left px-5 py-3 text-[#77404A] text-xs font-bold uppercase tracking-wider">Start</th>
-              <th className="text-left px-5 py-3 text-[#77404A] text-xs font-bold uppercase tracking-wider">End</th>
-              <th className="text-left px-5 py-3 text-[#77404A] text-xs font-bold uppercase tracking-wider">Venue</th>
-              <th className="text-center px-5 py-3 text-[#77404A] text-xs font-bold uppercase tracking-wider">Brochure</th>
-              <th className="text-center px-5 py-3 text-[#77404A] text-xs font-bold uppercase tracking-wider">Result</th>
-              <th className="text-center px-5 py-3 text-[#77404A] text-xs font-bold uppercase tracking-wider">Certificate</th>
+            <tr className="border-b border-[#d8cdbb] bg-[#2C1B16]">
+              <th className="text-left px-5 py-3.5 text-[#d4a853] text-xs font-bold uppercase tracking-wider w-8">#</th>
+              <th className="text-left px-5 py-3.5 text-[#F8F4E1] text-xs font-bold uppercase tracking-wider max-w-[380px]">Tournament</th>
+              <th className="text-left px-5 py-3.5 text-[#F8F4E1] text-xs font-bold uppercase tracking-wider">Event Code</th>
+              <th className="text-left px-5 py-3.5 text-[#F8F4E1] text-xs font-bold uppercase tracking-wider">Start</th>
+              <th className="text-left px-5 py-3.5 text-[#F8F4E1] text-xs font-bold uppercase tracking-wider">End</th>
+              <th className="text-left px-5 py-3.5 text-[#F8F4E1] text-xs font-bold uppercase tracking-wider">Venue</th>
+              <th className="text-center px-5 py-3.5 text-[#F8F4E1] text-xs font-bold uppercase tracking-wider">Brochure</th>
+              <th className="text-center px-5 py-3.5 text-[#F8F4E1] text-xs font-bold uppercase tracking-wider">Result</th>
+              <th className="text-center px-5 py-3.5 text-[#F8F4E1] text-xs font-bold uppercase tracking-wider">Certificate</th>
             </tr>
           </thead>
           <tbody>
@@ -519,39 +519,39 @@ const EventList = ({ events, emptyMessage }) => {
               return (
                 <tr
                   key={ev.id}
-                  className={`border-b border-[#6A0E1B]/8 transition-colors hover:bg-[#6A0E1B]/4 ${ongoing ? "bg-[#6A0E1B]/6" : "bg-white"
+                  className={`border-b border-[#d8cdbb] last:border-b-0 transition-colors hover:bg-[#e5d9c0] ${ongoing ? "bg-[#e9dfca]" : idx % 2 === 1 ? "bg-[#ede4cf]" : "bg-[#f2ead8]"
                     }`}
                 >
-                  <td className="px-5 py-4 text-[#77404A]/60 font-mono text-xs">
+                  <td className="px-5 py-4 text-[#58362b] font-mono text-xs font-semibold">
                     {String(idx + 1).padStart(2, "0")}
                   </td>
                   <td className="px-5 py-4 max-w-[380px]">
                     <div className="flex items-center gap-2">
                       {ongoing && (
-                        <span className="shrink-0 w-1.5 h-1.5 rounded-full bg-[#6A0E1B] animate-pulse" />
+                        <span className="shrink-0 w-1.5 h-1.5 rounded-full bg-[#2C1B16] animate-pulse" />
                       )}
-                      <span className="text-[#6A0E1B] font-semibold leading-snug">{ev.name}</span>
+                      <span className="text-[#2C1B16] font-semibold leading-snug">{ev.name}</span>
                     </div>
                   </td>
-                  <td className="px-5 py-4 text-[#77404A] font-mono text-xs whitespace-nowrap">
+                  <td className="px-5 py-4 text-[#58362b] font-mono text-xs whitespace-nowrap">
                     {ev.code || "-"}
                   </td>
-                  <td className="px-5 py-4 font-sans font-medium text-[#1F1F1F] whitespace-nowrap">{formatDate(ev.startDate)}</td>
-                  <td className="px-5 py-4 font-sans font-medium text-[#1F1F1F] whitespace-nowrap">{formatDate(ev.endDate)}</td>
-                  <td className="px-5 py-4 text-[#6A0E1B]">{ev.place || "-"}</td>
+                  <td className="px-5 py-4 font-sans font-medium text-[#2C1B16] whitespace-nowrap">{formatDate(ev.startDate)}</td>
+                  <td className="px-5 py-4 font-sans font-medium text-[#2C1B16] whitespace-nowrap">{formatDate(ev.endDate)}</td>
+                  <td className="px-5 py-4 text-[#2C1B16]">{ev.place || "-"}</td>
                   <td className="px-5 py-4 text-center whitespace-nowrap">
                     {ev.brochure ? (
                       <a
                         href={ev.brochure}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#77404A] bg-[#6A0E1B]/5 hover:bg-[#6A0E1B]/10 px-3 py-1.5 rounded-md transition-colors"
+                        className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#2C1B16] bg-[#F8F4E1] border border-[#b9aa96] hover:bg-[#e9dfca] px-3 py-1.5 rounded-md transition-colors"
                       >
                         View PDF
                         <PdfIcon />
                       </a>
                     ) : (
-                      <span className="text-[#77404A]/40 text-xs italic">Not Available</span>
+                      <span className="text-[#815b4f]/70 text-xs italic">Not Available</span>
                     )}
                   </td>
                   <td className="px-5 py-4 text-center whitespace-nowrap">
@@ -560,13 +560,13 @@ const EventList = ({ events, emptyMessage }) => {
                         href={ev.result}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#77404A] bg-[#6A0E1B]/5 hover:bg-[#6A0E1B]/10 px-3 py-1.5 rounded-md transition-colors"
+                        className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#2C1B16] bg-[#F8F4E1] border border-[#b9aa96] hover:bg-[#e9dfca] px-3 py-1.5 rounded-md transition-colors"
                       >
                         View Result
                         <PdfIcon />
                       </a>
                     ) : (
-                      <span className="text-[#77404A]/40 text-xs italic">Not Available</span>
+                      <span className="text-[#815b4f]/70 text-xs italic">Not Available</span>
                     )}
                   </td>
                   <td className="px-5 py-4 text-center whitespace-nowrap">
@@ -575,7 +575,7 @@ const EventList = ({ events, emptyMessage }) => {
                         href={ev.certificateUrl || ev.certificate}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#E6C6C9] bg-[#6A0E1B] hover:bg-[#500B17] px-3 py-1.5 rounded-md transition-colors"
+                        className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#d4a853] bg-[#2C1B16] hover:bg-[#3d2412] px-3 py-1.5 rounded-md transition-colors"
                       >
                         <Award className="w-3.5 h-3.5" />
                         View
@@ -584,15 +584,15 @@ const EventList = ({ events, emptyMessage }) => {
                     ) : hasCertificates ? (
                       <button
                         onClick={() => handleViewCertificates(ev.certificateEventId)}
-                        className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#E6C6C9] bg-[#6A0E1B] hover:bg-[#500B17] px-3 py-1.5 rounded-md transition-colors"
+                        className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#d4a853] bg-[#2C1B16] hover:bg-[#3d2412] px-3 py-1.5 rounded-md transition-colors"
                       >
                         <Award className="w-3.5 h-3.5" />
                         View
                       </button>
                     ) : isPast ? (
-                      <span className="text-[#77404A]/40 text-xs italic">Not Available</span>
+                      <span className="text-[#815b4f]/70 text-xs italic">Not Available</span>
                     ) : (
-                      <span className="text-[#77404A]/40 text-xs italic">After Event</span>
+                      <span className="text-[#815b4f]/70 text-xs italic">After Event</span>
                     )}
                   </td>
                 </tr>
@@ -603,33 +603,33 @@ const EventList = ({ events, emptyMessage }) => {
       </div>
 
       {/* Mobile View */}
-      <div className="md:hidden flex flex-col divide-y divide-[#6A0E1B]/10 border border-[#6A0E1B]/10 rounded-xl overflow-hidden">
+      <div className="md:hidden flex flex-col divide-y divide-[#d8cdbb] border border-[#d8cdbb] rounded-xl overflow-hidden shadow-sm">
         {events.map((ev, idx) => {
           const ongoing = isOngoing(ev.startDate, ev.endDate);
           const isPast = isPastEvent(ev.endDate, ev);
           const hasCertificates = ev.certificateEventId && isPast;
 
           return (
-            <div key={ev.id} className={`px-4 py-4 bg-white ${ongoing ? "bg-[#6A0E1B]/5" : ""}`}>
+            <div key={ev.id} className={`px-4 py-4 ${ongoing ? "bg-[#e9dfca]" : idx % 2 === 1 ? "bg-[#ede4cf]" : "bg-[#f2ead8]"}`}>
               <div className="flex items-start gap-2 mb-2">
-                <span className="text-[#77404A]/50 font-mono text-xs mt-0.5 shrink-0">
+                <span className="text-[#58362b] font-mono text-xs mt-0.5 shrink-0">
                   {String(idx + 1).padStart(2, "0")}
                 </span>
                 <div className="flex items-start gap-2 flex-1">
                   {ongoing && (
-                    <span className="mt-1.5 shrink-0 w-1.5 h-1.5 rounded-full bg-[#6A0E1B] animate-pulse" />
+                    <span className="mt-1.5 shrink-0 w-1.5 h-1.5 rounded-full bg-[#2C1B16] animate-pulse" />
                   )}
-                  <p className="text-[#6A0E1B] font-semibold text-sm leading-snug">{ev.name}</p>
+                  <p className="text-[#2C1B16] font-semibold text-sm leading-snug">{ev.name}</p>
                 </div>
               </div>
 
-              <div className="ml-6 text-[11px] text-[#77404A]/70 font-mono mb-2 tracking-wide">
-                Event Code: <span className="text-[#6A0E1B]">{ev.code || "-"}</span>
+              <div className="ml-6 text-[11px] text-[#58362b] font-mono mb-2 tracking-wide">
+                Event Code: <span className="text-[#2C1B16]">{ev.code || "-"}</span>
               </div>
 
               <div className="ml-6 flex flex-wrap gap-x-5 gap-y-1.5 text-xs mb-3">
-                <span className="flex items-center gap-1.5 font-sans text-[13px] font-medium text-[#1F1F1F]">
-                  <Calendar className="w-3.5 h-3.5 text-[#77404A]" strokeWidth={2} />
+                <span className="flex items-center gap-1.5 font-sans text-[13px] font-medium text-[#58362b]">
+                  <Calendar className="w-3.5 h-3.5 text-[#815b4f]" strokeWidth={2} />
                   {ev.startDate && ev.endDate
                     ? `${formatDate(ev.startDate)} → ${formatDate(ev.endDate)}`
                     : ev.startDate
@@ -637,14 +637,14 @@ const EventList = ({ events, emptyMessage }) => {
                       : "Dates TBD"}
                 </span>
                 {ev.startDate && ev.endDate && (
-                  <span className="flex items-center gap-1.5 text-[#77404A]">
-                    <Clock className="w-3.5 h-3.5 text-[#77404A]" strokeWidth={2} />
+                  <span className="flex items-center gap-1.5 text-[#815b4f]">
+                    <Clock className="w-3.5 h-3.5 text-[#815b4f]" strokeWidth={2} />
                     {getDuration(ev.startDate, ev.endDate)}
                   </span>
                 )}
                 {ev.place && (
-                  <span className="flex items-center gap-1.5 text-[#77404A]">
-                    <MapPin className="w-3.5 h-3.5 text-[#77404A]" strokeWidth={2} />
+                  <span className="flex items-center gap-1.5 text-[#815b4f]">
+                    <MapPin className="w-3.5 h-3.5 text-[#815b4f]" strokeWidth={2} />
                     {ev.place}
                   </span>
                 )}
@@ -656,7 +656,7 @@ const EventList = ({ events, emptyMessage }) => {
                     href={ev.brochure}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center text-xs font-bold uppercase tracking-wider text-[#77404A] bg-[#6A0E1B]/5 hover:bg-[#6A0E1B]/10 flex-1 min-w-[120px] px-4 py-2.5 rounded-lg transition-colors text-center border border-[#6A0E1B]/5"
+                    className="inline-flex items-center justify-center text-xs font-bold uppercase tracking-wider text-[#2C1B16] bg-[#F8F4E1] hover:bg-[#e9dfca] flex-1 min-w-[120px] px-4 py-2.5 rounded-lg transition-colors text-center border border-[#b9aa96]"
                   >
                     View Brochure
                   </a>
@@ -666,7 +666,7 @@ const EventList = ({ events, emptyMessage }) => {
                     href={ev.result}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center text-xs font-bold uppercase tracking-wider text-[#77404A] bg-[#6A0E1B]/5 hover:bg-[#6A0E1B]/10 flex-1 min-w-[120px] px-4 py-2.5 rounded-lg transition-colors text-center border border-[#6A0E1B]/5"
+                    className="inline-flex items-center justify-center text-xs font-bold uppercase tracking-wider text-[#2C1B16] bg-[#F8F4E1] hover:bg-[#e9dfca] flex-1 min-w-[120px] px-4 py-2.5 rounded-lg transition-colors text-center border border-[#b9aa96]"
                   >
                     View Result
                   </a>
@@ -676,7 +676,7 @@ const EventList = ({ events, emptyMessage }) => {
                     href={ev.certificateUrl || ev.certificate}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 text-xs font-bold uppercase tracking-wider text-[#E6C6C9] bg-[#6A0E1B] hover:bg-[#500B17] flex-1 min-w-[120px] px-4 py-2.5 rounded-lg transition-colors text-center"
+                    className="inline-flex items-center justify-center gap-2 text-xs font-bold uppercase tracking-wider text-[#d4a853] bg-[#2C1B16] hover:bg-[#3d2412] flex-1 min-w-[120px] px-4 py-2.5 rounded-lg transition-colors text-center"
                   >
                     <Award className="w-4 h-4" />
                     View Certificates
@@ -684,7 +684,7 @@ const EventList = ({ events, emptyMessage }) => {
                 ) : hasCertificates ? (
                   <button
                     onClick={() => handleViewCertificates(ev.certificateEventId)}
-                    className="inline-flex items-center justify-center gap-2 text-xs font-bold uppercase tracking-wider text-[#E6C6C9] bg-[#6A0E1B] hover:bg-[#500B17] flex-1 min-w-[120px] px-4 py-2.5 rounded-lg transition-colors text-center"
+                    className="inline-flex items-center justify-center gap-2 text-xs font-bold uppercase tracking-wider text-[#d4a853] bg-[#2C1B16] hover:bg-[#3d2412] flex-1 min-w-[120px] px-4 py-2.5 rounded-lg transition-colors text-center"
                   >
                     <Award className="w-4 h-4" />
                     View Certificates
@@ -716,17 +716,17 @@ const CategorySection = ({ title, group, icon }) => {
     <div>
       <div className="text-center mb-10">
         <div className="flex items-center justify-center gap-4 mb-2">
-          <span className="h-px flex-1 max-w-[60px] sm:max-w-[180px] bg-[#6A0E1B]/20" />
+          <span className="h-px flex-1 max-w-[60px] sm:max-w-[180px] bg-[#2c1a0e]/20" />
           <div className="flex items-center gap-2.5 md:gap-4">
-            {renderIcon("w-7 h-7 md:w-10 md:h-10 text-[#77404A]")}
-            <h2 className="font-playfair text-3xl md:text-5xl font-bold text-[#6A0E1B] whitespace-nowrap">
+            {renderIcon("w-7 h-7 md:w-10 md:h-10 text-[#815b4f]")}
+            <h2 className="font-playfair text-3xl md:text-5xl font-bold text-[#2c1a0e] whitespace-nowrap">
               {title}
             </h2>
-            {renderIcon("w-7 h-7 md:w-10 md:h-10 text-[#77404A]")}
+            {renderIcon("w-7 h-7 md:w-10 md:h-10 text-[#815b4f]")}
           </div>
-          <span className="h-px flex-1 max-w-[60px] sm:max-w-[180px] bg-[#6A0E1B]/20" />
+          <span className="h-px flex-1 max-w-[60px] sm:max-w-[180px] bg-[#2c1a0e]/20" />
         </div>
-        <p className="text-[#77404A] text-xs md:text-sm font-bold uppercase tracking-widest">
+        <p className="text-[#815b4f] text-xs md:text-sm font-bold uppercase tracking-widest">
           {grouped.length} Event{grouped.length !== 1 ? "s" : ""}
         </p>
       </div>
@@ -735,8 +735,8 @@ const CategorySection = ({ title, group, icon }) => {
         <button
           onClick={() => setView("upcoming")}
           className={`px-5 py-2.5 rounded-full text-xs md:text-sm font-bold uppercase tracking-wider transition-colors ${view === "upcoming"
-            ? "bg-[#6A0E1B] text-[#FFF7F5]"
-            : "bg-[#6A0E1B]/5 text-[#77404A] hover:bg-[#6A0E1B]/10"
+            ? "bg-[#2C1B16] text-[#F8F4E1]"
+            : "bg-[#f2ead8] text-[#2C1B16] border border-[#d8cdbb] hover:bg-[#e9dfca]"
             }`}
         >
           Upcoming &amp; Ongoing ({upcoming.length})
@@ -744,8 +744,8 @@ const CategorySection = ({ title, group, icon }) => {
         <button
           onClick={() => setView("past")}
           className={`px-5 py-2.5 rounded-full text-xs md:text-sm font-bold uppercase tracking-wider transition-colors ${view === "past"
-            ? "bg-[#6A0E1B] text-[#FFF7F5]"
-            : "bg-[#6A0E1B]/5 text-[#77404A] hover:bg-[#6A0E1B]/10"
+            ? "bg-[#2C1B16] text-[#F8F4E1]"
+            : "bg-[#f2ead8] text-[#2C1B16] border border-[#d8cdbb] hover:bg-[#e9dfca]"
             }`}
         >
           Past Events ({past.length})
@@ -771,25 +771,25 @@ const CategorySection = ({ title, group, icon }) => {
 
 const EventCalendar2026 = () => {
   return (
-    <div className="bg-[#FFF7F5] min-h-screen">
+    <div className="bg-[#F8F4E1] min-h-screen">
       {/* Header */}
       <div className="site-calendar-heading container mx-auto px-4 pt-10 pb-10">
-        <p className="text-[#77404A] text-xs md:text-sm font-bold tracking-widest uppercase mb-3">
+        <p className="text-[#815b4f] text-xs md:text-sm font-bold tracking-widest uppercase mb-3">
           All Jharkhand Chess Association
         </p>
-        <h1 className="font-playfair text-4xl md:text-6xl font-bold text-[#6A0E1B] mb-1">
+        <h1 className="font-playfair text-4xl md:text-6xl font-bold text-[#2c1a0e] mb-1">
           Event Calendar
         </h1>
-        <p className="text-[#77404A] text-sm md:text-base font-medium">2026 — Ranchi, Jharkhand</p>
-        <div className="mt-6 h-px bg-[#6A0E1B]/15 w-full" />
+        <p className="text-[#815b4f] text-sm md:text-base font-medium">2026 — Ranchi, Jharkhand</p>
+        <div className="mt-6 h-px bg-[#2c1a0e]/15 w-full" />
       </div>
 
       {/* Content Section */}
       <div className="container mx-auto px-4 pb-20 flex flex-col gap-14">
         <CategorySection title="National Championships" group="National" icon="crown" />
-        <div className="h-px bg-[#6A0E1B]/15 w-full" />
+        <div className="h-px bg-[#2c1a0e]/15 w-full" />
         <CategorySection title="State Championships" group="State" icon="rook" />
-        <div className="h-px bg-[#6A0E1B]/15 w-full" />
+        <div className="h-px bg-[#2c1a0e]/15 w-full" />
         <CategorySection title="Other Tournaments" group="Other" icon="trophy" />
       </div>
     </div>
