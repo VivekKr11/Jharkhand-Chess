@@ -115,10 +115,10 @@ const Navbar = () => {
 
           {/* Desktop Menu */}
           <div className="hidden items-center justify-start gap-4 lg:mx-auto lg:flex xl:gap-9">
-            <Link to="/" onClick={closeMenu} className="text-sm font-bold text-[#FFF7F5] transition-colors hover:text-[#E6C6C9] lg:text-base">Home</Link>
+            <Link to="/" onClick={closeMenu} className="text-sm font-bold text-[#F8F4E1] transition-colors hover:text-[#d4a853] lg:text-base">Home</Link>
             {desktopDropdownItems.map((dropdown) => (
               <div key={dropdown.title} className="relative group">
-                <button className="flex items-center gap-1 text-sm font-bold text-[#FFF7F5] transition-colors hover:text-[#E6C6C9] lg:text-base">
+                <button className="flex items-center gap-1 text-sm font-bold text-[#F8F4E1] transition-colors hover:text-[#d4a853] lg:text-base">
                   {dropdown.title}
                   <svg
                     className={`w-4 h-4 transition-transform duration-200 group-hover:rotate-180 ${activeDropdown === dropdown.title ? "rotate-180" : ""
@@ -138,7 +138,7 @@ const Navbar = () => {
 
                 {/* Main Dropdown Panel */}
                 {(!dropdown.isMultiTournament || dropdown.tournaments.length > 0) && (
-                  <div className={`absolute hidden group-hover:block top-full left-1/2 -translate-x-1/2 bg-[#FFF7F5] ${dropdown.title === "Players" ? "min-w-[310px]" : "min-w-[280px]"} overflow-hidden rounded-xl border border-[#6A0E1B]/15 py-2 shadow-xl shadow-[#6A0E1B]/15 transition-all duration-300 origin-top transform opacity-0 group-hover:opacity-100 group-hover:translate-y-0 -translate-y-2`}>
+                  <div className={`absolute hidden group-hover:block top-full left-1/2 -translate-x-1/2 bg-[#F8F4E1] ${dropdown.title === "Players" ? "min-w-[310px]" : "min-w-[280px]"} overflow-hidden rounded-xl border border-[#2C1B16]/15 py-2 shadow-xl shadow-[#2C1B16]/15 transition-all duration-300 origin-top transform opacity-0 group-hover:opacity-100 group-hover:translate-y-0 -translate-y-2`}>
                     {!dropdown.isMultiTournament ? (
                       dropdown.items.map((item) =>
                         item.inactive ? (
@@ -146,7 +146,7 @@ const Navbar = () => {
                             key={item.text}
                             href="#"
                             onClick={(e) => e.preventDefault()}
-                            className="block px-4 py-2 text-center text-[#6A0E1B] hover:text-[#8B1E2D] focus-visible:text-[#8B1E2D] transition-colors duration-150 cursor-pointer"
+                            className="block px-4 py-2 text-center text-[#2C1B16] hover:text-[#8b5a2b] focus-visible:text-[#8b5a2b] transition-colors duration-150 cursor-pointer"
                           >
                             {item.text}
                           </a>
@@ -156,7 +156,7 @@ const Navbar = () => {
                             href={item.link}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="block px-4 py-2 text-center text-[#6A0E1B] hover:text-[#8B1E2D] focus-visible:text-[#8B1E2D] transition-colors duration-150"
+                            className="block px-4 py-2 text-center text-[#2C1B16] hover:text-[#8b5a2b] focus-visible:text-[#8b5a2b] transition-colors duration-150"
                           >
                             {item.text}
                           </a>
@@ -164,7 +164,7 @@ const Navbar = () => {
                           <Link
                             key={item.text}
                             to={item.link}
-                            className="block px-4 py-2 text-center text-[#6A0E1B] hover:text-[#8B1E2D] focus-visible:text-[#8B1E2D] transition-colors duration-150"
+                            className="block px-4 py-2 text-center text-[#2C1B16] hover:text-[#8b5a2b] focus-visible:text-[#8b5a2b] transition-colors duration-150"
                           >
                             {item.text}
                           </Link>
@@ -173,7 +173,7 @@ const Navbar = () => {
                     ) : (
                       dropdown.tournaments.map((tournament) => (
                         <div key={tournament.title} className="relative group/sub">
-                          <button className="w-full flex justify-center items-center px-4 py-2 text-[#6A0E1B] hover:text-[#8B1E2D] focus-visible:text-[#8B1E2D] transition-colors duration-150 font-semibold text-center leading-tight">
+                          <button className="w-full flex justify-center items-center px-4 py-2 text-[#2C1B16] hover:text-[#8b5a2b] focus-visible:text-[#8b5a2b] transition-colors duration-150 font-semibold text-center leading-tight">
                             <span className="pr-2">{tournament.title}</span>
                             <svg
                               className="w-4 h-4 transform group-hover/sub:translate-x-1 transition-transform ml-2 flex-shrink-0"
@@ -191,14 +191,14 @@ const Navbar = () => {
                           </button>
 
                           <div className="absolute hidden group-hover/sub:block left-full top-0 pl-1 origin-left">
-                            <div className="bg-[#FFF7F5] w-[260px] overflow-hidden rounded-xl border border-[#6A0E1B]/15 shadow-xl shadow-[#6A0E1B]/15 py-2 space-y-1">
+                            <div className="bg-[#F8F4E1] w-[260px] overflow-hidden rounded-xl border border-[#2C1B16]/15 shadow-xl shadow-[#2C1B16]/15 py-2 space-y-1">
                               {tournament.items.map((subItem) => (
                                 <a
                                   key={subItem.text}
                                   href={subItem.link}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="block px-4 py-2 text-center text-[#6A0E1B] hover:text-[#8B1E2D] focus-visible:text-[#8B1E2D] transition-colors duration-150 text-sm font-medium whitespace-normal leading-snug"
+                                  className="block px-4 py-2 text-center text-[#2C1B16] hover:text-[#8b5a2b] focus-visible:text-[#8b5a2b] transition-colors duration-150 text-sm font-medium whitespace-normal leading-snug"
                                 >
                                   {subItem.text}
                                 </a>
@@ -217,14 +217,14 @@ const Navbar = () => {
               href="#"
               aria-disabled="true"
               onClick={(e) => e.preventDefault()}
-              className="cursor-pointer text-sm font-bold text-[#FFF7F5] transition-colors hover:text-[#E6C6C9] lg:text-base"
+              className="cursor-pointer text-sm font-bold text-[#F8F4E1] transition-colors hover:text-[#d4a853] lg:text-base"
             >
               Gallery
             </a>
             <Link
               to="/contact"
               onClick={closeMenu}
-              className="whitespace-nowrap text-sm font-bold text-[#FFF7F5] transition-colors hover:text-[#E6C6C9] lg:text-base"
+              className="whitespace-nowrap text-sm font-bold text-[#F8F4E1] transition-colors hover:text-[#d4a853] lg:text-base"
             >
               Contact Us
             </Link>
@@ -234,13 +234,13 @@ const Navbar = () => {
 
         {/* Mobile Hamburger Menu */}
         <div className="lg:hidden flex items-center gap-2">
-          <Link to="/contact" onClick={closeMenu} aria-label="Contact" className="flex h-10 items-center gap-1 text-sm text-[#FFF7F5] hover:text-[#E6C6C9]">
+          <Link to="/contact" onClick={closeMenu} aria-label="Contact" className="flex h-10 items-center gap-1 text-sm text-[#F8F4E1] hover:text-[#d4a853]">
             <Mail className="h-5 w-5" aria-hidden="true" /> <span className="hidden sm:inline">Contact</span>
           </Link>
           <SiteSearch />
           <button
             onClick={toggleMenu}
-            className="text-[#FFF7F5] focus:outline-none transition-transform duration-300"
+            className="text-[#F8F4E1] focus:outline-none transition-transform duration-300"
           >
             <svg
               className="w-6 h-6"
@@ -262,12 +262,12 @@ const Navbar = () => {
 
       {/* Mobile Dropdown Menu */}
       {isOpen && (
-        <div className="border-t border-[#D8B8BC] bg-[#FFF7F5] p-6 shadow-lg lg:hidden">
+        <div className="border-t border-[#d8cdbb] bg-[#F8F4E1] p-6 shadow-lg lg:hidden">
           {desktopDropdownItems.map((dropdown) => (
             <div key={dropdown.title} className="mb-4">
               <button
                 onClick={() => toggleDropdown(dropdown.title)}
-                className="w-full text-left text-[#6A0E1B] font-bold text-lg py-2 flex justify-between items-center"
+                className="w-full text-left text-[#2C1B16] font-bold text-lg py-2 flex justify-between items-center"
               >
                 {dropdown.title}
                 <svg
@@ -287,7 +287,7 @@ const Navbar = () => {
               </button>
 
               {activeDropdown === dropdown.title && (!dropdown.isMultiTournament || dropdown.tournaments.length > 0) && (
-                <div className="ml-3 space-y-2 border-l-2 border-[#6A0E1B] pl-3 transition-all duration-300 ease-in-out">
+                <div className="ml-3 space-y-2 border-l-2 border-[#2C1B16] pl-3 transition-all duration-300 ease-in-out">
                   {!dropdown.isMultiTournament ? (
                     dropdown.items.map((item) =>
                       item.inactive ? (
@@ -298,7 +298,7 @@ const Navbar = () => {
                             e.preventDefault();
                             closeMenu();
                           }}
-                          className="block text-[#6A0E1B] text-lg py-1.5 hover:pl-2 transition-all duration-200 cursor-pointer"
+                          className="block text-[#2C1B16] text-lg py-1.5 hover:pl-2 transition-all duration-200 cursor-pointer"
                         >
                           {item.text}
                         </a>
@@ -309,7 +309,7 @@ const Navbar = () => {
                           target="_blank"
                           rel="noopener noreferrer"
                           onClick={closeMenu}
-                          className="block text-[#6A0E1B] text-lg py-1.5 hover:pl-2 transition-all duration-200"
+                          className="block text-[#2C1B16] text-lg py-1.5 hover:pl-2 transition-all duration-200"
                         >
                           {item.text}
                         </a>
@@ -318,7 +318,7 @@ const Navbar = () => {
                           key={item.text}
                           to={item.link}
                           onClick={closeMenu}
-                          className="block text-[#6A0E1B] text-lg py-1.5 hover:pl-2 transition-all duration-200"
+                          className="block text-[#2C1B16] text-lg py-1.5 hover:pl-2 transition-all duration-200"
                         >
                           {item.text}
                         </Link>
@@ -329,7 +329,7 @@ const Navbar = () => {
                       <div key={tournament.title} className="py-1">
                         <button
                           onClick={() => toggleSubSubmenu(tournament.title)}
-                          className="w-full text-left text-[#6A0E1B] font-semibold text-base py-1.5 flex justify-between items-center opacity-90"
+                          className="w-full text-left text-[#2C1B16] font-semibold text-base py-1.5 flex justify-between items-center opacity-90"
                         >
                           <span className="pr-2">{tournament.title}</span>
                           <svg
@@ -349,7 +349,7 @@ const Navbar = () => {
                         </button>
 
                         {activeSubSubmenu === tournament.title && (
-                          <div className="ml-3 mt-1 space-y-2 border-l border-dashed border-[#6A0E1B] pl-3">
+                          <div className="ml-3 mt-1 space-y-2 border-l border-dashed border-[#2C1B16] pl-3">
                             {tournament.items.map((subItem) => (
                               <a
                                 key={subItem.text}
@@ -357,7 +357,7 @@ const Navbar = () => {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 onClick={closeMenu}
-                                className="block text-[#6A0E1B] text-sm py-1 hover:pl-1 transition-all duration-200"
+                                className="block text-[#2C1B16] text-sm py-1 hover:pl-1 transition-all duration-200"
                               >
                                 {subItem.text}
                               </a>
@@ -380,7 +380,7 @@ const Navbar = () => {
                 e.preventDefault();
                 closeMenu();
               }}
-              className="w-full text-left text-[#6A0E1B] font-bold text-lg py-2 block cursor-pointer"
+              className="w-full text-left text-[#2C1B16] font-bold text-lg py-2 block cursor-pointer"
             >
               Gallery
             </a>
@@ -389,7 +389,7 @@ const Navbar = () => {
           <Link
             to="/contact"
             onClick={closeMenu}
-            className="w-full mt-4 bg-[#6A0E1B] p-3 rounded-2xl shadow-lg font-bold cursor-pointer text-[#F8E8E8] hover:bg-[#7C2937] transition-colors duration-300 text-center block text-lg"
+            className="w-full mt-4 bg-[#2C1B16] p-3 rounded-2xl shadow-lg font-bold cursor-pointer text-[#F8F4E1] hover:bg-[#553b30] transition-colors duration-300 text-center block text-lg"
           >
             Contact
           </Link>

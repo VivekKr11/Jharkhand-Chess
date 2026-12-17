@@ -12,9 +12,9 @@ const missionPoints = [
 
 const AboutUs = () => {
   return (
-    <div className="min-h-screen bg-[#FFF7F5] mt-0 pb-20">
+    <div className="min-h-screen bg-[#F8F4E1] mt-0 pb-20">
       {/* Hero Header */}
-      <div className="site-page-heading relative bg-[#6A0E1B] overflow-hidden py-14 px-4 text-center shadow-md">
+      <div className="site-page-heading relative bg-[#2c1a0e] overflow-hidden py-14 px-4 text-center shadow-md">
         {/* Subtle repeating chessboard overlay */}
         <div
           className="absolute inset-0 opacity-[0.04]"
@@ -26,15 +26,15 @@ const AboutUs = () => {
         />
 
         {/* Ambient Chess Pieces */}
-        <span className="absolute left-[5%] top-1/2 -translate-y-1/2 text-[90px] text-[#E6C6C9] opacity-10 select-none hidden lg:block">
+        <span className="absolute left-[5%] top-1/2 -translate-y-1/2 text-[90px] text-[#d4a853] opacity-10 select-none hidden lg:block">
           ♟
         </span>
-        <span className="absolute right-[5%] top-1/2 -translate-y-1/2 text-[90px] text-[#E6C6C9] opacity-10 select-none hidden lg:block">
+        <span className="absolute right-[5%] top-1/2 -translate-y-1/2 text-[90px] text-[#d4a853] opacity-10 select-none hidden lg:block">
           ♛
         </span>
 
         <div className="relative container mx-auto px-4">
-          <p className="text-[#E6C6C9] text-xs md:text-sm font-semibold tracking-[0.3em] uppercase mb-2">
+          <p className="text-[#d4a853] text-xs md:text-sm font-semibold tracking-[0.3em] uppercase mb-2">
             All Jharkhand Chess Association (AJCA)
           </p>
 
@@ -42,19 +42,19 @@ const AboutUs = () => {
             ABOUT US
           </h1>
 
-          <div className="w-24 h-0.5 bg-[#E6C6C9] mx-auto" />
+          <div className="w-24 h-0.5 bg-[#d4a853] mx-auto" />
         </div>
       </div>
 
       {/* Main Content Area - Full Container Width */}
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-10 space-y-6">
         {/* About AJCA Overview */}
-        <div className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-[#E7CDD0]">
-          <div className="flex items-center gap-3.5 mb-5 pb-3 border-b border-[#F3E2E3]">
-            <div className="w-10 h-10 rounded-xl bg-[#6A0E1B] text-[#E6C6C9] flex items-center justify-center font-bold text-sm shadow-sm shrink-0">
-              <Shield className="w-5 h-5 text-[#E6C6C9]" />
+        <div className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-[#d8cdbb]">
+          <div className="flex items-center gap-3.5 mb-5 pb-3 border-b border-[#d8cdbb]">
+            <div className="w-10 h-10 rounded-xl bg-[#2c1a0e] text-[#d4a853] flex items-center justify-center font-bold text-sm shadow-sm shrink-0">
+              <Shield className="w-5 h-5 text-[#d4a853]" />
             </div>
-            <h2 className="text-xl md:text-2xl font-bold text-[#6A0E1B] font-cinzel tracking-tight">
+            <h2 className="text-xl md:text-2xl font-bold text-[#2c1a0e] font-cinzel tracking-tight">
               All Jharkhand Chess Association (AJCA)
             </h2>
           </div>
@@ -88,12 +88,12 @@ const AboutUs = () => {
         </div>
 
         {/* Our Vision */}
-        <div className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-[#E7CDD0]">
-          <div className="flex items-center gap-3.5 mb-4 pb-3 border-b border-[#F3E2E3]">
-            <div className="w-10 h-10 rounded-xl bg-[#6A0E1B] text-[#E6C6C9] flex items-center justify-center font-bold text-sm shadow-sm shrink-0">
-              <Compass className="w-5 h-5 text-[#E6C6C9]" />
+        <div className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-[#d8cdbb]">
+          <div className="flex items-center gap-3.5 mb-4 pb-3 border-b border-[#d8cdbb]">
+            <div className="w-10 h-10 rounded-xl bg-[#2c1a0e] text-[#d4a853] flex items-center justify-center font-bold text-sm shadow-sm shrink-0">
+              <Compass className="w-5 h-5 text-[#d4a853]" />
             </div>
-            <h2 className="text-xl md:text-2xl font-bold text-[#6A0E1B] font-cinzel tracking-tight">
+            <h2 className="text-xl md:text-2xl font-bold text-[#2c1a0e] font-cinzel tracking-tight">
               Our Vision
             </h2>
           </div>
@@ -106,12 +106,12 @@ const AboutUs = () => {
         </div>
 
         {/* Our Mission */}
-        <div className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-[#E7CDD0]">
-          <div className="flex items-center gap-3.5 mb-4 pb-3 border-b border-[#F3E2E3]">
-            <div className="w-10 h-10 rounded-xl bg-[#6A0E1B] text-[#E6C6C9] flex items-center justify-center font-bold text-sm shadow-sm shrink-0">
-              <Target className="w-5 h-5 text-[#E6C6C9]" />
+        <div className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-[#d8cdbb]">
+          <div className="flex items-center gap-3.5 mb-4 pb-3 border-b border-[#d8cdbb]">
+            <div className="w-10 h-10 rounded-xl bg-[#2c1a0e] text-[#d4a853] flex items-center justify-center font-bold text-sm shadow-sm shrink-0">
+              <Target className="w-5 h-5 text-[#d4a853]" />
             </div>
-            <h2 className="text-xl md:text-2xl font-bold text-[#6A0E1B] font-cinzel tracking-tight">
+            <h2 className="text-xl md:text-2xl font-bold text-[#2c1a0e] font-cinzel tracking-tight">
               Our Mission
             </h2>
           </div>
@@ -119,7 +119,7 @@ const AboutUs = () => {
           <ul className="space-y-3 pt-1">
             {missionPoints.map((point, idx) => (
               <li key={idx} className="flex items-start gap-3 text-gray-700">
-                <span className="mt-1 text-[#E6C6C9] shrink-0 font-bold">♟</span>
+                <span className="mt-1 text-[#d4a853] shrink-0 font-bold">♟</span>
                 <span className="text-base md:text-lg leading-relaxed">{point}</span>
               </li>
             ))}
@@ -127,12 +127,12 @@ const AboutUs = () => {
         </div>
 
         {/* Our Commitment */}
-        <div className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-[#E7CDD0]">
-          <div className="flex items-center gap-3.5 mb-4 pb-3 border-b border-[#F3E2E3]">
-            <div className="w-10 h-10 rounded-xl bg-[#6A0E1B] text-[#E6C6C9] flex items-center justify-center font-bold text-sm shadow-sm shrink-0">
-              <Award className="w-5 h-5 text-[#E6C6C9]" />
+        <div className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-[#d8cdbb]">
+          <div className="flex items-center gap-3.5 mb-4 pb-3 border-b border-[#d8cdbb]">
+            <div className="w-10 h-10 rounded-xl bg-[#2c1a0e] text-[#d4a853] flex items-center justify-center font-bold text-sm shadow-sm shrink-0">
+              <Award className="w-5 h-5 text-[#d4a853]" />
             </div>
-            <h2 className="text-xl md:text-2xl font-bold text-[#6A0E1B] font-cinzel tracking-tight">
+            <h2 className="text-xl md:text-2xl font-bold text-[#2c1a0e] font-cinzel tracking-tight">
               Our Commitment
             </h2>
           </div>

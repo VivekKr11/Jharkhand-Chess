@@ -61,7 +61,7 @@ const RegistrationForm = () => {
   return (
     <div className="container mx-auto">
     <div className="site-compact-page-heading container mx-auto mt-5 mb-2 md:mb-5 font-playfair justify-center text-center">
-        <p className="site-ornament-title text-3xl md:text-6xl font-bold text-[#6A0E1B]">
+        <p className="site-ornament-title text-3xl md:text-6xl font-bold text-[#2C1B16]">
           Registration Form
         </p>
       </div>
@@ -85,7 +85,7 @@ const RegistrationForm = () => {
               placeholder="John Doe"
               value={formData.Name}
               onChange={handleChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6A0E1B]"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2C1B16]"
             />
           </div>
           <div>
@@ -102,7 +102,7 @@ const RegistrationForm = () => {
               placeholder="Father's Name"
               value={formData.FatherName}
               onChange={handleChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6A0E1B]"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2C1B16]"
             />
           </div>
           <div>
@@ -119,7 +119,7 @@ const RegistrationForm = () => {
               placeholder="example@example.com"
               value={formData.Email}
               onChange={handleChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6A0E1B]"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2C1B16]"
             />
           </div>
           <div>
@@ -136,7 +136,7 @@ const RegistrationForm = () => {
               placeholder="123-456-7890"
               value={formData.Mobile}
               onChange={handleChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6A0E1B]"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2C1B16]"
             />
           </div>
           <div>
@@ -151,7 +151,7 @@ const RegistrationForm = () => {
               name="Gender"
               value={formData.Gender}
               onChange={handleChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6A0E1B]"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2C1B16]"
             >
               <option value="Male">Male</option>
               <option value="Female">Female</option>
@@ -170,7 +170,7 @@ const RegistrationForm = () => {
               name="DOB"
               value={formData.DOB}
               onChange={handleChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6A0E1B]"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2C1B16]"
             />
           </div>
           <div>
@@ -185,7 +185,7 @@ const RegistrationForm = () => {
               name="Dist"
               value={formData.Dist}
               onChange={handleChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6A0E1B]"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2C1B16]"
             >
               <option selected="selected" value="0">
                 Select
@@ -230,7 +230,7 @@ const RegistrationForm = () => {
               placeholder="123 Main St"
               value={formData.Address}
               onChange={handleChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6A0E1B]"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2C1B16]"
             />
           </div>
           <div>
@@ -247,7 +247,7 @@ const RegistrationForm = () => {
               placeholder="FIDE123456"
               value={formData.FideId}
               onChange={handleChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6A0E1B]"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2C1B16]"
             />
           </div>
           <div>
@@ -264,7 +264,7 @@ const RegistrationForm = () => {
               placeholder="2000"
               value={formData.FideRating}
               onChange={handleChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6A0E1B]"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2C1B16]"
             />
           </div>
           <div>
@@ -281,7 +281,7 @@ const RegistrationForm = () => {
               placeholder="AICF123456"
               value={formData.AicfID}
               onChange={handleChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6A0E1B]"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2C1B16]"
             />
           </div>
           <div>
@@ -296,7 +296,7 @@ const RegistrationForm = () => {
               name="LodgingPerson"
               value={formData.LodgingPerson}
               onChange={handleChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6A0E1B]"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2C1B16]"
             >
               <option value="0">0</option>
               <option value="1">1</option>
@@ -316,7 +316,7 @@ const RegistrationForm = () => {
               name="FoodingPerson"
               value={formData.FoodingPerson}
               onChange={handleChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#6A0E1B]"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2C1B16]"
             >
               <option value="0">0</option>
               <option value="1">1</option>
@@ -328,7 +328,7 @@ const RegistrationForm = () => {
         <div className="flex items-center justify-center w-full">
         <button
           type="submit"
-          className="px-10 p-3 bg-[#6A0E1B] text-white rounded-lg hover:bg-[#4B0913] transition duration-300"
+          className="px-10 p-3 bg-[#2C1B16] text-white rounded-lg hover:bg-[#1d120e] transition duration-300"
         >
           Submit
         </button>

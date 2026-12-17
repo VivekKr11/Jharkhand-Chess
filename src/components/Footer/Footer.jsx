@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
-    <div className="border-t border-[#6A0E1B] bg-[#FFF7F5]">
+    <div className="border-t border-[#2C1B16] bg-[#F8F4E1]">
       <footer className="container m-auto">
         <div className="w-full max-w-screen-xl mx-auto p-4 md:py-8">
           <div className="sm:flex sm:items-center sm:justify-between">
@@ -16,11 +16,11 @@ const Footer = () => {
                 className="h-[50px] w-[50px]"
                 alt="AJCA Logo"
               />
-              <span className="self-center text-2xl font-semibold whitespace-nowrap text-[#6A0E1B]">
+              <span className="self-center text-2xl font-semibold whitespace-nowrap text-[#2C1B16]">
                 AJCA
               </span>
             </Link>
-            <ul className="flex flex-wrap items-center mb-6 text-sm font-medium text-[#6A0E1B] sm:mb-0 justify-around">
+            <ul className="flex flex-wrap items-center mb-6 text-sm font-medium text-[#2C1B16] sm:mb-0 justify-around">
               <li>
                 <Link to="/about" className="hover:underline me-4 md:me-6">
                   About Us
@@ -58,7 +58,7 @@ const Footer = () => {
               </li>
             </ul>
           </div>
-          <hr className="my-6 border-[#C89CA2] sm:mx-auto" />
+          <hr className="my-6 border-[#b9aa96] sm:mx-auto" />
           <section aria-label="Affiliated organizations" className="flex flex-wrap items-center justify-center gap-6 sm:gap-10">
             {[
               { src: "/logo/footerLogo1.png", alt: "All India Chess Federation" },
@@ -70,10 +70,10 @@ const Footer = () => {
               <img key={partner.src} src={partner.src} alt={partner.alt} className="h-14 w-24 object-contain" />
             ))}
           </section>
-          <hr className="my-6 border-[#C89CA2] sm:mx-auto" />
+          <hr className="my-6 border-[#b9aa96] sm:mx-auto" />
         </div>
       </footer>
-      <div className="w-full bg-[#6A0E1B] text-[#F8E8E8] flex justify-center font-semibold text-[14px] p-2 text-center">
+      <div className="w-full bg-[#2C1B16] text-[#E1DBD8] flex justify-center font-semibold text-[14px] p-2 text-center">
         <p>© Copyright 2024 PyxisBlu. All rights reserved.</p>
       </div>
     </div>

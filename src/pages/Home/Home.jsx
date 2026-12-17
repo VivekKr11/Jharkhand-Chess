@@ -18,65 +18,67 @@ const Home = () => {
 
   return (
   <>
-    <div className="home-updates">
-      <div className="home-updates-inner mx-auto flex w-full">
-        <div className="home-updates-label flex shrink-0 items-center gap-3 py-2 pr-3 pl-0 text-sm font-bold sm:pr-6 sm:text-base">
-          <Megaphone className="h-6 w-6" aria-hidden="true" /> <span>Latest Updates</span>
-        </div>
-        <div className="flex-1 overflow-x-hidden">
-          <div className="updates-marquee flex w-max py-2 hover:[animation-play-state:paused]">
-            {[0, 1].map((copy) => (
-              <div key={copy} aria-hidden={copy === 1} className="flex shrink-0 items-center">
-                <span className="updates-marquee-text mx-6 inline-block whitespace-nowrap">
-                  Upcoming: 1st Chess GuruCool Jharkhand School Open Chess Tournament 2026 scheduled on 20 December 2026 at Palash Auditorium, Doranda, Ranchi (Event Code: 2026/AJCA/E-23) — Total Cash Prize: ₹50,000 &amp; 42 Trophies | Entry Fee: ₹600.
-                </span>
+      <div className="home-updates">
+        <div className="home-updates-inner mx-auto w-full">
+          <div className="home-updates-bar flex w-full">
+            <div className="home-updates-label flex shrink-0 items-center gap-3 py-2 pl-0 pr-3 text-sm font-bold sm:pr-5 sm:text-base">
+              <Megaphone className="h-6 w-6" aria-hidden="true" /> <span>Latest Updates</span>
+            </div>
+            <div className="flex-1 overflow-x-hidden">
+              <div className="updates-marquee flex w-max py-2 hover:[animation-play-state:paused]">
+                {[0, 1].map((copy) => (
+                  <div key={copy} aria-hidden={copy === 1} className="flex shrink-0 items-center">
+                    <span className="updates-marquee-text mx-6 inline-block whitespace-nowrap">
+                      Upcoming: 1st Chess GuruCool Jharkhand School Open Chess Tournament 2026 scheduled on 20 December 2026 at Palash Auditorium, Doranda, Ranchi (Event Code: 2026/AJCA/E-23) — Total Cash Prize: ₹50,000 &amp; 42 Trophies | Entry Fee: ₹600.
+                    </span>
+                  </div>
+                ))}
               </div>
-            ))}
+            </div>
           </div>
         </div>
       </div>
-    </div>
 
-    <main className="home-main">
-      <section aria-label="Association news and announcements" className="home-panels mx-auto grid grid-cols-1 items-stretch gap-3 lg:grid-cols-[0.92fr_2fr_0.84fr]">
-        <section id="home-gallery" className="home-panel home-gallery overflow-hidden lg:order-2" aria-labelledby="home-gallery-heading">
-          <h1 id="home-gallery-heading" className="home-panel-heading">
-            <Images className="h-5 w-5" aria-hidden="true" /> <Link to="/image-gallery">Image Gallery</Link>
-          </h1>
-          <ImageGallery />
-          <News selectedEvent={selectedEvent} setSelectedEvent={setSelectedEvent} />
-        </section>
+      <main className="home-main">
+          <section aria-label="Association news and announcements" className="home-panels mx-auto grid grid-cols-1 items-stretch gap-3 lg:grid-cols-[0.92fr_2fr_0.84fr]">
+            <section id="home-gallery" className="home-panel home-gallery overflow-hidden lg:order-2" aria-labelledby="home-gallery-heading">
+              <h1 id="home-gallery-heading" className="home-panel-heading">
+                <Images className="h-5 w-5" aria-hidden="true" /> <Link to="/image-gallery">Image Gallery</Link>
+              </h1>
+              <ImageGallery />
+              <News selectedEvent={selectedEvent} setSelectedEvent={setSelectedEvent} />
+            </section>
 
-        <aside className="home-panel home-news flex flex-col overflow-hidden lg:order-1">
-          <h2 className="home-panel-heading"><Link to="/news">Latest News</Link></h2>
-          <div className="flex flex-1 flex-col items-center justify-center px-5 py-5 text-center lg:pb-20">
-            <Newspaper className="my-3 h-20 w-20 text-[#6A0E1B]" strokeWidth={1.7} aria-hidden="true" />
-            <h3 className="mt-2 text-lg font-bold text-[#6A0E1B]">News Updates</h3>
-            <p className="mt-2 font-sans text-sm leading-snug text-[#333333]">No news at the moment.</p>
-            <p className="mt-3 font-sans text-sm leading-snug text-[#333333]">Check back soon for latest tournament announcements and updates.</p>
-          </div>
-          <div className="flex justify-center px-4 pb-4">
-            <Link to="/news" className="home-pill">
-              View More <ChevronRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
-        </aside>
-
-        <aside className="home-panel home-announcement flex flex-col overflow-hidden lg:order-3">
-          <h2 className="home-panel-heading"><Link to="/announcements">Announcement</Link></h2>
-          <div className="flex flex-1 flex-col justify-between px-4 py-4 text-left">
-            <div className="space-y-3">
-              <div className="flex items-center justify-center gap-2 text-center">
-                <Megaphone className="h-5 w-5 shrink-0 text-[#6A0E1B]" aria-hidden="true" />
-                <h3 className="text-base font-bold text-[#6A0E1B]">Upcoming Tournaments</h3>
+            <aside className="home-panel home-news flex flex-col overflow-hidden lg:order-1">
+              <h2 className="home-panel-heading"><Link to="/news">Latest News</Link></h2>
+              <div className="flex flex-1 flex-col items-center justify-center px-5 py-5 text-center lg:pb-20">
+                <Newspaper className="my-3 h-20 w-20 text-[#2C1B16]" strokeWidth={1.7} aria-hidden="true" />
+                <h3 className="mt-2 text-lg font-bold text-[#2C1B16]">News Updates</h3>
+                <p className="mt-2 font-sans text-sm leading-snug text-[#58362b]">No news at the moment.</p>
+                <p className="mt-3 font-sans text-sm leading-snug text-[#58362b]">Check back soon for latest tournament announcements and updates.</p>
               </div>
+              <div className="flex justify-center px-4 pb-4">
+                <Link to="/news" className="home-pill">
+                  View More <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </div>
+            </aside>
+
+            <aside className="home-panel home-announcement flex flex-col overflow-hidden lg:order-3">
+              <h2 className="home-panel-heading"><Link to="/announcements">Announcement</Link></h2>
+              <div className="flex flex-1 flex-col justify-between px-4 py-4 text-left">
+                <div className="space-y-3">
+                  <div className="flex items-center justify-center gap-2 text-center">
+                    <Megaphone className="h-5 w-5 shrink-0 text-[#2C1B16]" aria-hidden="true" />
+                    <h3 className="text-base font-bold text-[#2C1B16]">Upcoming Tournaments</h3>
+                  </div>
 
               <div className="space-y-2.5">
-                <div className="rounded-xl border border-[#6A0E1B]/15 bg-white/80 p-3 shadow-sm">
-                  <p className="text-xs font-bold leading-snug text-[#6A0E1B]">
+                <div className="rounded-xl border border-[#d8cdbb] bg-[#F8F4E1] p-3 shadow-sm transition-colors hover:bg-[#f2ead8]">
+                  <p className="text-xs font-bold leading-snug text-[#2C1B16]">
                     1st Chess GuruCool Jharkhand School Open Chess Tournament 2026
                   </p>
-                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-sans text-[13px] font-medium text-[#1F1F1F]">
+                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-sans text-[13px] font-medium text-[#58362b]">
                     <span className="inline-flex items-center gap-1">
                       <Calendar className="h-3 w-3" /> 20 Dec 2026
                     </span>
@@ -88,17 +90,17 @@ const Home = () => {
                     href="https://jharkhandchess.in/pdf/1st%20Chess%20Gurucool%20Jharkhand%20School%20Open2026.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-2 inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-[#6A0E1B] hover:underline"
+                    className="mt-2 inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-[#2C1B16] hover:underline"
                   >
                     <FileText className="h-3 w-3" /> View Brochure
                   </a>
                 </div>
 
-                <div className="rounded-xl border border-[#6A0E1B]/15 bg-white/80 p-3 shadow-sm">
-                  <p className="text-xs font-bold leading-snug text-[#6A0E1B]">
+                <div className="rounded-xl border border-[#d8cdbb] bg-[#F8F4E1] p-3 shadow-sm transition-colors hover:bg-[#f2ead8]">
+                  <p className="text-xs font-bold leading-snug text-[#2C1B16]">
                     1st Chessmasters Club Bokaro Open Rapid Chess Tournament 2027
                   </p>
-                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-sans text-[13px] font-medium text-[#1F1F1F]">
+                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-sans text-[13px] font-medium text-[#58362b]">
                     <span className="inline-flex items-center gap-1">
                       <Calendar className="h-3 w-3" /> 10 Jan 2027
                     </span>
@@ -110,29 +112,29 @@ const Home = () => {
                     href="https://jharkhandchess.in/pdf/1st%20CHESSMASTERS%20CLUB%20OPEN%20RAPID%20%20Chess%20Tournament%202027.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-2 inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-[#6A0E1B] hover:underline"
+                    className="mt-2 inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-[#2C1B16] hover:underline"
                   >
                     <FileText className="h-3 w-3" /> View Brochure
                   </a>
                 </div>
               </div>
-            </div>
+                </div>
 
-            <div className="mt-4 flex justify-center">
-              <Link to="/announcements" className="home-pill">
-                Read More <ChevronRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-            </div>
-          </div>
-        </aside>
-      </section>
-      <section className="home-about" aria-labelledby="home-about-heading">
-        <h2 id="home-about-heading" className="home-about-heading">About Us</h2>
-        <Info />
-      </section>
-    </main>
-  </>
-  );
+                <div className="mt-4 flex justify-center">
+                  <Link to="/announcements" className="home-pill">
+                    Read More <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                </div>
+              </div>
+            </aside>
+          </section>
+          <section className="home-about" aria-labelledby="home-about-heading">
+            <h2 id="home-about-heading" className="home-about-heading">About Us</h2>
+            <Info />
+          </section>
+        </main>
+      </>
+      );
 };
 
-export default Home;
+      export default Home;
