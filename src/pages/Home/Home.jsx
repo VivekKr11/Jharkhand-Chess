@@ -87,7 +87,7 @@ const Home = () => {
                     </span>
                   </div>
                   <a
-                    href="https://jharkhandchess.in/pdf/1st%20CHESSMASTERS%20CLUB%20OPEN%20RAPID%20%20Chess%20Tournament%202027.pdf"
+                    href="https://jharkhandchess.in/pdf/1st%20Chessmasters%20Club%20Bokaro%20Open%20Rapid%20Chess%20Tournament%202027.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-2 inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-[#2C1B16] hover:underline"

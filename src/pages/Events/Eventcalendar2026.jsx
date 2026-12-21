@@ -385,7 +385,7 @@ const events = [
     endDate: "2027-01-10",
     place: "Bokaro",
     category: "Other",
-    brochure: "https://jharkhandchess.in/pdf/1st%20CHESSMASTERS%20CLUB%20OPEN%20RAPID%20%20Chess%20Tournament%202027.pdf",
+    brochure: "https://jharkhandchess.in/pdf/1st%20Chessmasters%20Club%20Bokaro%20Open%20Rapid%20Chess%20Tournament%202027.pdf",
     result: null,
     certificateEventId: null
   },

@@ -9,7 +9,7 @@ const UPCOMING_TOURNAMENTS = [
     date: "10 January 2027",
     venue: "Bokaro, Jharkhand",
     brochure:
-      "https://jharkhandchess.in/pdf/1st%20CHESSMASTERS%20CLUB%20OPEN%20RAPID%20%20Chess%20Tournament%202027.pdf",
+      "https://jharkhandchess.in/pdf/1st%20Chessmasters%20Club%20Bokaro%20Open%20Rapid%20Chess%20Tournament%202027.pdf",
   },
 ];
 
