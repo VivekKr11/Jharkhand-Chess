@@ -29,7 +29,7 @@ const Home = () => {
                 {[0, 1].map((copy) => (
                   <div key={copy} aria-hidden={copy === 1} className="flex shrink-0 items-center">
                     <span className="updates-marquee-text mx-6 inline-block whitespace-nowrap">
-                      Upcoming: 1st Chess GuruCool Jharkhand School Open Chess Tournament 2026 scheduled on 20 December 2026 at Palash Auditorium, Doranda, Ranchi (Event Code: 2026/AJCA/E-23) — Total Cash Prize: ₹50,000 &amp; 42 Trophies | Entry Fee: ₹600.
+                      Upcoming: 1st Chessmasters Club Bokaro Open Rapid Chess Tournament 2027 scheduled on 10 January 2027 at Chinmaya Vidyalaya Bokaro, Sector-5, B.S. City, Jharkhand (Event Code: 2026/AJCA/E-25).
                     </span>
                   </div>
                 ))}
@@ -74,28 +74,6 @@ const Home = () => {
                   </div>
 
               <div className="space-y-2.5">
-                <div className="rounded-xl border border-[#d8cdbb] bg-[#F8F4E1] p-3 shadow-sm transition-colors hover:bg-[#f2ead8]">
-                  <p className="text-xs font-bold leading-snug text-[#2C1B16]">
-                    1st Chess GuruCool Jharkhand School Open Chess Tournament 2026
-                  </p>
-                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-sans text-[13px] font-medium text-[#58362b]">
-                    <span className="inline-flex items-center gap-1">
-                      <Calendar className="h-3 w-3" /> 20 Dec 2026
-                    </span>
-                    <span className="inline-flex items-center gap-1">
-                      <MapPin className="h-3 w-3" /> Ranchi
-                    </span>
-                  </div>
-                  <a
-                    href="https://jharkhandchess.in/pdf/1st%20Chess%20Gurucool%20Jharkhand%20School%20Open2026.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-2 inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-[#2C1B16] hover:underline"
-                  >
-                    <FileText className="h-3 w-3" /> View Brochure
-                  </a>
-                </div>
-
                 <div className="rounded-xl border border-[#d8cdbb] bg-[#F8F4E1] p-3 shadow-sm transition-colors hover:bg-[#f2ead8]">
                   <p className="text-xs font-bold leading-snug text-[#2C1B16]">
                     1st Chessmasters Club Bokaro Open Rapid Chess Tournament 2027

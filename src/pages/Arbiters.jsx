@@ -124,6 +124,13 @@ const ARBITERS = [
     name: "Shubhangi Verma",
     image: "/ARBITERS/Shubhangi Verma.jpeg",
   },
+  {
+    srNo: 18,
+    tag: "SNA",
+    title: "Senior National Arbiter",
+    name: "Aman Choubey",
+    image: "/ARBITERS/Aman choubey.jpeg",
+  },
 ];
 
 function getInitials(name) {

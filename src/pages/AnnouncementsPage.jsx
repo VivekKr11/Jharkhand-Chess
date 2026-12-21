@@ -3,15 +3,6 @@ import { Megaphone, Calendar, MapPin, FileText } from "lucide-react";
 
 const UPCOMING_TOURNAMENTS = [
   {
-    id: 1,
-    title: "1st Chess GuruCool Jharkhand School Open Chess Tournament 2026",
-    code: "2026/AJCA/E-23",
-    date: "20 December 2026",
-    venue: "Ranchi, Jharkhand",
-    brochure:
-      "https://jharkhandchess.in/pdf/1st%20Chess%20Gurucool%20Jharkhand%20School%20Open2026.pdf",
-  },
-  {
     id: 2,
     title: "1st Chessmasters Club Bokaro Open Rapid Chess Tournament 2027",
     code: "2026/AJCA/E-25",

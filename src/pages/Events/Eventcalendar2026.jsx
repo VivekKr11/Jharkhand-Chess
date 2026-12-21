@@ -374,7 +374,7 @@ const events = [
     place: "Ranchi",
     category: "Other",
     brochure: "https://jharkhandchess.in/pdf/1st%20Chess%20Gurucool%20Jharkhand%20School%20Open2026.pdf",
-    result: null,
+    result: "https://s3.chess-results.com/tnr1566204.aspx?lan=1&art=4&SNode=S0",
     certificateEventId: null
   },
   {
