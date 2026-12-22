@@ -401,6 +401,18 @@ const events = [
     result: "https://chess-results.com/tnr1565167.aspx?lan=1&art=4",
     certificateEventId: null
   },
+  {
+    id: 32,
+    name: "Chess Tournament 6.0",
+    code: "2026/AJCA/E-27",
+    startDate: "2027-01-03",
+    endDate: "2027-01-03",
+    place: "Ranchi",
+    category: "Other",
+    brochure: "https://jharkhandchess.in/pdf/Chess%20Tournament%206.0.pdf",
+    result: null,
+    certificateEventId: null
+  },
 ];
 
 const formatDate = (dateStr) => {
