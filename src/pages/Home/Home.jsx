@@ -4,6 +4,7 @@ import { Megaphone, Newspaper, ChevronRight, Calendar, MapPin, FileText, Images 
 import ImageGallery from "./ImageGallery.jsx";
 import Info from "./Info/Info.jsx";
 import News, { FEATURED_EVENTS } from "./News/News.jsx";
+import { LATEST_NEWS } from "../../data/latestNews.js";
 
 const Home = () => {
   const [selectedEvent, setSelectedEvent] = useState(null);
@@ -51,11 +52,17 @@ const Home = () => {
 
             <aside className="home-panel home-news flex flex-col overflow-hidden lg:order-1">
               <h2 className="home-panel-heading"><Link to="/news">Latest News</Link></h2>
-              <div className="flex flex-1 flex-col items-center justify-center px-5 py-5 text-center lg:pb-20">
-                <Newspaper className="my-3 h-20 w-20 text-[#2C1B16]" strokeWidth={1.7} aria-hidden="true" />
-                <h3 className="mt-2 text-lg font-bold text-[#2C1B16]">News Updates</h3>
-                <p className="mt-2 font-sans text-sm leading-snug text-[#58362b]">No news at the moment.</p>
-                <p className="mt-3 font-sans text-sm leading-snug text-[#58362b]">Check back soon for latest tournament announcements and updates.</p>
+              <div className="flex flex-1 flex-col px-4 py-4 text-left">
+                <ul className="divide-y divide-[#d8cdbb]">
+                  {LATEST_NEWS.map((item) => (
+                    <li key={item.id} className="flex items-start gap-2 py-3 first:pt-0 last:pb-0">
+                      <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-[#6A0E1B]" aria-hidden="true" />
+                      <p className="font-sans text-[13px] font-medium leading-relaxed text-[#2C1B16] line-clamp-4">
+                        {item.text}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
               </div>
               <div className="flex justify-center px-4 pb-4">
                 <Link to="/news" className="home-pill">
